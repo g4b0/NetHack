@@ -1096,13 +1096,18 @@ RESTORE_WARNING_FORMAT_NONLITERAL
 
 /* i18n_vsnprintf() for text that goes into a buffer sized for the English:
    a translation that does not fit is dropped for the English, so the player
-   sees a complete sentence in one language, not half of one */
+   sees a complete sentence in one language, not half of one.  While names
+   are suspended (an English pass over code that builds display text, to get
+   the words it would compare) the format is not translated either */
 int
 i18n_vsnprintf_fit(char *buf, size_t siz, const char *fmt, va_list ap)
 {
     va_list ap2;
     int n;
 
+    /* in an English pass (i18n_names_suspend()) nothing is translated */
+    if (i18n_suspended)
+        return vsnprintf(buf, siz, fmt, ap);
     va_copy(ap2, ap);
     n = i18n_vsnprintf(buf, siz, fmt, ap);
     if (i18n_lang[0] && n >= 0 && (size_t) n >= siz)

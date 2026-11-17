@@ -1386,6 +1386,7 @@ extern struct obj *display_cinventory(struct obj *) NONNULLARG1;
 extern struct obj *display_minventory(struct monst *, int, char *) NONNULLARG1;
 extern int dotypeinv(void);
 extern const char *dfeature_at(coordxy, coordxy, char *) NONNULLARG3;
+extern const char *dfeature_name(coordxy, coordxy, char *) NONNULLARG3;
 extern int look_here(int, unsigned);
 extern int dolook(void);
 extern boolean will_feel_cockatrice(struct obj *, boolean) NONNULLARG1;

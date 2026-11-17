@@ -13591,6 +13591,14 @@ msgstr "%s si libera dal guinzaglio!"
 msgid "Floating in the air, you miss wildly!"
 msgstr "Mentre fluttui nell'aria, sbagli clamorosamente la mira!"
 
+#. buffer
+#. %1$s = canspotmon(mon) ? a_monnam(mon) : "something hidden"
+#. %1$s = dfeature
+#: src/dokick.c:173 src/invent.c:4337 src/pickup.c:414
+#, c-format
+msgid "There is %s here."
+msgstr "Qui c'è %s."
+
 #. %1$s = mon_nam(mon)
 #. %1$s = !isgold ? singular(gk.kickedobj, doname) : doname(gk.kick...
 #. %1$s = (Blind ? something : "the altar")
@@ -16974,9 +16982,25 @@ msgstr "Nessun oggetto consumato."
 msgid "You are not carrying any unpaid objects."
 msgstr "Non hai oggetti non pagati."
 
+#. FRAGMENT?
+#. buffer
+#. %1$s = featname(altar), %2$s = a_gname(), %3$s = featname(algn)
+#: src/invent.c:4161
+#, c-format
+msgid "%s to %s (%s)"
+msgstr "%s di %s (%s)"
+
 #: src/invent.c:4238
 msgid "You try to feel what is here."
 msgstr "Tasti per capire cosa c'è qui."
+
+#: src/invent.c:4244 src/invent.c:4347
+msgid "You see no objects here."
+msgstr "Qui non vedi oggetti."
+
+#: src/invent.c:4244 src/invent.c:4347
+msgid "You feel no objects here."
+msgstr "Qui non senti oggetti."
 
 #: src/invent.c:4246
 msgid "You try to feel what is on it."
@@ -17038,6 +17062,33 @@ msgstr "Qui senti al tatto %s."
 #, c-format
 msgid "You see here %s."
 msgstr "Qui vedi %s."
+
+#. buffer
+#. %1$s = dfeature
+#: src/invent.c:4337
+#, c-format
+msgid "There are %s here."
+msgstr "Qui ci sono %s."
+
+#. buffer
+#: src/invent.c:4407
+msgid "Other things that are here:"
+msgstr "Altre cose presenti qui:"
+
+#. buffer
+#: src/invent.c:4407
+msgid "Other things that you feel here:"
+msgstr "Altre cose che senti qui:"
+
+#. buffer
+#: src/invent.c:4411
+msgid "Things that are here:"
+msgstr "Cose presenti qui:"
+
+#. buffer
+#: src/invent.c:4411
+msgid "Things that you feel here:"
+msgstr "Cose che senti qui:"
 
 #: src/invent.c:4586
 msgid "You have no money."
@@ -26836,6 +26887,42 @@ msgstr "Incantesimi:"
 msgid "[sort spells]"
 msgstr "[ordina incantesimi]"
 
+#. buffer
+#. %1$s = key, %2$d = to_dlev
+#: src/stairs.c:219
+#, c-format
+msgid "%s to level %d"
+msgstr "%s verso il livello %d"
+
+#. buffer
+#. %1$s = key
+#: src/stairs.c:242
+#, c-format
+msgid "%s out of the dungeon"
+msgstr "%s per uscire dal dungeon"
+
+#. buffer
+#. %1$s = key
+#: src/stairs.c:242
+#, c-format
+msgid "%s to the Elemental Planes"
+msgstr "%s verso i Piani Elementali"
+
+#. buffer
+#. %1$s = key
+#: src/stairs.c:242
+#, c-format
+msgid "%s to the end game"
+msgstr "%s verso la fase finale"
+
+#. FRAGMENT?
+#. buffer
+#. %1$s = key, %2$s = dname
+#: src/stairs.c:266
+#, c-format
+msgid "%s to %s"
+msgstr "%s verso %s"
+
 #: src/steal.c:110
 msgid "Your purse feels lighter."
 msgstr "La tua borsa sembra più leggera."
@@ -31616,6 +31703,222 @@ msgstr "Puoi desiderare un oggetto."
 #: src/zap.c:6376
 msgid "Nothing fitting that description exists in the game."
 msgstr "Nel gioco non esiste nulla che corrisponda a quella descrizione."
+
+msgctxt "feature"
+msgid "stone"
+msgstr "{f}roccia"
+
+msgctxt "feature"
+msgid "wall"
+msgstr "{m}muro"
+
+msgctxt "feature"
+msgid "doorway"
+msgstr "{m}varco"
+
+msgctxt "feature"
+msgid "open door"
+msgstr "{f}porta aperta"
+
+msgctxt "feature"
+msgid "closed door"
+msgstr "{f}porta chiusa"
+
+msgctxt "feature"
+msgid "broken door"
+msgstr "{f}porta rotta"
+
+msgctxt "feature"
+msgid "iron bars"
+msgstr "{f+}sbarre di ferro"
+
+msgctxt "feature"
+msgid "set of iron bars"
+msgstr "{f}inferriata"
+
+msgctxt "feature"
+msgid "tree"
+msgstr "{m}albero"
+
+msgctxt "feature"
+msgid "floor of a room"
+msgstr "{m}pavimento della stanza"
+
+msgctxt "feature"
+msgid "dark part of a room"
+msgstr "{f}parte buia di una stanza"
+
+msgctxt "feature"
+msgid "engraving"
+msgstr "{f}incisione"
+
+msgctxt "feature"
+msgid "corridor"
+msgstr "{m}corridoio"
+
+msgctxt "feature"
+msgid "lit corridor"
+msgstr "{m}corridoio illuminato"
+
+msgctxt "feature"
+msgid "staircase up"
+msgstr "{f}scala che sale"
+
+msgctxt "feature"
+msgid "staircase down"
+msgstr "{f}scala che scende"
+
+msgctxt "feature"
+msgid "ladder up"
+msgstr "{f}scala a pioli che sale"
+
+msgctxt "feature"
+msgid "ladder down"
+msgstr "{f}scala a pioli che scende"
+
+msgctxt "feature"
+msgid "stairs up"
+msgstr "{f+}scale che salgono"
+
+msgctxt "feature"
+msgid "stairs down"
+msgstr "{f+}scale che scendono"
+
+msgctxt "feature"
+msgid "branch staircase up"
+msgstr "{f}scala di diramazione che sale"
+
+msgctxt "feature"
+msgid "branch staircase down"
+msgstr "{f}scala di diramazione che scende"
+
+msgctxt "feature"
+msgid "branch ladder up"
+msgstr "{f}scala a pioli di diramazione che sale"
+
+msgctxt "feature"
+msgid "branch ladder down"
+msgstr "{f}scala a pioli di diramazione che scende"
+
+msgctxt "feature"
+msgid "branch stairs up"
+msgstr "{f+}scale di diramazione che salgono"
+
+msgctxt "feature"
+msgid "branch stairs down"
+msgstr "{f+}scale di diramazione che scendono"
+
+msgctxt "feature"
+msgid "altar"
+msgstr "{m}altare"
+
+msgctxt "feature"
+msgid "high altar"
+msgstr "{m}altare maggiore"
+
+msgctxt "feature"
+msgid "grave"
+msgstr "{f}tomba"
+
+msgctxt "feature"
+msgid "opulent throne"
+msgstr "{m}trono sfarzoso"
+
+msgctxt "feature"
+msgid "sink"
+msgstr "{m}lavello"
+
+msgctxt "feature"
+msgid "fountain"
+msgstr "{f}fontana"
+
+msgctxt "feature"
+msgid "water"
+msgstr "{f}acqua"
+
+msgctxt "feature"
+msgid "pool of water"
+msgstr "{f}pozza d'acqua"
+
+msgctxt "feature"
+msgid "ice"
+msgstr "{m}ghiaccio"
+
+msgctxt "feature"
+msgid "solid ice"
+msgstr "{m}ghiaccio solido"
+
+msgctxt "feature"
+msgid "sturdy ice"
+msgstr "{m}ghiaccio robusto"
+
+msgctxt "feature"
+msgid "steady ice"
+msgstr "{m}ghiaccio stabile"
+
+msgctxt "feature"
+msgid "unsteady ice"
+msgstr "{m}ghiaccio instabile"
+
+msgctxt "feature"
+msgid "thin ice"
+msgstr "{m}ghiaccio sottile"
+
+msgctxt "feature"
+msgid "slushy ice"
+msgstr "{m}ghiaccio quasi sciolto"
+
+msgctxt "feature"
+msgid "molten lava"
+msgstr "{f}lava fusa"
+
+msgctxt "feature"
+msgid "wall of lava"
+msgstr "{m}muro di lava"
+
+msgctxt "feature"
+msgid "lowered drawbridge"
+msgstr "{m}ponte levatoio abbassato"
+
+msgctxt "feature"
+msgid "raised drawbridge"
+msgstr "{m}ponte levatoio alzato"
+
+msgctxt "feature"
+msgid "open drawbridge portcullis"
+msgstr "{f}saracinesca del ponte levatoio aperto"
+
+msgctxt "feature"
+msgid "air"
+msgstr "{f}aria"
+
+msgctxt "feature"
+msgid "cloud"
+msgstr "{f}nuvola"
+
+msgctxt "feature"
+msgid "lawful"
+msgstr "legale|legale|legali|legali"
+
+msgctxt "feature"
+msgid "neutral"
+msgstr "neutrale|neutrale|neutrali|neutrali"
+
+msgctxt "feature"
+msgid "chaotic"
+msgstr "caotico|caotica|caotici|caotiche"
+
+msgctxt "feature"
+msgid "unaligned"
+msgstr "non allineato|non allineata|non allineati|non allineate"
+
+msgctxt "feature"
+msgid "aligned"
+msgstr "allineato|allineata|allineati|allineate"
+
+msgctxt "feature"
+msgid "unknown"
+msgstr "sconosciuto|sconosciuta|sconosciuti|sconosciute"
 
 #. status label, width 0 (full): status_shown() lead[], the start of the dungeon level field
 #. status label, width 0 (full): shrink_dlvl() of the tty port

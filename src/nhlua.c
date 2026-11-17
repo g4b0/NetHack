@@ -98,6 +98,7 @@ staticfn int nhl_terrain(lua_State *);
 staticfn int nhl_trapnames(lua_State *);
 staticfn int nhl_features(lua_State *);
 staticfn int nhl_farlook(lua_State *);
+staticfn int nhl_dfeature(lua_State *);
 staticfn int nhl_setmon(lua_State *);
 staticfn boolean nhl_popbool(lua_State *);
 staticfn int nhl_currency(lua_State *);
@@ -1808,6 +1809,24 @@ nhl_features(lua_State *L)
     return 1;
 }
 
+/* Test hook for test/test_features.lua: dfeature() is what look_here()
+   would say the feature under the hero is, as dfeature_at() gives it in
+   English and as dfeature_name() gives it in the language, or nothing */
+staticfn int
+nhl_dfeature(lua_State *L)
+{
+    char buf[BUFSZ];
+    const char *eng = dfeature_at(u.ux, u.uy, buf);
+
+    if (!eng) {
+        lua_pushnil(L);
+        return 1;
+    }
+    lua_pushstring(L, eng);
+    lua_pushstring(L, dfeature_name(u.ux, u.uy, buf));
+    return 2;
+}
+
 /* Test hook for test/test_features.lua and test_farlook.lua:
    farlook(x, y) is what ';' says about a map location, without the symbol
    in front of it, and then what the autodescribe line says */
@@ -2870,6 +2889,7 @@ static const struct luaL_Reg nhl_functions[] = {
     { "trapnames", nhl_trapnames },
     { "features", nhl_features },
     { "farlook", nhl_farlook },
+    { "dfeature", nhl_dfeature },
     { "setmon", nhl_setmon },
     { "currency", nhl_currency },
     { "rn2", nhl_rn2 },

@@ -178,6 +178,67 @@ msgctxt "feature"
 msgid "cloud"
 msgstr "{f}nuvola"
 
+msgctxt "feature"
+msgid "broken door"
+msgstr "{f}porta rotta"
+
+msgctxt "feature"
+msgid "open drawbridge portcullis"
+msgstr "{f}saracinesca del ponte levatoio aperto"
+
+msgctxt "feature"
+msgid "set of iron bars"
+msgstr "{f}inferriata"
+
+msgctxt "feature"
+msgid "pool of water"
+msgstr "{f}pozza d'acqua"
+
+msgctxt "feature"
+msgid "solid ice"
+msgstr "{m}ghiaccio solido"
+
+msgctxt "feature"
+msgid "thin ice"
+msgstr "{m}ghiaccio sottile"
+
+msgctxt "feature"
+msgid "high altar"
+msgstr "{m}altare maggiore"
+
+msgctxt "feature"
+msgid "lawful"
+msgstr "legale|legale|legali|legali"
+
+msgctxt "feature"
+msgid "neutral"
+msgstr "neutrale|neutrale|neutrali|neutrali"
+
+msgctxt "feature"
+msgid "chaotic"
+msgstr "caotico|caotica|caotici|caotiche"
+
+msgctxt "feature"
+msgid "branch staircase down"
+msgstr "{f}scala che scende verso un'altra diramazione"
+
+msgid "%s to %s (%s)"
+msgstr "%s di %s (%s)"
+
+msgid "%s to level %d"
+msgstr "%s per il livello %d"
+
+msgid "%s out of the dungeon"
+msgstr "%s fuori dal dungeon"
+
+msgid "%s to the end game"
+msgstr "%s verso la fase finale"
+
+msgid "%s to %s"
+msgstr "%s verso %s"
+
+msgid "There are %s here."
+msgstr "Qui ci sono %s."
 msgid "You sit on the %s."
 msgstr "Ti siedi %{the:su}1$s."
 

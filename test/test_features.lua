@@ -51,7 +51,7 @@ local features = {
  { "ladder up", "scala a pioli che sale" },  -- 27 S_upladder
  { "ladder down", "scala a pioli che scende" },  -- 28 S_dnladder
  { "branch staircase up", "scala che sale verso un'altra diramazione" },  -- 29 S_brupstair
- { "branch staircase down", "branch staircase down" },  -- 30 S_brdnstair
+ { "branch staircase down", "scala che scende verso un'altra diramazione" },  -- 30 S_brdnstair
  { "branch ladder up", "branch ladder up" },  -- 31 S_brupladder
  { "branch ladder down", "branch ladder down" },  -- 32 S_brdnladder
  { "altar", "altare" },  -- 33 S_altar
@@ -103,6 +103,76 @@ check("format, the feature",
 check("format, an feature",
       nh.i18n_format("There is %s here.", nh.an(got[38])),
       "Qui c'\u{e8} una fontana.");
+
+-- the feature under the hero, as dfeature_at() and dfeature_name() give it
+nh.language("");
+des.reset_level();
+des.level_flags("noflip");
+des.level_init({ style = "solidfill", fg = ".", lit = true });
+des.teleport_region({ region = { 10, 5, 10, 5 }, region_islev = true,
+                      dir = "both" });
+des.finalize_level();
+
+-- { what to put under the hero, English, Italian }; the god of the altars
+-- is the Valkyrie's
+local spots = {
+   { function() des.terrain(u.ux, u.uy, "{"); end, "fountain", "fontana" },
+   { function() des.terrain(u.ux, u.uy, "\\"); end, "opulent throne",
+     "trono opulento" },
+   { function() des.terrain(u.ux, u.uy, "K"); end, "sink", "lavello" },
+   { function() des.terrain(u.ux, u.uy, "T"); end, "tree", "albero" },
+   { function() des.terrain(u.ux, u.uy, "F"); end, "set of iron bars",
+     "inferriata" },
+   { function() des.terrain(u.ux, u.uy, "P"); end, "pool of water",
+     "pozza d'acqua" },
+   { function() des.terrain(u.ux, u.uy, "L"); end, "molten lava", "lava fusa" },
+   { function() des.terrain(u.ux, u.uy, "I"); end, "solid ice",
+     "ghiaccio solido" },
+   { function() des.door("nodoor", u.ux, u.uy); end, "doorway", "varco" },
+   { function() des.door("broken", u.ux, u.uy); end, "broken door",
+     "porta rotta" },
+   { function() des.door("closed", u.ux, u.uy); end, "closed door",
+     "porta chiusa" },
+   { function() des.altar({ x = u.ux, y = u.uy, align = "law",
+                            type = "shrine" }); end,
+     "altar to Tyr (lawful)", "altare di Tyr (legale)" },
+   { function() des.altar({ x = u.ux, y = u.uy, align = "chaos",
+                            type = "altar" }); end,
+     "altar to Loki (chaotic)", "altare di Loki (caotico)" },
+};
+for _, s in ipairs(spots) do
+   nh.language("");
+   s[1]();
+   local en, loc = nh.dfeature();
+   check("dfeature, English: " .. s[2], en, s[2]);
+   check("dfeature, no language: " .. s[2], loc, s[2]);
+   nh.language("zz");
+   en, loc = nh.dfeature();
+   check("dfeature, no feature words: " .. s[2], loc, s[2]);
+   nh.language("zf");
+   en, loc = nh.dfeature();
+   check("dfeature, English with a language: " .. s[2], en, s[2]);
+   check("dfeature, Italian: " .. s[2], loc, s[3]);
+end
+-- the phrase carries the gender of its first word
+nh.language("zf");
+des.altar({ x = u.ux, y = u.uy, align = "law", type = "shrine" });
+local _, loc = nh.dfeature();
+check("an() on a phrase, masculine", nh.an(loc), "un altare di Tyr (legale)");
+check("format, a phrase",
+      nh.i18n_format("There is %s here.", nh.an(loc)),
+      "Qui c'\u{e8} un altare di Tyr (legale).");
+-- stairs last: a stairway stays under the hero
+des.stair("down", u.ux, u.uy);
+nh.language("");
+local en;
+en, loc = nh.dfeature();
+check("dfeature, English: stairs", en, "staircase down");
+nh.language("zf");
+en, loc = nh.dfeature();
+check("dfeature, English with a language: stairs", en, "staircase down");
+check("dfeature, Italian: stairs", loc, "scala che scende");
+check("an() on a phrase, feminine", nh.an(loc), "una scala che scende");
 
 nh.language("");
 english("no language, after");

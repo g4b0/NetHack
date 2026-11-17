@@ -1,7 +1,7 @@
 -- Test the words of the role tables as they are shown (roles, races,
 -- genders, alignments, rank titles, greetings) and the sentences built
 -- from them: the role selection header and prompt, the welcome message,
--- the farewell at the end of the game.
+-- the status line title and the farewell at the end of the game.
 -- golden: with no language each says what the game said before any
 -- language code touched it, byte for byte; with test/lang_zr.po (a frozen
 -- copy of the Italian batch, copied in by tools/nhtest.py) each gives the
@@ -24,6 +24,7 @@ local function check(what, got, want)
 end
 
 local W = nh.rolewords;
+local function title(val) local _, s = nh.status_field("title", val); return s; end
 
 local function english(tag)
    check(tag .. ": role", W("role", 0, false), "Archeologist");
@@ -70,6 +71,8 @@ local function english(tag)
          "Farvel wizard the Valkyrie...");
    check(tag .. ": goodbye, ascended", nh.goodbye_text(ASCENDED),
          "Farvel wizard the Demigoddess...");
+   check(tag .. ": title", title("wizard the Stripling" .. string.rep(" ", 10)),
+         "wizard the Stripling" .. string.rep(" ", 10));
 end
 
 nh.language("");
@@ -148,6 +151,15 @@ check("welcome back", nh.welcome_text(false),
 check("goodbye", nh.goodbye_text(DIED), "Farvel wizard, la Valchiria...");
 check("goodbye, ascended", nh.goodbye_text(ASCENDED),
       "Farvel wizard, la Semidea...");
+local pad = string.rep(" ", 30 - 17);
+check("title", title("wizard the Stripling" .. string.rep(" ", 10)),
+      "wizard la Recluta" .. pad);
+check("title, long name keeps 16 characters",
+      title("abcdefghijklmnopqrstuvwxyzabcd the Stripling"),
+      "abcdefghijklmnopqrs la Recluta");
+check("title, not what it should be", title("somebody else"),
+      "somebody else");
+check("title, empty", title(""), "");
 nh.i18n_female(true); -- the hero of tools/nhtest.py
 
 nh.language("");

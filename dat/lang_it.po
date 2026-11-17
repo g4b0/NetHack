@@ -3035,24 +3035,24 @@ msgstr[1] "{m}barbari|{f}barbare"
 msgctxt "monster"
 msgid "caveman"
 msgid_plural "cavemen"
-msgstr[0] "{m}uomo delle caverne"
-msgstr[1] "{m}uomini delle caverne"
+msgstr[0] "{m}cavernicolo"
+msgstr[1] "{m}cavernicoli"
 
 #. monster
 #: include/monsters.h:3361
 msgctxt "monster"
 msgid "cavewoman"
 msgid_plural "cavewomen"
-msgstr[0] "{f}donna delle caverne"
-msgstr[1] "{f}donne delle caverne"
+msgstr[0] "{f}cavernicola"
+msgstr[1] "{f}cavernicole"
 
 #. monster
 #: include/monsters.h:3361
 msgctxt "monster"
 msgid "cave dweller"
 msgid_plural "cave dwellers"
-msgstr[0] "{m}abitante delle caverne|{f}abitante delle caverne"
-msgstr[1] "{m}abitanti delle caverne|{f}abitanti delle caverne"
+msgstr[0] "{m}cavernicolo|{f}cavernicola"
+msgstr[1] "{m}cavernicoli|{f}cavernicole"
 
 #. monster
 #: include/monsters.h:3370

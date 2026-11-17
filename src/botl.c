@@ -809,10 +809,6 @@ status_fmt(int i)
     return fmts[i];
 }
 
-/* what a window port is given for field fld, whose English value is val:
-   val itself, or the translation put in buf (a hunger word keeps the
-   trailing blanks that pad English ones to a common width); a translation
-   that does not fit the field's own value width is not used */
 /* the title field, which the core keeps as "Name the Rank" (or the name
    of the monster the hero turned into) padded to 30 columns, as
    "Agnese la Recluta" through the catalog's whole format for it; val
@@ -873,6 +869,10 @@ title_shown(const char *val, char *buf, size_t siz)
     return buf;
 }
 
+/* what a window port is given for field fld, whose English value is val:
+   val itself, or the translation put in buf (a hunger word keeps the
+   trailing blanks that pad English ones to a common width); a translation
+   that does not fit the field's own value width is not used */
 const char *
 status_shown(int fld, const char *val, char *buf, size_t siz)
 {

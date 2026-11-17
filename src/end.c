@@ -1434,14 +1434,8 @@ really_done(int how)
         /* don't bother counting to see whether it should be plural */
     }
 
-    /* the dumplog is English like the record file; the player is shown the
-       line in the language */
-    i18n_names_suspend(1);
-    (void) goodbye_text(pbuf, sizeof pbuf, how);
-    i18n_names_suspend(-1);
-    dump_forward_putstr(endwin, 0, pbuf, TRUE);
-    if (!done_stopprint)
-        putstr(endwin, 0, goodbye_text(pbuf, sizeof pbuf, how));
+    dump_forward_putstr(endwin, 0, goodbye_text(pbuf, sizeof pbuf, how),
+                        done_stopprint);
     dump_forward_putstr(endwin, 0, "", done_stopprint);
 
     if (how == ESCAPED || how == ASCENDED) {

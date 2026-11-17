@@ -95,9 +95,11 @@ extern boolean i18n_known(const char *, const char *);
 extern int i18n_artlen(const char *, const struct i18n_noun *);
 /* format catalog entry ctx/msgid; the first %s argument is the noun
    phrase described by the struct; -1 (and "") if there is no entry */
-extern int i18n_pformat(char *, size_t, const char *, const char *, ...);
 extern int i18n_xformat(char *, size_t, const char *, const char *,
                         const struct i18n_noun *, ...);
+/* format catalog entry ctx/msgid, a sentence only a translation has (the
+   English code builds it another way); -1 (and "") if there is none */
+extern int i18n_pformat(char *, size_t, const char *, const char *, ...);
 
 /* i18n_obj.c: object names in the language; FALSE means use English */
 extern boolean i18n_xname(struct obj *, unsigned, char *, size_t);

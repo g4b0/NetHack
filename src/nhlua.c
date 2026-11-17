@@ -96,6 +96,10 @@ staticfn int nhl_rndcolor(lua_State *);
 staticfn int nhl_hliquid(lua_State *);
 staticfn int nhl_terrain(lua_State *);
 staticfn int nhl_trapnames(lua_State *);
+staticfn int nhl_features(lua_State *);
+staticfn int nhl_farlook(lua_State *);
+staticfn int nhl_setmon(lua_State *);
+staticfn boolean nhl_popbool(lua_State *);
 staticfn int nhl_currency(lua_State *);
 staticfn int nhl_rn2(lua_State *);
 staticfn int nhl_random(lua_State *);
@@ -1788,6 +1792,90 @@ nhl_trapnames(lua_State *L)
     return 1;
 }
 
+/* Test hook for test/test_features.lua: features() is a table of what
+   cmap_name() says for each map symbol from S_stone to S_water, indexed
+   from 1 */
+staticfn int
+nhl_features(lua_State *L)
+{
+    int i;
+
+    lua_newtable(L);
+    for (i = S_stone; i <= S_water; ++i) {
+        lua_pushstring(L, cmap_name(i));
+        lua_rawseti(L, -2, i + 1);
+    }
+    return 1;
+}
+
+/* Test hook for test/test_features.lua and test_farlook.lua:
+   farlook(x, y) is what ';' says about a map location, without the symbol
+   in front of it, and then what the autodescribe line says */
+staticfn int
+nhl_farlook(lua_State *L)
+{
+    coord cc;
+    char buf[BUFSZ], dec[BUFSZ];
+    const char *first = "";
+    int found;
+
+    cc.x = (coordxy) luaL_checkinteger(L, 1);
+    cc.y = (coordxy) luaL_checkinteger(L, 2);
+    if (!isok(cc.x, cc.y))
+        nhl_error(L, "farlook: not a map location");
+    buf[0] = '\0';
+    found = do_screen_description(cc, TRUE, 0, buf, &first,
+                                  (struct permonst **) 0);
+    (void) decode_mixed(dec, buf);
+    /* decode_mixed() leaves the symbol and the eight spaces after it */
+    lua_pushstring(L, (found && strlen(dec) > 9) ? dec + 9 : "");
+    lua_pushstring(L, found ? first : "");
+    return 2;
+}
+
+/* pop the value on top of the stack as a boolean */
+staticfn boolean
+nhl_popbool(lua_State *L)
+{
+    boolean res = lua_toboolean(L, -1) ? TRUE : FALSE;
+
+    lua_pop(L, 1);
+    return res;
+}
+
+/* Test hook for test/test_farlook.lua: setmon(x, y, { tame = true,
+   leashed = true, trapped = true, holds = true, free = true }) changes the
+   monster at that spot as the options say; true if there is one */
+staticfn int
+nhl_setmon(lua_State *L)
+{
+    coordxy x = (coordxy) luaL_checkinteger(L, 1),
+            y = (coordxy) luaL_checkinteger(L, 2);
+    struct monst *mtmp = isok(x, y) ? m_at(x, y) : (struct monst *) 0;
+    boolean has_opts = lua_istable(L, 3);
+
+#define NHL_SETOPT(key) \
+    (has_opts && (lua_getfield(L, 3, key), nhl_popbool(L)))
+
+    if (!mtmp) {
+        lua_pushboolean(L, 0);
+        return 1;
+    }
+    if (NHL_SETOPT("tame"))
+        mtmp->mtame = 10, mtmp->mpeaceful = 1;
+    if (NHL_SETOPT("leashed"))
+        mtmp->mleashed = 1;
+    if (NHL_SETOPT("trapped"))
+        mtmp->mtrapped = 1;
+    if (NHL_SETOPT("holds"))
+        u.ustuck = mtmp;
+    if (NHL_SETOPT("free") && u.ustuck == mtmp)
+        u.ustuck = (struct monst *) 0;
+#undef NHL_SETOPT
+    lua_pushboolean(L, 1);
+    return 1;
+}
+
 /* rn2(10) */
 staticfn int
 nhl_rn2(lua_State *L)
@@ -2780,6 +2868,9 @@ static const struct luaL_Reg nhl_functions[] = {
     { "hliquid", nhl_hliquid },
     { "terrain", nhl_terrain },
     { "trapnames", nhl_trapnames },
+    { "features", nhl_features },
+    { "farlook", nhl_farlook },
+    { "setmon", nhl_setmon },
     { "currency", nhl_currency },
     { "rn2", nhl_rn2 },
     { "random", nhl_random },

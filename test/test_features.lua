@@ -1,0 +1,109 @@
+-- Test the names of dungeon features: cmap_name() for each map symbol, the
+-- feature words of dfeature_at() and the farlook of a map location.  With a
+-- language that has a grammar section each is a word of context "feature",
+-- registered like a noun phrase so that an(), the() and the directives of a
+-- format work on it; a word with no entry stays English, whole.
+--
+-- golden: the explanation of each symbol, taken from include/defsym.h, and
+-- what the game says with no language and with a catalog that knows no
+-- features.  test/lang_zf.po has the Italian rules and words; tools/nhtest.py
+-- copies it in.
+
+local orig_lang = nh.language();
+
+local function check(what, got, want)
+   if got ~= want then
+      error(what .. ": got \"" .. tostring(got) .. "\", wanted \""
+            .. tostring(want) .. "\"", 2);
+   end
+end
+
+-- { English explanation, Italian word in lang_zf.po (the same if it has
+-- none) } for the symbols S_stone (0) to S_water (48)
+local features = {
+ { "stone", "roccia" },  -- 0 S_stone
+ { "wall", "muro" },  -- 1 S_vwall
+ { "wall", "muro" },  -- 2 S_hwall
+ { "wall", "muro" },  -- 3 S_tlcorn
+ { "wall", "muro" },  -- 4 S_trcorn
+ { "wall", "muro" },  -- 5 S_blcorn
+ { "wall", "muro" },  -- 6 S_brcorn
+ { "wall", "muro" },  -- 7 S_crwall
+ { "wall", "muro" },  -- 8 S_tuwall
+ { "wall", "muro" },  -- 9 S_tdwall
+ { "wall", "muro" },  -- 10 S_tlwall
+ { "wall", "muro" },  -- 11 S_trwall
+ { "doorway", "varco" },  -- 12 S_ndoor
+ { "open door", "porta aperta" },  -- 13 S_vodoor
+ { "open door", "porta aperta" },  -- 14 S_hodoor
+ { "closed door", "porta chiusa" },  -- 15 S_vcdoor
+ { "closed door", "porta chiusa" },  -- 16 S_hcdoor
+ { "iron bars", "sbarre di ferro" },  -- 17 S_bars
+ { "tree", "albero" },  -- 18 S_tree
+ { "floor of a room", "pavimento della stanza" },  -- 19 S_room
+ { "dark part of a room", "parte buia di una stanza" },  -- 20 S_darkroom
+ { "engraving", "incisione" },  -- 21 S_engroom
+ { "corridor", "corridoio" },  -- 22 S_corr
+ { "lit corridor", "corridoio illuminato" },  -- 23 S_litcorr
+ { "engraving", "incisione" },  -- 24 S_engrcorr
+ { "staircase up", "scala che sale" },  -- 25 S_upstair
+ { "staircase down", "scala che scende" },  -- 26 S_dnstair
+ { "ladder up", "scala a pioli che sale" },  -- 27 S_upladder
+ { "ladder down", "scala a pioli che scende" },  -- 28 S_dnladder
+ { "branch staircase up", "scala che sale verso un'altra diramazione" },  -- 29 S_brupstair
+ { "branch staircase down", "branch staircase down" },  -- 30 S_brdnstair
+ { "branch ladder up", "branch ladder up" },  -- 31 S_brupladder
+ { "branch ladder down", "branch ladder down" },  -- 32 S_brdnladder
+ { "altar", "altare" },  -- 33 S_altar
+ { "grave", "tomba" },  -- 34 S_grave
+ { "opulent throne", "trono opulento" },  -- 35 S_throne
+ { "sink", "lavello" },  -- 36 S_sink
+ { "fountain", "fontana" },  -- 37 S_fountain
+ { "water", "acqua" },  -- 38 S_pool
+ { "ice", "ghiaccio" },  -- 39 S_ice
+ { "molten lava", "lava fusa" },  -- 40 S_lava
+ { "wall of lava", "muro di lava" },  -- 41 S_lavawall
+ { "lowered drawbridge", "ponte levatoio abbassato" },  -- 42 S_vodbridge
+ { "lowered drawbridge", "ponte levatoio abbassato" },  -- 43 S_hodbridge
+ { "raised drawbridge", "ponte levatoio alzato" },  -- 44 S_vcdbridge
+ { "raised drawbridge", "ponte levatoio alzato" },  -- 45 S_hcdbridge
+ { "air", "aria" },  -- 46 S_air
+ { "cloud", "nuvola" },  -- 47 S_cloud
+ { "water", "acqua" },  -- 48 S_water
+};
+
+local function english(what)
+   local got = nh.features();
+   for i, f in ipairs(features) do
+      check(what .. " cmap_name " .. (i - 1), got[i], f[1]);
+   end
+end
+
+nh.language("");
+english("no language");
+check("language(zz)", nh.language("zz"), "zz");
+english("zz");
+
+check("language(zf)", nh.language("zf"), "zf");
+local got = nh.features();
+for i, f in ipairs(features) do
+   check("cmap_name " .. (i - 1), got[i], f[2]);
+end
+check("registered English feature", nh.i18n_english(got[34]), "altar");
+check("an(), masculine", nh.an(got[34]), "un altare");
+check("an(), feminine", nh.an(got[38]), "una fontana");
+check("format, plural as it stands",
+      nh.i18n_format("The %s corrode away.", got[18]),
+      "Le sbarre di ferro si corrodono.");
+check("format, the feminine",
+      nh.i18n_format("The %s corrode away.", got[38]),
+      "La fontana si corrode.");
+check("format, the feature",
+      nh.i18n_format("You sit on the %s.", got[34]), "Ti siedi sull'altare.");
+check("format, an feature",
+      nh.i18n_format("There is %s here.", nh.an(got[38])),
+      "Qui c'\u{e8} una fontana.");
+
+nh.language("");
+english("no language, after");
+nh.language(orig_lang);

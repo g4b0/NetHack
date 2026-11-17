@@ -2394,6 +2394,8 @@ extern char *monhealthdescr(struct monst *mon, boolean,
 extern void mhidden_description(struct monst *, unsigned, char *) NONNULLPTRS;
 extern boolean object_from_map(int, coordxy, coordxy,
                                struct obj **) NONNULLPTRS;
+extern const char *cmap_name(int) NONNULL;
+extern const char *featname(const char *) NONNULL NONNULLARG1;
 extern const char *waterbody_name(coordxy, coordxy) NONNULL;
 extern char *ice_descr(coordxy, coordxy, char *) NONNULL NONNULLARG3;
 extern boolean ia_checkfile(struct obj *) NONNULLARG1;

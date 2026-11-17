@@ -559,6 +559,28 @@ look_at_monster(
     } /* monbuf is non-null */
 }
 
+/* what the player calls a map symbol: its explanation, or the language's
+   word for it.  Traps are words of context "trap" (as trapname() says
+   them), everything else of context "feature"; the key is the English
+   explanation.  This is for display only: code that compares what a
+   symbol is called keeps reading defsyms[].explanation */
+const char *
+cmap_name(int idx)
+{
+    const char *what = defsyms[idx].explanation;
+
+    return i18n_term(is_cmap_trap(idx) ? "trap" : "feature", what, 1L);
+}
+
+/* the language's word for a dungeon feature the game names in English with
+   a string of its own ("broken door", "set of iron bars", "solid ice"),
+   or the English one */
+const char *
+featname(const char *what)
+{
+    return i18n_term("feature", what, 1L);
+}
+
 /* describe a pool location's contents; might return a static buffer so
    caller should use it or copy it before calling waterbody_name() again
    [5.0: moved here from mkmaze.c] */

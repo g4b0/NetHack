@@ -3415,10 +3415,13 @@ mstatusline(struct monst *mtmp)
     /* a stethoscope exposes mimic before getting here so this
        won't be relevant for it, but wand of probing doesn't */
     if (mtmp->mundetected || mtmp->m_ap_type
-        || visible_region_at(gb.bhitpos.x, gb.bhitpos.y))
+        || visible_region_at(gb.bhitpos.x, gb.bhitpos.y)) {
+        i18n_names_suspend(1); /* the probe line is built in English */
         mhidden_description(mtmp,
                        MHID_PREFIX | MHID_ARTICLE | MHID_ALTMON | MHID_REGION,
                             eos(info));
+        i18n_names_suspend(-1);
+    }
     if (mtmp->mcan)
         Strcat(info, ", cancelled");
     if (mtmp->mconf)

@@ -247,3 +247,58 @@ msgstr "Qui c'è %s."
 
 msgid "The %s corrode away."
 msgstr "%{^the}1$s si corrod%{1:e|e|ono|ono}."
+
+# farlook of a map location, a monster and an object
+msgctxt "feature"
+msgid "pool"
+msgstr "{f}pozza"
+
+msgctxt "feature"
+msgid "trap"
+msgstr "{f}trappola"
+
+msgctxt "feature"
+msgid "the interior of a monster"
+msgstr "{m}l'interno di un mostro"
+
+msgid " or "
+msgstr " o "
+
+msgid "%s altar"
+msgstr "altare %s"
+
+msgid "tame %s"
+msgstr "%s domestic%{1:o|a|i|e}"
+
+msgid "peaceful %s"
+msgstr "%s pacific%{1:o|a|i|e}"
+
+msgid "tail of a %s"
+msgstr "coda %{a:di}1$s"
+
+msgid "tail of a tame %s"
+msgstr "coda %{a:di}1$s domestic%{1:o|a|i|e}"
+
+msgid ", leashed to you"
+msgstr ", al tuo guinzaglio"
+
+msgid ", trapped in %s"
+msgstr ", in trappola (%{-}1$s)"
+
+msgid "%s (buried)"
+msgstr "%s (sepolt%{1:o|a|i|e})"
+
+msgid "%s in water"
+msgstr "%s nell'acqua"
+
+msgctxt "monster"
+msgid "gnome"
+msgid_plural "gnomes"
+msgstr[0] "{m}gnomo"
+msgstr[1] "{m}gnomi"
+
+msgctxt "monster"
+msgid "kitten"
+msgid_plural "kittens"
+msgstr[0] "{m}gattino|{f}gattina"
+msgstr[1] "{m}gattini|{f}gattine"

@@ -1828,8 +1828,9 @@ nhl_dfeature(lua_State *L)
 }
 
 /* Test hook for test/test_features.lua and test_farlook.lua:
-   farlook(x, y) is what ';' says about a map location, without the symbol
-   in front of it, and then what the autodescribe line says */
+   farlook(x, y) shows the spot as the hero sees it and is what ';' says
+   about it, without the symbol in front, and then what the autodescribe
+   line says */
 staticfn int
 nhl_farlook(lua_State *L)
 {
@@ -1842,6 +1843,10 @@ nhl_farlook(lua_State *L)
     cc.y = (coordxy) luaL_checkinteger(L, 2);
     if (!isok(cc.x, cc.y))
         nhl_error(L, "farlook: not a map location");
+    /* show the spot as the hero sees it now, whatever Lua did to it */
+    gv.vision_full_recalc = 1;
+    vision_recalc(0);
+    newsym(cc.x, cc.y);
     buf[0] = '\0';
     found = do_screen_description(cc, TRUE, 0, buf, &first,
                                   (struct permonst **) 0);

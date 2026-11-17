@@ -33534,6 +33534,10 @@ msgid "land"
 msgstr "{f}terraferma"
 
 msgctxt "feature"
+msgid "unknown"
+msgstr "{f}zona sconosciuta"
+
+msgctxt "feature"
 msgid "the interior of a monster"
 msgstr "{m}l'interno di un mostro"
 

@@ -4149,8 +4149,8 @@ dfeature_name(coordxy x, coordxy y, char *buf)
                           featname((lev->altarmask & AM_SANCTUM)
                                    ? "high altar" : "altar"),
                           a_gname(),
-                          featname(align_str(Amask2align(lev->altarmask
-                                                         & ~AM_SHRINE))));
+                          align_shown(Amask2align(lev->altarmask
+                                                  & ~AM_SHRINE)));
         dfeature = altbuf;
     } else if (stway) {
         dfeature = stairs_description(stway, altbuf, TRUE);
@@ -4296,6 +4296,8 @@ look_here(
     if (dfeature && !skip_dfeature) {
         const char *p;
         int article = 1; /* 0 => none, 1 => a/an, 2 => the (not used here) */
+        char fbuf3[BUFSZ];
+        boolean plural;
 
         /* "molten lava", "iron bars", and plain "ice" are handled as special
            cases in an() but probably shouldn't be; don't rely on that */
@@ -4306,9 +4308,6 @@ look_here(
             /* thawing ice ("solid ice", "thin ice", &c) */
             || ((p = strchr(dfeature, ' ')) != 0 && !strcmpi(p, " ice")))
             article = 0;
-        char fbuf3[BUFSZ];
-        boolean plural;
-
         if (article == 1)
             dfeature = an(dfeature);
         /* hardcoded "is" worked here because "iron bars" is actually

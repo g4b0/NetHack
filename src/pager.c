@@ -112,26 +112,30 @@ char *
 self_lookat(char *outbuf)
 {
     char race[QBUFSZ], trapbuf[QBUFSZ];
+    const char *who;
     boolean invis;
 
     /* include race with role unless polymorphed */
     race[0] = '\0';
     if (!Upolyd)
-        Strcpy(race, featname(gu.urace.adj));
+        Strcpy(race, urace_shown(RW_ADJ, flags.female));
+    /* the monster the hero is: the role's own when not polymorphed */
+    who = i18n_sexterm("monster", pmname(&mons[u.umonnum], Ugender),
+                       Ugender == FEMALE);
     /* being blinded may hide invisibility from self */
     invis = (Invis && (senseself() || !Blind));
     if (invis && *race)
         i18n_snprintf_fit(outbuf, BUFSZ, "invisible %s %s called %s", race,
-                          pmname(&mons[u.umonnum], Ugender), svp.plname);
+                          who, svp.plname);
     else if (invis)
         i18n_snprintf_fit(outbuf, BUFSZ, "invisible %s called %s",
-                          pmname(&mons[u.umonnum], Ugender), svp.plname);
+                          who, svp.plname);
     else if (*race)
         i18n_snprintf_fit(outbuf, BUFSZ, "%s %s called %s", race,
-                          pmname(&mons[u.umonnum], Ugender), svp.plname);
+                          who, svp.plname);
     else
         i18n_snprintf_fit(outbuf, BUFSZ, "%s called %s",
-                          pmname(&mons[u.umonnum], Ugender), svp.plname);
+                          who, svp.plname);
     if (u.usteed)
         i18n_snprintf_fit(eos(outbuf), BUFSZ - strlen(outbuf),
                           ", mounted on %s", y_monnam(u.usteed));
@@ -852,7 +856,7 @@ lookat(coordxy x, coordxy y, char *buf, char *monbuf)
             i18n_snprintf_fit(buf, BUFSZ,
                               (amsk & AM_SANCTUM) ? "%s high altar"
                                                   : "%s altar",
-                              featname(aligned));
+                              i18n_term("align", aligned, 1L));
             break;
         case S_ndoor:
             if (is_drawbridge_wall(x, y) >= 0)

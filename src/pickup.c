@@ -393,6 +393,7 @@ describe_decor(void)
         res = FALSE;
     } else if (dfeature) {
         boolean article;
+        char lbuf[BUFSZ];
 
         if (waterhere) {
             i18n_names_suspend(1); /* English is compared below */
@@ -402,8 +403,6 @@ describe_decor(void)
         article = (strcmp(dfeature, "swamp") && ltyp != ICE);
         if (i18n_names()) {
             /* the decisions are made on English; say it in the language */
-            char lbuf[BUFSZ];
-
             dfeature = waterhere ? waterbody_name(u.ux, u.uy)
                                  : dfeature_name(u.ux, u.uy, lbuf);
         }

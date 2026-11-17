@@ -206,15 +206,15 @@ msgctxt "feature"
 msgid "high altar"
 msgstr "{m}altare maggiore"
 
-msgctxt "feature"
+msgctxt "align"
 msgid "lawful"
 msgstr "legale|legale|legali|legali"
 
-msgctxt "feature"
+msgctxt "align"
 msgid "neutral"
 msgstr "neutrale|neutrale|neutrali|neutrali"
 
-msgctxt "feature"
+msgctxt "align"
 msgid "chaotic"
 msgstr "caotico|caotica|caotici|caotiche"
 

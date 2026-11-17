@@ -2404,7 +2404,7 @@ reveal_terrain(
             pline("Showing known terrain and monsters only...");
             break;
         case 3:
-            pline("Showing known terrain, traps and objects only...");
+            pline("Showing known terrain, traps, and objects only...");
             break;
         case 5:
             pline("Showing known terrain, traps, and monsters only...");

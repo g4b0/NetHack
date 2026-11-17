@@ -86,6 +86,10 @@ staticfn boolean nhl_monopt(lua_State *, boolean, const char *);
 staticfn int nhl_monnames(lua_State *);
 staticfn long nhl_hallu_on(boolean);
 staticfn int nhl_i18n_term(lua_State *);
+staticfn int nhl_rolewords(lua_State *);
+staticfn int nhl_plsel(lua_State *);
+staticfn int nhl_welcome_text(lua_State *);
+staticfn int nhl_goodbye_text(lua_State *);
 staticfn int nhl_bodyparts(lua_State *);
 staticfn int nhl_hcolor(lua_State *);
 staticfn int nhl_rndcolor(lua_State *);
@@ -1542,6 +1546,100 @@ nhl_i18n_term(lua_State *L)
     return 1;
 }
 
+/* Test hook for test/test_roles.lua: the words of the role tables as they
+   are shown, with the indexes the C tables use (roles[], races[],
+   genders[], aligns[]):
+     rolewords("role", i, female), ("race", i, what, female) with what 0 the
+     noun, 1 the adjective, 2 the collective, ("gender", i), ("align", i),
+     ("rank", role, level, female) and ("urole", female), ("urace", what) for
+     the hero's own */
+staticfn int
+nhl_rolewords(lua_State *L)
+{
+    const char *what = luaL_checkstring(L, 1), *res = "";
+    boolean female;
+    int i = lua_isboolean(L, 2) ? 0 : (int) luaL_optinteger(L, 2, 0);
+
+    if (!strcmp(what, "role")) {
+        female = lua_toboolean(L, 3);
+        res = role_shown(i, female);
+    } else if (!strcmp(what, "race")) {
+        res = race_shown(i, (int) luaL_optinteger(L, 3, 0),
+                         lua_toboolean(L, 4));
+    } else if (!strcmp(what, "gender")) {
+        res = gender_shown(i);
+    } else if (!strcmp(what, "align")) {
+        res = alignidx_shown(i);
+    } else if (!strcmp(what, "rank")) {
+        if (!validrole(i))
+            nhl_error(L, "rolewords: bad role");
+        female = lua_toboolean(L, 4);
+        res = rank_shown(rank_of((int) luaL_checkinteger(L, 3),
+                                 roles[i].mnum, female), female);
+    } else if (!strcmp(what, "urole")) {
+        res = urole_shown(lua_toboolean(L, 2));
+    } else if (!strcmp(what, "urace")) {
+        res = urace_shown(i, lua_toboolean(L, 3));
+    } else {
+        nhl_error(L, "rolewords: unknown kind");
+    }
+    lua_pushstring(L, res);
+    return 1;
+}
+
+/* Test hook: plsel("header", name, role, race, gend, algn) is the line
+   that heads the role selection menus, plsel("prompt", role, race, gend,
+   algn) the question "Shall I pick ... for you?" (indexes as in C, -1
+   for none) */
+staticfn int
+nhl_plsel(lua_State *L)
+{
+    char buf[BUFSZ];
+    const char *what = luaL_checkstring(L, 1);
+
+    if (!strcmp(what, "header")) {
+        (void) plsel_header(buf, sizeof buf, luaL_checkstring(L, 2),
+                            (int) luaL_checkinteger(L, 3),
+                            (int) luaL_checkinteger(L, 4),
+                            (int) luaL_checkinteger(L, 5),
+                            (int) luaL_checkinteger(L, 6));
+    } else if (!strcmp(what, "prompt")) {
+        (void) build_plselection_prompt(buf, QBUFSZ,
+                                        (int) luaL_checkinteger(L, 2),
+                                        (int) luaL_checkinteger(L, 3),
+                                        (int) luaL_checkinteger(L, 4),
+                                        (int) luaL_checkinteger(L, 5));
+    } else {
+        nhl_error(L, "plsel: unknown kind");
+        return 0;
+    }
+    lua_pushstring(L, buf);
+    return 1;
+}
+
+/* Test hook: the message welcome() shows, for a new game or a restored one */
+staticfn int
+nhl_welcome_text(lua_State *L)
+{
+    char buf[BUFSZ];
+
+    lua_pushstring(L, welcome_text(buf, sizeof buf,
+                                   (boolean) lua_toboolean(L, 1)));
+    return 1;
+}
+
+/* Test hook: the farewell at the end of the game, "Goodbye Wiz the
+   Valkyrie...", for a death or, with the number of ASCENDED, a win */
+staticfn int
+nhl_goodbye_text(lua_State *L)
+{
+    char buf[BUFSZ];
+
+    lua_pushstring(L, goodbye_text(buf, sizeof buf,
+                                   (int) luaL_optinteger(L, 1, DIED)));
+    return 1;
+}
+
 /* Test hook for test/test_words.lua: bodyparts("kitten") is a table of
    what mbodypart() says for each of the 19 parts of that kind of monster;
    with no argument, what body_part() says for the hero */
@@ -2672,6 +2770,10 @@ static const struct luaL_Reg nhl_functions[] = {
     { "i18n_owned", nhl_i18n_owned },
     { "monnames", nhl_monnames },
     { "i18n_term", nhl_i18n_term },
+    { "rolewords", nhl_rolewords },
+    { "plsel", nhl_plsel },
+    { "welcome_text", nhl_welcome_text },
+    { "goodbye_text", nhl_goodbye_text },
     { "bodyparts", nhl_bodyparts },
     { "hcolor", nhl_hcolor },
     { "rndcolor", nhl_rndcolor },

@@ -364,6 +364,15 @@ rank(void)
     return rank_of(u.ulevel, Role_switch, flags.female);
 }
 
+/* a rank title in the language: rank_of()'s English text is the key, and
+   a female hero may have another form of it; the English text if there is
+   no language or no entry */
+const char *
+rank_shown(const char *english, boolean female)
+{
+    return i18n_sexterm("rank", english, female);
+}
+
 int
 title_to_mon(
     const char *str,

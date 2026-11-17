@@ -1128,6 +1128,22 @@ done(int how)
     /*NOTREACHED*/
 }
 
+/* the farewell of the game, "Goodbye Agnese the Valkyrie...", in the
+   language if there is one (the title of an ascended hero is a demigod) */
+char *
+goodbye_text(char *buf, size_t siz, int how)
+{
+    const char *who = (how != ASCENDED)
+                        ? urole_shown(flags.female)
+                        : i18n_sexterm("role", flags.female ? "Demigoddess"
+                                                            : "Demigod",
+                                       flags.female);
+
+    (void) i18n_snprintf(buf, siz, "%s %s the %s...", Goodbye(), svp.plname,
+                         who);
+    return buf;
+}
+
 /* separated from done() in order to specify the __noreturn__ attribute */
 staticfn void
 really_done(int how)
@@ -1418,13 +1434,14 @@ really_done(int how)
         /* don't bother counting to see whether it should be plural */
     }
 
-    Sprintf(pbuf, "%s %s the %s...", Goodbye(), svp.plname,
-            (how != ASCENDED)
-                ? (const char *) ((flags.female && gu.urole.name.f)
-                    ? gu.urole.name.f
-                    : gu.urole.name.m)
-                : (const char *) (flags.female ? "Demigoddess" : "Demigod"));
-    dump_forward_putstr(endwin, 0, pbuf, done_stopprint);
+    /* the dumplog is English like the record file; the player is shown the
+       line in the language */
+    i18n_names_suspend(1);
+    (void) goodbye_text(pbuf, sizeof pbuf, how);
+    i18n_names_suspend(-1);
+    dump_forward_putstr(endwin, 0, pbuf, TRUE);
+    if (!done_stopprint)
+        putstr(endwin, 0, goodbye_text(pbuf, sizeof pbuf, how));
     dump_forward_putstr(endwin, 0, "", done_stopprint);
 
     if (how == ESCAPED || how == ASCENDED) {

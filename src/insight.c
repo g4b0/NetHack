@@ -3203,6 +3203,13 @@ align_str(aligntyp alignment)
     return "unknown";
 }
 
+/* align_str() in the language, for what is shown to the player */
+const char *
+align_shown(aligntyp alignment)
+{
+    return i18n_term("align", align_str(alignment), 1L);
+}
+
 staticfn char *
 size_str(int msize)
 {

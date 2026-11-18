@@ -72,6 +72,7 @@ staticfn int nhl_ngettext(lua_State *);
 staticfn int nhl_language(lua_State *);
 staticfn int nhl_datafile(lua_State *);
 staticfn int nhl_randtext(lua_State *);
+staticfn int nhl_oraclelist(lua_State *);
 staticfn int nhl_i18n_format_common(lua_State *, int, size_t, boolean);
 staticfn int nhl_i18n_format(lua_State *);
 staticfn int nhl_i18n_format_n(lua_State *);
@@ -1224,6 +1225,20 @@ nhl_randtext(lua_State *L)
         break;
     }
     lua_pushstring(L, buf);
+    return 1;
+}
+
+/* Test hook for test/test_rumors.lua: oraclelist(op) acts on the Oracle's
+   list of used records: "reset", "load" (read it from the oracles file in
+   use), "use" (use up one record), "stale" (are the offsets of another
+   file? 1 or 0), "check" (start afresh if so); returns the records left */
+staticfn int
+nhl_oraclelist(lua_State *L)
+{
+    static const char *const ops[] = { "reset", "load", "use", "stale",
+                                       "check", NULL };
+
+    lua_pushinteger(L, oracle_list_op(ops[luaL_checkoption(L, 1, NULL, ops)]));
     return 1;
 }
 
@@ -3318,6 +3333,7 @@ static const struct luaL_Reg nhl_functions[] = {
     { "language", nhl_language },
     { "datafile", nhl_datafile },
     { "randtext", nhl_randtext },
+    { "oraclelist", nhl_oraclelist },
     { "i18n_format", nhl_i18n_format },
     { "i18n_format_n", nhl_i18n_format_n },
     { "i18n_format_fit", nhl_i18n_format_fit },

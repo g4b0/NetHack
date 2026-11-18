@@ -299,9 +299,9 @@ do_oname(struct obj *obj)
         return;
     }
 
-    Sprintf(qbuf, "What do you want to name %s ",
-            is_plural(obj) ? "these" : "this");
-    (void) safe_qbuf(qbuf, qbuf, "?", obj, xname, simpleonames, "item");
+    (void) safe_qbuf_fmt(qbuf, obj, xname, simpleonames, "item",
+                         is_plural(obj) ? "What do you want to name these %s?"
+                                        : "What do you want to name this %s?");
     /* use getlin() to get a name string from the player */
     if (!name_from_player(buf, qbuf, safe_oname(obj)))
         return;
@@ -648,8 +648,8 @@ docall(struct obj *obj)
         Sprintf(qbuf, "Call a stream of %s fluid:",
                 OBJ_DESCR(objects[obj->otyp]));
     else
-        (void) safe_qbuf(qbuf, "Call ", ":", obj,
-                         docall_xname, simpleonames, "thing");
+        (void) safe_qbuf_fmt(qbuf, obj, docall_xname, simpleonames, "thing",
+                             "Call %s:");
     /* pointer to old name */
     uname_p = &(objects[obj->otyp].oc_uname);
     /* use getlin() to get a name string from the player */

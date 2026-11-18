@@ -666,7 +666,9 @@ canletgo(struct obj *obj, const char *word)
 {
     if (obj->owornmask & (W_ARMOR | W_ACCESSORY)) {
         if (*word)
-            Norep("You cannot %s %s you are wearing.", word, something);
+            Norep(!strcmp(word, "throw")
+                  ? "You cannot throw something you are wearing."
+                  : "You cannot drop something you are wearing.");
         return FALSE;
     }
     if (obj == uwep && welded(uwep)) {
@@ -677,8 +679,9 @@ canletgo(struct obj *obj, const char *word)
 
             if (bimanual(uwep))
                 hand = makeplural(hand);
-            Norep("You cannot %s %s welded to your %s.", word, something,
-                  hand);
+            Norep(!strcmp(word, "throw")
+                  ? "You cannot throw something welded to your %s."
+                  : "You cannot drop something welded to your %s.", hand);
         }
         return FALSE;
     }
@@ -704,7 +707,9 @@ canletgo(struct obj *obj, const char *word)
     }
     if (obj->owornmask & W_SADDLE) {
         if (*word)
-            You("cannot %s %s you are sitting on.", word, something);
+            You(!strcmp(word, "throw")
+                ? "cannot throw something you are sitting on."
+                : "cannot drop something you are sitting on.");
         return FALSE;
     }
     return TRUE;

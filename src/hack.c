@@ -1569,7 +1569,7 @@ trapmove(
             if (u.usteed)
                 Norep("%s is %s.", upstart(steedname), predicament);
             else
-                Norep("You are %s.", predicament);
+                Norep("You are %s.", i18n_gettext(predicament));
         }
         /* [why does diagonal movement give quickest escape?] */
         if ((u.dx && u.dy) || !rn2(5))
@@ -1597,7 +1597,7 @@ trapmove(
                 if (u.usteed)
                     Norep("%s is %s.", upstart(steedname), predicament);
                 else
-                    Norep("You are %s.", predicament);
+                    Norep("You are %s.", i18n_gettext(predicament));
             }
         } else {
             if (u.usteed)
@@ -1612,7 +1612,7 @@ trapmove(
             if (u.usteed)
                 Norep("%s is %s.", upstart(steedname), predicament);
             else
-                Norep("You are %s.", predicament);
+                Norep("You are %s.", i18n_gettext(predicament));
         }
         if (!is_lava(x, y)) {
             u.utrap--;

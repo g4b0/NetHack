@@ -54394,7 +54394,7 @@ msgstr "Accidenti!  %{^}1$s ti mordono %{the}2$s!"
 
 #: src/timeout.c:1309
 msgid "You trip over it."
-msgstr "Inciampi in esso."
+msgstr "Ci inciampi."
 
 #: src/timeout.c:1310
 msgid "You flounder."
@@ -54402,7 +54402,7 @@ msgstr "Annaspi."
 
 #: src/timeout.c:1311
 msgid "You trip over them."
-msgstr "Inciampi in essi."
+msgstr "Ci inciampi."
 
 #: src/timeout.c:1311
 msgid "You trip over your own elbow."
@@ -76452,3 +76452,47 @@ msgstr "%s invisibile"
 msgctxt "monnam"
 msgid "saddled %s"
 msgstr "%s sellat%{1:o|a|i|e}"
+
+#: src/insight.c:2528
+msgid " You haven't violated any of the special Sokoban rules."
+msgstr " Non hai violato nessuna delle regole speciali di Sokoban."
+
+#: src/insight.c:2527
+msgid " You have used %s wish (for an artifact)."
+msgstr " Hai usato %s desiderio (per un artefatto)."
+
+#: src/insight.c:2527
+msgid " You used %s wish (for an artifact)."
+msgstr " Hai usato %s desiderio (per un artefatto)."
+
+#: src/insight.c:2527
+msgid " You have used %s wishes (%s for an artifact)."
+msgstr " Hai usato %s desideri (%s per un artefatto)."
+
+#: src/insight.c:2527
+msgid " You used %s wishes (%s for an artifact)."
+msgstr " Hai usato %s desideri (%s per un artefatto)."
+
+#: src/insight.c:2527
+msgid " You have used %s wishes (%s for artifacts)."
+msgstr " Hai usato %s desideri (%s per artefatti)."
+
+#: src/insight.c:2527
+msgid " You used %s wishes (%s for artifacts)."
+msgstr " Hai usato %s desideri (%s per artefatti)."
+
+#: src/insight.c:2527
+msgid " You have used %s wishes (all for artifacts)."
+msgstr " Hai usato %s desideri (tutti per artefatti)."
+
+#: src/insight.c:2527
+msgid " You used %s wishes (all for artifacts)."
+msgstr " Hai usato %s desideri (tutti per artefatti)."
+
+#: src/insight.c:2527
+msgid " You have used %s wishes (both for artifacts)."
+msgstr " Hai usato %s desideri (entrambi per artefatti)."
+
+#: src/insight.c:2527
+msgid " You used %s wishes (both for artifacts)."
+msgstr " Hai usato %s desideri (entrambi per artefatti)."

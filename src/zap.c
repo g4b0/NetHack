@@ -23,6 +23,7 @@ staticfn void zhitu(int, int, const char *, coordxy, coordxy) NO_NNARGS;
 staticfn void revive_egg(struct obj *) NONNULLARG1;
 staticfn boolean zap_steed(struct obj *) NONNULLARG1;
 staticfn void skiprange(int, int *, int *) NONNULLPTRS;
+staticfn const char *flash_name(int);
 staticfn void maybe_explode_trap(struct trap *, struct obj *,
                                boolean *) NONNULLARG3;
 staticfn void zap_map(coordxy, coordxy, struct obj *) NONNULLARG3;
@@ -4880,7 +4881,7 @@ dobuzz(
         if (!u.ustuck) {
             u.uswallow = 0;
         } else {
-            pline("%s rips into %s%s", The(flash_str(fltyp, FALSE)),
+            pline("%s rips into %s%s", The(flash_name(fltyp)),
                   mon_nam(u.ustuck), exclam(tmp));
             /* Using disintegration from the inside only makes a hole... */
             if (tmp == MAGIC_COOKIE)
@@ -4944,7 +4945,7 @@ dobuzz(
             if (!forcemiss && zap_hit(find_mac(mon), spell_type)) {
                 if (mon_reflects(mon, (char *) 0)) {
                     if (cansee(mon->mx, mon->my)) {
-                        hit(flash_str(fltyp, FALSE), mon, exclam(0));
+                        hit(flash_name(fltyp), mon, exclam(0));
                         shieldeff(mon->mx, mon->my);
                         (void) mon_reflects(mon,
                                             "But it reflects from %s %s!");
@@ -4959,7 +4960,7 @@ dobuzz(
                     if (is_rider(mon->data)
                         && abs(type) == ZT_BREATH(ZT_DEATH)) {
                         if (canseemon(mon)) {
-                            hit(flash_str(fltyp, FALSE), mon, ".");
+                            hit(flash_name(fltyp), mon, ".");
                             pline("%s disintegrates.", Monnam(mon));
                             pline("%s body reintegrates before your %s!",
                                   s_suffix(Monnam(mon)),
@@ -4973,7 +4974,7 @@ dobuzz(
                     }
                     if (mon->data == &mons[PM_DEATH] && damgtype == ZT_DEATH) {
                         if (canseemon(mon)) {
-                            hit(flash_str(fltyp, FALSE), mon, ".");
+                            hit(flash_name(fltyp), mon, ".");
                             pline(type == ZT_BREATH(ZT_DEATH)
                                   ? "%s absorbs the deadly blast!"
                                   : "%s absorbs the deadly ray!",
@@ -5006,7 +5007,7 @@ dobuzz(
                         if (!otmp) {
                             /* normal non-fatal hit */
                             if (sayhit || canseemon(mon))
-                                hit(flash_str(fltyp, FALSE), mon, exclam(tmp));
+                                hit(flash_name(fltyp), mon, exclam(tmp));
                         } else {
                             /* some armor was destroyed; no damage done */
                             if (canseemon(mon))
@@ -5025,7 +5026,7 @@ dobuzz(
             } else {
                 if (saymiss
                     || (canseemon(mon) && !disguised_as_non_mon(mon)))
-                    miss(flash_str(fltyp, FALSE), mon);
+                    miss(flash_name(fltyp), mon);
             }
         } else if (u_at(sx, sy) && range >= 0) {
             nomul(0);
@@ -5035,7 +5036,7 @@ dobuzz(
             } else if (!forcemiss && zap_hit((int) u.uac, 0)) {
                 range -= 2;
                 pline_dir(xytodir(-dx, -dy), "%s hits you!",
-                          The(flash_str(fltyp, FALSE)));
+                          The(flash_name(fltyp)));
                 if (Reflecting) {
                     if (!Blind) {
                         (void) ureflects("But %s reflects from your %s!",
@@ -5054,7 +5055,7 @@ dobuzz(
                     monstunseesu(M_SEEN_REFL);
                 }
             } else if (!Blind) {
-                pline("%s whizzes by you!", The(flash_str(fltyp, FALSE)));
+                pline("%s whizzes by you!", The(flash_name(fltyp)));
             } else if (damgtype == ZT_LIGHTNING) {
                 Your("%s tingles.", body_part(ARM));
             }
@@ -5080,7 +5081,7 @@ dobuzz(
                 || fireball) {
                 if (Is_airlevel(&u.uz)) { /* nothing to bounce off of */
                     pline_The("%s vanishes into the aether!",
-                              flash_str(fltyp, FALSE));
+                              flash_name(fltyp));
                     if (fireball)
                         type = ZT_WAND(ZT_FIRE); /* skip pending fireball */
                     break;
@@ -5090,7 +5091,7 @@ dobuzz(
                     break; /* fireballs explode before the obstacle */
                 } else
                     pline_The("%s bounces!",
-                              i18n_term("zap", flash_str(fltyp, FALSE), 1L));
+                              flash_name(fltyp));
             }
             bounce_dir(sx, sy, &dx, &dy, bchance);
             tmp_at(DISP_CHANGE, zapdir_to_glyph(dx, dy, hdmgtype));
@@ -6569,6 +6570,14 @@ flash_str(
         Strcpy(fltxt, flash_types[typ]);
     }
     return fltxt;
+}
+
+/* flash_str() as a noun of the language, for the sentences that say what
+   hits, misses or bounces; killers and the files keep flash_str() */
+staticfn const char *
+flash_name(int typ)
+{
+    return i18n_term("zap", flash_str(typ, FALSE), 1L);
 }
 
 /*zap.c*/

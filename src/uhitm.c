@@ -5903,7 +5903,7 @@ hmonas(struct monst *mon)
                         && (mon->data->mlet == S_ZOMBIE
                             || mon->data->mlet == S_MUMMY)
                         && rn2(5) && !Sick_resistance) {
-                        You_feel("%ssick.", (Sick) ? "very " : "");
+                        You_feel((Sick) ? "very sick." : "sick.");
                         mdamageu(mon, rnd(8));
                     }
                 }

@@ -28513,7 +28513,7 @@ msgstr " Di solito eri mancin%{u:o|a}."
 #. ^X or #conduct line
 #: src/insight.c:801
 msgid " You have just started your adventure."
-msgstr " La tua avventura è appena cominciata."
+msgstr " La tua avventura è appena iniziata."
 
 # ^X location line, composed in insight.c; the name is enl_name()'s
 #. FRAGMENT?
@@ -28610,7 +28610,7 @@ msgstr " Ti trovavi %{the:in}1$s, al livello %2$s, una sala molto grande."
 #. ^X or #conduct line
 #: src/insight.c:844
 msgid " You had just started your adventure."
-msgstr " La tua avventura era appena cominciata."
+msgstr " La tua avventura era appena iniziata."
 
 #. FRAGMENT?
 #. ^X or #conduct line
@@ -31903,7 +31903,7 @@ msgstr " Non hai mai avuto un animale domestico."
 #. ^X or #conduct line
 #: src/insight.c:2378
 msgid " You started without possessions."
-msgstr " Hai cominciato senza averi."
+msgstr " Hai iniziato senza averi."
 
 #. FRAGMENT?
 #. ^X or #conduct line

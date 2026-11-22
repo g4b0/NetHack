@@ -10761,7 +10761,7 @@ msgstr "Smetti di %s."
 #. prompt
 #: src/allmain.c:856
 msgid "Continue rerolling?"
-msgstr "Continui a ripetere il sorteggio?"
+msgstr "Vuoi continuare a ripetere il sorteggio?"
 
 # JOKE: undead studio audience
 #: src/allmain.c:915
@@ -15926,7 +15926,7 @@ msgstr "Sogni di avvertire un mostro che non vedi!"
 
 #: src/detect.c:2024
 msgid "What are you looking for?  The exit?"
-msgstr "Che cosa stai cercando?  L'uscita?"
+msgstr "Cosa stai cercando?  L'uscita?"
 
 #: src/detect.c:2051
 msgid "You find a hidden door."
@@ -41430,7 +41430,7 @@ msgstr "%1$s è vuot%{1:o|a|i|e}.  Che cosa vuoi farne?"
 #: src/pickup.c:3119
 #, c-format
 msgid "Do what with %s?"
-msgstr "Che cosa vuoi fare con %s?"
+msgstr "Cosa vuoi fare con %s?"
 
 #. a verb of the item questions
 #: src/pickup.c:3213
@@ -46068,7 +46068,7 @@ msgstr "Non ti è permesso sterminare %{the}1$s."
 #. prompt
 #: src/read.c:2867
 msgid "What type of monster do you want to genocide?"
-msgstr "Quale tipo di mostro vuoi sterminare?"
+msgstr "Che tipo di mostro vuoi sterminare?"
 
 #. prompt
 #: src/read.c:2921
@@ -46076,7 +46076,7 @@ msgid ""
 "What type of monster do you want to genocide? [enter the name of a type of "
 "monster, or '?']"
 msgstr ""
-"Quale tipo di mostro vuoi sterminare? [digita il nome di un tipo di mostro, "
+"Che tipo di mostro vuoi sterminare? [digita il nome di un tipo di mostro, "
 "oppure '?']"
 
 #. prompt
@@ -46085,7 +46085,7 @@ msgid ""
 "What type of monster do you want to genocide? [enter '?' to see previous "
 "genocides]"
 msgstr ""
-"Quale tipo di mostro vuoi sterminare? [digita '?' per vedere gli stermini "
+"Che tipo di mostro vuoi sterminare? [digita '?' per vedere gli stermini "
 "precedenti]"
 
 #: src/read.c:2921
@@ -46164,7 +46164,7 @@ msgstr "Senti una zaffata di uova marce."
 #. prompt
 #: src/read.c:3387
 msgid "Create what kind of monster?"
-msgstr "Quale tipo di mostro vuoi creare?"
+msgstr "Che tipo di mostro vuoi creare?"
 
 #: src/read.c:3399
 msgid "Try again (type * for random, ESC to cancel)."
@@ -47970,7 +47970,7 @@ msgstr "Non hai nemmeno abbastanza oro per questo!"
 #. prompt
 #: src/save.c:46
 msgid "Really save?"
-msgstr "Salvare davvero?"
+msgstr "Vuoi davvero salvare?"
 
 #: src/save.c:52
 msgid "Saving..."

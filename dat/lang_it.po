@@ -51772,43 +51772,43 @@ msgstr "Per un momento senti la pelle calda."
 #: src/spell.c:1176
 #, c-format
 msgid "The mist around you begins to shimmer with %s haze."
-msgstr "La nebbia intorno a te comincia a brillare di una foschia %{=fs}1$s."
+msgstr "La nebbia intorno a te inizia a brillare di una foschia %{=fs}1$s."
 
 #. %1$s = an(hgolden)
 #: src/spell.c:1179
 #, c-format
 msgid "The maelstrom around you begins to shimmer with %s haze."
-msgstr "Il vortice intorno a te comincia a brillare di una foschia %{=fs}1$s."
+msgstr "Il vortice intorno a te inizia a brillare di una foschia %{=fs}1$s."
 
 #. %1$s = an(hgolden)
 #: src/spell.c:1182
 #, c-format
 msgid "The folds around you begins to shimmer with %s haze."
-msgstr "Le pieghe intorno a te cominciano a brillare di una foschia %{=fs}1$s."
+msgstr "Le pieghe intorno a te iniziano a brillare di una foschia %{=fs}1$s."
 
 #. %1$s = an(hgolden)
 #: src/spell.c:1185
 #, c-format
 msgid "The maw around you begins to shimmer with %s haze."
-msgstr "Le fauci intorno a te cominciano a brillare di una foschia %{=fs}1$s."
+msgstr "Le fauci intorno a te iniziano a brillare di una foschia %{=fs}1$s."
 
 #. %1$s = an(hgolden)
 #: src/spell.c:1188
 #, c-format
 msgid "The ooze around you begins to shimmer with %s haze."
-msgstr "La melma intorno a te comincia a brillare di una foschia %{=fs}1$s."
+msgstr "La melma intorno a te inizia a brillare di una foschia %{=fs}1$s."
 
 #. %1$s = hliquid("water") [liquid: noun], %2$s = an(hgolden)
 #: src/spell.c:1191
 #, c-format
 msgid "The %s around you begins to shimmer with %s haze."
-msgstr "%{^the}1$s intorno a te comincia a brillare di una foschia %{=fs}2$s."
+msgstr "%{^the}1$s intorno a te inizia a brillare di una foschia %{=fs}2$s."
 
 #. %1$s = an(hgolden)
 #: src/spell.c:1194
 #, c-format
 msgid "The cloud around you begins to shimmer with %s haze."
-msgstr "La nuvola intorno a te comincia a brillare di una foschia %{=fs}1$s."
+msgstr "La nuvola intorno a te inizia a brillare di una foschia %{=fs}1$s."
 
 #. %1$s = an(hgolden)
 #: src/spell.c:1197
@@ -51821,13 +51821,13 @@ msgstr ""
 #: src/spell.c:1200
 #, c-format
 msgid "The stone around you begins to shimmer with %s haze."
-msgstr "La pietra intorno a te comincia a brillare di una foschia %{=fs}1$s."
+msgstr "La pietra intorno a te inizia a brillare di una foschia %{=fs}1$s."
 
 #. %1$s = an(hgolden)
 #: src/spell.c:1203
 #, c-format
 msgid "The air around you begins to shimmer with %s haze."
-msgstr "L'aria intorno a te comincia a brillare di una foschia %{=fs}1$s."
+msgstr "L'aria intorno a te inizia a brillare di una foschia %{=fs}1$s."
 
 #: src/spell.c:1252
 msgid "Your knowledge of this spell is twisted."
@@ -58674,11 +58674,11 @@ msgstr "%{^}1$s si salda %{the:a}3$s %{:di}2$s!"
 
 #: src/weapon.c:967
 msgid "Light begins shining nearby."
-msgstr "Una luce comincia a brillare qui vicino."
+msgstr "Una luce inizia a brillare qui vicino."
 
 #: src/weapon.c:967
 msgid "Light begins shining in the distance."
-msgstr "Una luce comincia a brillare in lontananza."
+msgstr "Una luce inizia a brillare in lontananza."
 
 #. %1$s = Yobjnam2(obj, (const char *) 0)
 #: src/weapon.c:1078

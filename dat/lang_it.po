@@ -41414,7 +41414,7 @@ msgstr "Devi %ld %s per la merce perduta."
 #: src/pickup.c:3116
 #, c-format
 msgid "%s is empty.  Do what with it?"
-msgstr "%1$s è vuot%{1:o|a|i|e}.  Che cosa vuoi farne?"
+msgstr "%1$s è vuot%{1:o|a|i|e}.  Cosa vuoi farne?"
 
 #. prompt
 #. %s = yname(container)
@@ -48411,7 +48411,7 @@ msgstr "Qui non sembra esserci nessun negoziante a ricevere il tuo pagamento."
 
 #: src/shk.c:1811
 msgid "You can't see..."
-msgstr "Non puoi vedere..."
+msgstr "Non vedi..."
 
 #. %1$s = Shknam(shkp)
 #: src/shk.c:1830

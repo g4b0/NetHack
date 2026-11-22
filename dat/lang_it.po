@@ -19315,7 +19315,7 @@ msgstr "senza nulla in mano"
 
 #: src/do_wear.c:2846
 msgid "You no longer have ammunition readied."
-msgstr "Non hai più munizioni pronte."
+msgstr "Non hai più munizioni nella faretra."
 
 #: src/do_wear.c:2865
 msgid "You are no longer wielding two weapons at once."
@@ -20233,7 +20233,7 @@ msgstr "lanciare"
 
 #: src/dothrow.c:527
 msgid "You have no ammunition readied."
-msgstr "Non hai munizioni pronte."
+msgstr "Non hai munizioni nella faretra."
 
 # prinv() prefixes
 #. text
@@ -59069,7 +59069,7 @@ msgstr "Non hai un'arma secondaria pronta."
 
 #: src/wield.c:530
 msgid "You have nothing to ready for firing."
-msgstr "Non hai nulla da preparare per il tiro."
+msgstr "Non hai nulla da mettere nella faretra per tirare."
 
 #. a verb of the item questions
 #: src/wield.c:540
@@ -59085,19 +59085,19 @@ msgstr "mettere nella faretra"
 
 #: src/wield.c:545
 msgid "You now have no ammunition readied."
-msgstr "Ora non hai munizioni pronte."
+msgstr "Ora non hai munizioni nella faretra."
 
 #: src/wield.c:549
 msgid "You already have no ammunition readied!"
-msgstr "Non hai già alcuna munizione pronta!"
+msgstr "Non hai già alcuna munizione nella faretra!"
 
 #: src/wield.c:561
 msgid "You can't ready only part of your gold."
-msgstr "Non puoi preparare solo una parte del tuo oro."
+msgstr "Non puoi mettere nella faretra solo una parte del tuo oro."
 
 #: src/wield.c:568
 msgid "That ammunition is already readied!"
-msgstr "Quelle munizioni sono già pronte!"
+msgstr "Quelle munizioni sono già nella faretra!"
 
 #. buffer
 #. %1$d = uwep->quan, %2$s = simpleonames(uwep), %3$d = uwep->quan - 1L
@@ -59108,7 +59108,7 @@ msgstr "Stai impugnando %ld %s.  Ne vuoi mettere %ld nella faretra?"
 
 #: src/wield.c:609
 msgid "You cannot ready that!"
-msgstr "Non puoi preparare quell'oggetto!"
+msgstr "Non puoi mettere nella faretra quell'oggetto!"
 
 #: src/wield.c:609
 msgid "You cannot fire that!"

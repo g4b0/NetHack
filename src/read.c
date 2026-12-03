@@ -385,9 +385,16 @@ doread(void)
         /* can't read shirt worn under suit (under cloak is ok though) */
         if ((otyp == T_SHIRT || otyp == HAWAIIAN_SHIRT) && uarm
             && scroll == uarmu) {
-            pline("%s shirt is obscured by %s%s.",
-                  scroll->unpaid ? "That" : "Your", shk_your(buf, uarm),
-                  suit_simple_name(uarm));
+            /* an owner other than "your " keeps the composed sentence */
+            if (!strcmp(shk_your(buf, uarm), "your "))
+                pline(scroll->unpaid
+                          ? "That shirt is obscured by your %s."
+                          : "Your shirt is obscured by your %s.",
+                      suit_simple_name(uarm));
+            else
+                pline("%s shirt is obscured by %s%s.",
+                      scroll->unpaid ? "That" : "Your", shk_your(buf, uarm),
+                      suit_simple_name(uarm));
             return ECMD_OK;
         }
         if (otyp == HAWAIIAN_SHIRT) {
@@ -1214,12 +1221,25 @@ seffect_enchant_armor(struct obj **sobjp)
     s = scursed ? -otmp->spe : otmp->spe;
     if (s > (special_armor ? 5 : 3) && rn2(s)) {
         otmp->in_use = TRUE;
-        pline("%s violently %s%s%s for a while, then %s.", Yname2(otmp),
-              otense(otmp, Blind ? "vibrate" : "glow"),
-              (!Blind && !same_color) ? " " : "",
-              (Blind || same_color) ? "" : hcolor(scursed ? NH_BLACK
-                                                  : NH_SILVER),
-              otense(otmp, "evaporate"));
+        /* a blind hero and a color that is not named keep the composed
+           sentence */
+        if (!Blind && !same_color) {
+            const char *color = hcolor(scursed ? NH_BLACK : NH_SILVER);
+
+            if (is_plural(otmp))
+                pline("%s violently glow %s for a while, then evaporate.",
+                      Yname2(otmp), color);
+            else
+                pline("%s violently glows %s for a while, then evaporates.",
+                      Yname2(otmp), color);
+        } else {
+            pline("%s violently %s%s%s for a while, then %s.", Yname2(otmp),
+                  otense(otmp, Blind ? "vibrate" : "glow"),
+                  (!Blind && !same_color) ? " " : "",
+                  (Blind || same_color) ? "" : hcolor(scursed ? NH_BLACK
+                                                      : NH_SILVER),
+                  otense(otmp, "evaporate"));
+        }
         remove_worn_item(otmp, FALSE);
         useup(otmp);
         return;
@@ -1286,13 +1306,37 @@ seffect_enchant_armor(struct obj **sobjp)
             maybe_adjust_light(otmp, old_light);
         return;
     }
-    pline("%s %s%s%s%s for a %s.", Yname2(otmp),
-          (s == 0) ? "violently " : "",
-          otense(otmp, Blind ? "vibrate" : "glow"),
-          (!Blind && !same_color) ? " " : "",
-          (Blind || same_color)
-          ? "" : hcolor(scursed ? NH_BLACK : NH_SILVER),
-          (s * s > 1) ? "while" : "moment");
+    if (!Blind && !same_color) {
+        const char *color = hcolor(scursed ? NH_BLACK : NH_SILVER);
+
+        if (is_plural(otmp)) {
+            if (s == 0)
+                pline("%s violently glow %s for a moment.", Yname2(otmp),
+                      color);
+            else if (s * s > 1)
+                pline("%s glow %s for a while.", Yname2(otmp), color);
+            else
+                pline("%s glow %s for a moment.", Yname2(otmp), color);
+        } else {
+            if (s == 0)
+                pline("%s violently glows %s for a moment.", Yname2(otmp),
+                      color);
+            else if (s * s > 1)
+                pline("%s glows %s for a while.", Yname2(otmp), color);
+            else
+                pline("%s glows %s for a moment.", Yname2(otmp), color);
+        }
+    } else {
+        /* a blind hero and a color that is not named keep the composed
+           sentence */
+        pline("%s %s%s%s%s for a %s.", Yname2(otmp),
+              (s == 0) ? "violently " : "",
+              otense(otmp, Blind ? "vibrate" : "glow"),
+              (!Blind && !same_color) ? " " : "",
+              (Blind || same_color)
+              ? "" : hcolor(scursed ? NH_BLACK : NH_SILVER),
+              (s * s > 1) ? "while" : "moment");
+    }
     /* [this cost handling will need updating if shop pricing is
        ever changed to care about curse/bless status of armor] */
     if (s < 0)
@@ -1689,11 +1733,17 @@ seffect_enchant_weapon(struct obj **sobjp)
             uwep->rknown = FALSE;
             Your("weapon feels warm for a moment.");
         } else {
+            const char *color = hcolor(scursed ? NH_PURPLE : NH_GOLDEN);
+
             uwep->rknown = TRUE;
-            pline("%s covered by a %s %s %s!", Yobjnam2(uwep, "are"),
-                  scursed ? "mottled" : "shimmering",
-                  hcolor(scursed ? NH_PURPLE : NH_GOLDEN),
-                  scursed ? "glow" : "shield");
+            if (is_plural(uwep))
+                pline(scursed ? "%s are covered by a mottled %s glow!"
+                              : "%s are covered by a shimmering %s shield!",
+                      Yobjnam2(uwep, (char *) 0), color);
+            else
+                pline(scursed ? "%s is covered by a mottled %s glow!"
+                              : "%s is covered by a shimmering %s shield!",
+                      Yobjnam2(uwep, (char *) 0), color);
         }
         if (new_erodeproof && (uwep->oeroded || uwep->oeroded2)) {
             uwep->oeroded = uwep->oeroded2 = 0;
@@ -2819,8 +2869,15 @@ do_class_genocide(void)
                     if (i == gu.urole.mnum || i == gu.urace.mnum) {
                         u.uhp = -1;
                         if (Upolyd) {
-                            if (!feel_dead++)
-                                You_feel("%s inside.", udeadinside());
+                            if (!feel_dead++) {
+                                const char *dead = udeadinside();
+
+                                You_feel(!strcmp(dead, "dead")
+                                         ? "dead inside."
+                                         : !strcmp(dead, "condemned")
+                                           ? "condemned inside."
+                                           : "empty inside.");
+                            }
                         } else {
                             if (!feel_dead++)
                                 urgent_pline("You die.");

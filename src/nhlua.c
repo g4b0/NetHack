@@ -69,6 +69,7 @@ staticfn int nhl_rip(lua_State *);
 staticfn int nhl_copynchars(lua_State *);
 staticfn int nhl_gettext(lua_State *);
 staticfn int nhl_ngettext(lua_State *);
+staticfn void nhl_i18n_check_args(lua_State *, int, const char *);
 staticfn int nhl_language(lua_State *);
 staticfn int nhl_datafile(lua_State *);
 staticfn int nhl_randtext(lua_State *);
@@ -1165,6 +1166,26 @@ nhl_ngettext(lua_State *L)
     return 1;
 }
 
+/* the format of nh.i18n_format goes to a printf, so what it expects must be
+   exactly what it gets: a Lua string where it reads a char *, a Lua integer
+   where it reads an int, and nothing it cannot read (%n, %f, ...); raise a
+   Lua error otherwise, before anything is formatted */
+staticfn void
+nhl_i18n_check_args(lua_State *L, int fmtidx, const char *fmt)
+{
+    char types[3];
+    int i, n = lua_gettop(L) - fmtidx;
+
+    if (i18n_fmt_types(fmt, types, 3) != n)
+        nhl_error(L, "Bad format or wrong number of args");
+    for (i = 0; i < n; ++i) {
+        if (types[i] == 's' ? lua_type(L, fmtidx + 1 + i) != LUA_TSTRING
+            : ((types[i] != 'i' && types[i] != 'u')
+               || !lua_isinteger(L, fmtidx + 1 + i)))
+            nhl_error(L, "Arg does not match the format");
+    }
+}
+
 /* language() returns the current language code, "" for none;
    language("it") loads that language first; the second result is the
    number of catalog entries that could not be used */
@@ -1258,6 +1279,7 @@ nhl_i18n_format_common(lua_State *L, int fmtidx, size_t siz,
     int (*snp)(char *, size_t, const char *, ...)
         = fit ? i18n_snprintf_fit : i18n_snprintf;
 
+    nhl_i18n_check_args(L, fmtidx, fmt);
     if (n > 3)
         nhl_error(L, "Wrong args");
     for (i = 0; i < n; ++i) {

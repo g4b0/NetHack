@@ -518,9 +518,12 @@ explode(
                 } else if (cansee(xx, yy)) {
                     if (mtmp->m_ap_type)
                         seemimic(mtmp);
-                    pline("%s is caught in the %s%s!", Monnam(mtmp), 
-                          unmorphed_str ? s_suffix(unmorphed_str) : str,
-                          unmorphed_str ? " explosion" : "");
+                    if (unmorphed_str)
+                        pline("%s is caught in the %s explosion!",
+                              Monnam(mtmp), s_suffix(unmorphed_str));
+                    else
+                        pline("%s is caught in the %s!", Monnam(mtmp),
+                              i18n_gettext(str));
                 }
 
                 itemdmg = destroy_items(mtmp, (int) adtyp, dam);
@@ -548,10 +551,13 @@ explode(
 
                     if (resist(mtmp, olet, 0, FALSE)) {
                         /* inside_engulfer: <xx,yy> == <u.ux,u.uy> */
-                        if (cansee(xx, yy) || inside_engulfer)
-                            pline("%s resists the %s%s!", Monnam(mtmp),
-                                  unmorphed_str ? s_suffix(unmorphed_str) : str,
-                                  unmorphed_str ? " explosion" : "");
+                        if ((cansee(xx, yy) || inside_engulfer)
+                            && unmorphed_str)
+                            pline("%s resists the %s explosion!",
+                                  Monnam(mtmp), s_suffix(unmorphed_str));
+                        else if (cansee(xx, yy) || inside_engulfer)
+                            pline("%s resists the %s!", Monnam(mtmp),
+                                  i18n_gettext(str));
                         mdam = (dam + 1) / 2;
                     }
                     /* if grabber is reaching into hero's spot and
@@ -615,9 +621,11 @@ explode(
                 } while (*hallu_buf != lowc(*hallu_buf));
                 str = hallu_buf;
             }
-            You("are caught in the %s%s!",
-                unmorphed_str ? s_suffix(unmorphed_str) : str,
-                unmorphed_str ? " explosion" : "");
+            if (unmorphed_str)
+                You("are caught in the %s explosion!",
+                    s_suffix(unmorphed_str));
+            else
+                You("are caught in the %s!", i18n_gettext(str));
             iflags.last_msg = PLNMSG_CAUGHT_IN_EXPLOSION;
         }
         /* do property damage first, in case we end up leaving bones */

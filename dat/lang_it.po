@@ -20840,12 +20840,6 @@ msgstr "Ti pietrifichi."
 msgid "The silver sears you!"
 msgstr "L'argento ti brucia!"
 
-#. %1$s = Tobjnam(obj, "slip")
-#: src/dothrow.c:1622
-#, c-format
-msgid "%s as you throw it!"
-msgstr "%{}1$s ti sfugg%{1:e|e|ono|ono} di mano mentre l%{1:o|a|i|e} lanci!"
-
 #. %1$s = the(xname(obj))
 #: src/dothrow.c:1641
 #, c-format
@@ -77498,3 +77492,747 @@ msgstr "Il tuo abbraccio passa innocuamente attraverso %s."
 #, c-format
 msgid "That %s is really %s!"
 msgstr "%{^this}1$s è in realtà %2$s!"
+#: src/allmain.c:1019
+msgid "You're back, but you still feel dead inside."
+msgstr "Sei tornat%{u:o|a}, ma dentro ti senti ancora mort%{u:o|a}."
+
+#: src/allmain.c:1021
+msgid "You're back, but you still feel condemned inside."
+msgstr "Sei tornat%{u:o|a}, ma dentro ti senti ancora condannat%{u:o|a}."
+
+#: src/allmain.c:1023
+msgid "You're back, but you still feel empty inside."
+msgstr "Sei tornat%{u:o|a}, ma dentro ti senti ancora vuot%{u:o|a}."
+
+#: src/dog.c:850
+msgid "Its leash suddenly comes loose."
+msgstr "Il guinzaglio si stacca all'improvviso."
+
+#: src/dog.c:852
+msgid "Her leash suddenly comes loose."
+msgstr "Il guinzaglio di lei si stacca all'improvviso."
+
+#: src/dog.c:854
+msgid "His leash suddenly comes loose."
+msgstr "Il guinzaglio di lui si stacca all'improvviso."
+
+#. %1$s = Monnam(mtmp), %2$s = body_part(EYE) [body part: noun]
+#: src/dog.c:1334
+#, c-format
+msgid "%s seems unable to look you in the %s."
+msgstr "%1$s sembra non riuscire a sostenere il tuo sguardo."
+
+#. %1$s = Monnam(mtmp), %2$s = body_part(EYE) [body part: noun]
+#: src/dog.c:1337
+#, c-format
+msgid "%s refuses to look you in the %s."
+msgstr "%1$s si rifiuta di sostenere il tuo sguardo."
+
+#. whole message given as the argument of "%s"
+#: src/dokick.c:37 src/dokick.c:1694
+msgid "The adjacent object falls down the stairs."
+msgstr "L'oggetto adiacente cade giù per le scale."
+
+#. whole message given as the argument of "%s"
+#: src/dokick.c:38 src/dokick.c:1694
+msgid "The adjacent object falls down the ladder."
+msgstr "L'oggetto adiacente cade giù per la scala a pioli."
+
+#. whole message given as the argument of "%s"
+#: src/dokick.c:39 src/dokick.c:1694
+msgid "The adjacent object falls through the trap door."
+msgstr "L'oggetto adiacente cade nella botola."
+
+#. whole message given as the argument of "%s"
+#: src/dokick.c:40 src/dokick.c:1694
+msgid "The adjacent object falls through the hole."
+msgstr "L'oggetto adiacente cade nel buco."
+
+#. whole message given as the argument of "%s"
+#: src/dokick.c:41 src/dokick.c:1694
+msgid "All the adjacent objects fall down the stairs."
+msgstr "Tutti gli oggetti adiacenti cadono giù per le scale."
+
+#. whole message given as the argument of "%s"
+#: src/dokick.c:42 src/dokick.c:1694
+msgid "All the adjacent objects fall down the ladder."
+msgstr "Tutti gli oggetti adiacenti cadono giù per la scala a pioli."
+
+#. whole message given as the argument of "%s"
+#: src/dokick.c:43 src/dokick.c:1694
+msgid "All the adjacent objects fall through the trap door."
+msgstr "Tutti gli oggetti adiacenti cadono nella botola."
+
+#. whole message given as the argument of "%s"
+#: src/dokick.c:44 src/dokick.c:1694
+msgid "All the adjacent objects fall through the hole."
+msgstr "Tutti gli oggetti adiacenti cadono nel buco."
+
+#. whole message given as the argument of "%s"
+#: src/dokick.c:47 src/dokick.c:1694
+msgid "One of the adjacent objects falls down the stairs."
+msgstr "Uno degli oggetti adiacenti cade giù per le scale."
+
+#. whole message given as the argument of "%s"
+#: src/dokick.c:48 src/dokick.c:1694
+msgid "One of the adjacent objects falls down the ladder."
+msgstr "Uno degli oggetti adiacenti cade giù per la scala a pioli."
+
+#. whole message given as the argument of "%s"
+#: src/dokick.c:49 src/dokick.c:1694
+msgid "One of the adjacent objects falls through the trap door."
+msgstr "Uno degli oggetti adiacenti cade nella botola."
+
+#. whole message given as the argument of "%s"
+#: src/dokick.c:50 src/dokick.c:1694
+msgid "One of the adjacent objects falls through the hole."
+msgstr "Uno degli oggetti adiacenti cade nel buco."
+
+#. whole message given as the argument of "%s"
+#: src/dokick.c:51 src/dokick.c:1694
+msgid "Some of the adjacent objects fall down the stairs."
+msgstr "Alcuni degli oggetti adiacenti cadono giù per le scale."
+
+#. whole message given as the argument of "%s"
+#: src/dokick.c:52 src/dokick.c:1694
+msgid "Some of the adjacent objects fall down the ladder."
+msgstr "Alcuni degli oggetti adiacenti cadono giù per la scala a pioli."
+
+#. whole message given as the argument of "%s"
+#: src/dokick.c:53 src/dokick.c:1694
+msgid "Some of the adjacent objects fall through the trap door."
+msgstr "Alcuni degli oggetti adiacenti cadono nella botola."
+
+#. whole message given as the argument of "%s"
+#: src/dokick.c:54 src/dokick.c:1694
+msgid "Some of the adjacent objects fall through the hole."
+msgstr "Alcuni degli oggetti adiacenti cadono nel buco."
+
+#. %1$s = obuf
+#: src/dokick.c:59 src/dokick.c:75
+#, c-format
+msgid "%s falls down the stairs."
+msgstr "%{^}1$s cade giù per le scale."
+
+#. %1$s = obuf
+#: src/dokick.c:60 src/dokick.c:75
+#, c-format
+msgid "%s falls down the ladder."
+msgstr "%{^}1$s cade giù per la scala a pioli."
+
+#. %1$s = obuf
+#: src/dokick.c:61 src/dokick.c:75
+#, c-format
+msgid "%s falls through the trap door."
+msgstr "%{^}1$s cade nella botola."
+
+#. %1$s = obuf
+#: src/dokick.c:62 src/dokick.c:75
+#, c-format
+msgid "%s falls through the hole."
+msgstr "%{^}1$s cade nel buco."
+
+#. %1$s = obuf
+#: src/dokick.c:63 src/dokick.c:75
+#, c-format
+msgid "%s fall down the stairs."
+msgstr "%{^}1$s cadono giù per le scale."
+
+#. %1$s = obuf
+#: src/dokick.c:64 src/dokick.c:75
+#, c-format
+msgid "%s fall down the ladder."
+msgstr "%{^}1$s cadono giù per la scala a pioli."
+
+#. %1$s = obuf
+#: src/dokick.c:65 src/dokick.c:75
+#, c-format
+msgid "%s fall through the trap door."
+msgstr "%{^}1$s cadono nella botola."
+
+#. %1$s = obuf
+#: src/dokick.c:66 src/dokick.c:75
+#, c-format
+msgid "%s fall through the hole."
+msgstr "%{^}1$s cadono nel buco."
+
+#: src/dokick.c:1688
+msgid "From the impact, the other object falls."
+msgstr "Per l'impatto, l'altro oggetto cade."
+
+#: src/dokick.c:1688
+msgid "From the impact, the other objects fall."
+msgstr "Per l'impatto, gli altri oggetti cadono."
+
+#: src/dokick.c:1691
+msgid "From the impact, another object falls."
+msgstr "Per l'impatto, cade un altro oggetto."
+
+#: src/dokick.c:1691
+msgid "From the impact, other objects fall."
+msgstr "Per l'impatto, cadono altri oggetti."
+
+#. %1$s = Tobjnam(obj, (char *) 0)
+#: src/dothrow.c:1659
+#, c-format
+msgid "%s misfire!"
+msgstr "%{^}1$s %{1:fa|fa|fanno|fanno} cilecca!"
+
+#. %1$s = Tobjnam(obj, (char *) 0)
+#: src/dothrow.c:1668
+#, c-format
+msgid "%s slip as you throw it!"
+msgstr "%{^}1$s ti sfugg%{1:e|e|ono|ono} di mano mentre l%{1:o|a|i|e} lanci!"
+
+#. %1$s = Tobjnam(obj, (char *) 0)
+#: src/dothrow.c:1671
+#, c-format
+msgid "%s slips as you throw it!"
+msgstr "%{^}1$s ti sfugg%{1:e|e|ono|ono} di mano mentre l%{1:o|a|i|e} lanci!"
+
+#. %1$s = eyes
+#: src/dothrow.c:2668
+#, c-format
+msgid "Your %s water."
+msgstr "Ti lacrimano %{the}1$s."
+
+#. %1$s = eyes
+#: src/dothrow.c:2670
+#, c-format
+msgid "Your %s waters."
+msgstr "Ti lacrima %{the}1$s."
+
+#. %1$s = filename
+#: src/files.c:1718
+#, c-format
+msgid "Fork to uncompress %s failed."
+msgstr "Impossibile avviare il processo per decomprimere %s."
+
+#. %1$s = filename
+#: src/files.c:1720
+#, c-format
+msgid "Fork to compress %s failed."
+msgstr "Impossibile avviare il processo per comprimere %s."
+
+#. %1$s = tribtitle
+#: src/files.c:3510
+#, c-format
+msgid "It's an incomprehensible foreign translation of \"%s\"!"
+msgstr "È una traduzione straniera incomprensibile di \"%s\"!"
+
+#. %1$s = tribtitle
+#: src/files.c:3658
+#, c-format
+msgid "It seems to be an incomprehensible foreign translation of \"%s\"!"
+msgstr "Sembra una traduzione straniera incomprensibile di \"%s\"!"
+
+#. %1$s = what
+#: src/makemon.c:1497
+#, c-format
+msgid "%s appears next to you."
+msgstr "%{^}1$s appare accanto a te."
+
+#. %1$s = what
+#: src/makemon.c:1500
+#, c-format
+msgid "%s appears close by."
+msgstr "%{^}1$s appare qui vicino."
+
+#. %1$s = mon_nam(mtmp), %2$s = an(i18n_species(pmname(ptr, Mgender(mtmp)), FALSE)), %3$s = mhe(mtmp)
+#: src/makemon.c:2144
+#, c-format
+msgid "As %s grows up into %s, %s expires!"
+msgstr "Mentre %1$s cresce e diventa %2$s, si estingue!"
+
+#. %1$s = mon_nam(mtmp), %2$s = an(i18n_species(pmname(ptr, Mgender(mtmp)), FALSE)), %3$s = mhe(mtmp)
+#: src/makemon.c:2149
+#, c-format
+msgid "As %s grows up into %s, %s dies!"
+msgstr "Mentre %1$s cresce e diventa %2$s, muore!"
+
+#. FRAGMENT?
+#. %1$s = YMonnam(mtmp), %2$s = an(buf)
+#: src/makemon.c:2171
+#, c-format
+msgid "%s changes into %s."
+msgstr "%1$s si trasforma in %2$s."
+
+#. FRAGMENT?
+#. %1$s = YMonnam(mtmp), %2$s = an(buf)
+#: src/makemon.c:2174
+#, c-format
+msgid "%s becomes %s."
+msgstr "%1$s diventa %2$s."
+
+#. %1$s = YMonnam(mtmp), %2$s = an(buf)
+#: src/makemon.c:2176
+#, c-format
+msgid "%s grows up into %s."
+msgstr "%1$s cresce e diventa %2$s."
+
+#. %1$s = Amonnam(mtmp)
+#: src/minion.c:176
+#, c-format
+msgid "%s appears in a cloud of vapor!"
+msgstr "%{^}1$s appare in una nuvola di vapori!"
+
+#. %1$s = Amonnam(mtmp)
+#: src/minion.c:178
+#, c-format
+msgid "%s appears in a cloud of steam!"
+msgstr "%{^}1$s appare in una nuvola di vapore!"
+
+#. %1$s = Amonnam(mtmp)
+#: src/minion.c:180
+#, c-format
+msgid "%s appears in a shower of sparks!"
+msgstr "%{^}1$s appare in una pioggia di scintille!"
+
+#. %1$s = Amonnam(mtmp)
+#: src/minion.c:183
+#, c-format
+msgid "%s appears in a cloud of dust!"
+msgstr "%{^}1$s appare in una nuvola di polvere!"
+
+#. %1$s = Amonnam(mtmp)
+#: src/minion.c:185
+#, c-format
+msgid "%s appears in a ball of flame!"
+msgstr "%{^}1$s appare in una palla di fuoco!"
+
+#. %1$s = Amonnam(mtmp)
+#: src/minion.c:187
+#, c-format
+msgid "%s appears in a flash of light!"
+msgstr "%{^}1$s appare in un lampo di luce!"
+
+#. %1$s = Amonnam(mtmp)
+#: src/minion.c:189
+#, c-format
+msgid "%s appears in a cloud of smoke!"
+msgstr "%{^}1$s appare in una nuvola di fumo!"
+
+#. %1$s = Amonnam(mtmp)
+#: src/minion.c:317
+#, c-format
+msgid "%s says, \"Good hunting, Sister.\""
+msgstr "%{^}1$s dice: \"Buona caccia, sorella.\""
+
+#. %1$s = Amonnam(mtmp)
+#: src/minion.c:319
+#, c-format
+msgid "%s says, \"Good hunting, Brother.\""
+msgstr "%{^}1$s dice: \"Buona caccia, fratello.\""
+
+#. %1$s = Amonnam(mtmp)
+#: src/minion.c:321
+#, c-format
+msgid "%s signs something."
+msgstr "%{^}1$s comunica qualcosa a gesti."
+
+#: src/mkmaze.c:1513
+msgid "You hear a loud whoosh!"
+msgstr "Senti un forte sibilo!"
+
+#: src/mkmaze.c:1513
+msgid "You hear a whoosh!"
+msgstr "Senti un sibilo!"
+
+#: src/mplayer.c:366
+msgid "\"Talk? -- I can't win, and neither will you!\""
+msgstr "\"Parlare? -- Io non posso vincere, e nemmeno tu!\""
+
+#: src/mplayer.c:369
+msgid "\"Talk? -- You don't deserve to win!\""
+msgstr "\"Parlare? -- Non meriti di vincere!\""
+
+#: src/mplayer.c:372
+msgid "\"Talk? -- Mine should be the honor, not yours!\""
+msgstr "\"Parlare? -- L'onore dovrebbe essere mio, non tuo!\""
+
+#: src/mplayer.c:378
+msgid "\"Talk? -- The low-life wants to talk, eh?\""
+msgstr "\"Parlare? -- La feccia vuole parlare, eh?\""
+
+#: src/mplayer.c:381
+msgid "\"Talk? -- Fight, scum!\""
+msgstr "\"Parlare? -- Combatti, feccia!\""
+
+#: src/mplayer.c:384
+msgid "\"Talk? -- Here is what I have to say!\""
+msgstr "\"Parlare? -- Ecco quello che ho da dire!\""
+
+#. %1$s = Monnam(mtmp), %2$s = i18n_species(eggmon, FALSE)
+#: src/mthrowu.c:403
+#, c-format
+msgid "Splat!  %s is hit with an %s egg!"
+msgstr "Splat!  %1$s viene colpit%{1:o|a|i|e} da un uovo di %2$s!"
+
+#. %1$s = Monnam(mtmp), %2$s = i18n_species(eggmon, FALSE)
+#: src/mthrowu.c:403
+#, c-format
+msgid "Splat!  %s is hit with a %s egg!"
+msgstr "Splat!  %1$s viene colpit%{1:o|a|i|e} da un uovo di %2$s!"
+
+#. %1$s = Monnam(mtmp)
+#: src/mthrowu.c:408
+#, c-format
+msgid "Splat!  %s is hit with an egg!"
+msgstr "Splat!  %s viene colpit%{1:o|a|i|e} da un uovo!"
+
+#. %1$s = Monnam(mtmp)
+#: src/mthrowu.c:511
+#, c-format
+msgid "%s is blinded by the venom."
+msgstr "%s è accecat%{1:o|a|i|e} dal veleno."
+
+#. %1$s = Monnam(mtmp)
+#: src/mthrowu.c:513
+#, c-format
+msgid "%s is blinded by the pie."
+msgstr "%s è accecat%{1:o|a|i|e} dalla torta."
+
+#. %1$s = Tobjnam(otmp, (char *) 0), %2$s = mon_nam(magr), %3$s = mhis(magr), %4$s = makeplural(mbodypart(magr, FOOT)) [body part: noun]
+#: src/mthrowu.c:941
+#, c-format
+msgid "%s return back to %s, landing beneath %s %s."
+msgstr ""
+"%{^}1$s %{1:torna|torna|tornano|tornano} %{:da}2$s, atterrando sotto "
+"%{the}4$s."
+
+#. %1$s = Tobjnam(otmp, (char *) 0), %2$s = mon_nam(magr), %3$s = mhis(magr), %4$s = makeplural(mbodypart(magr, FOOT)) [body part: noun]
+#: src/mthrowu.c:941
+#, c-format
+msgid "%s return back to %s, landing at %s %s."
+msgstr ""
+"%{^}1$s %{1:torna|torna|tornano|tornano} %{:da}2$s, atterrando "
+"%{the:a}4$s."
+
+#. %1$s = Tobjnam(otmp, (char *) 0), %2$s = mon_nam(magr), %3$s = mhis(magr), %4$s = makeplural(mbodypart(magr, FOOT)) [body part: noun]
+#: src/mthrowu.c:948
+#, c-format
+msgid "%s returns back to %s, landing beneath %s %s."
+msgstr ""
+"%{^}1$s %{1:torna|torna|tornano|tornano} %{:da}2$s, atterrando sotto "
+"%{the}4$s."
+
+#. %1$s = Tobjnam(otmp, (char *) 0), %2$s = mon_nam(magr), %3$s = mhis(magr), %4$s = makeplural(mbodypart(magr, FOOT)) [body part: noun]
+#: src/mthrowu.c:948
+#, c-format
+msgid "%s returns back to %s, landing at %s %s."
+msgstr ""
+"%{^}1$s %{1:torna|torna|tornano|tornano} %{:da}2$s, atterrando "
+"%{the:a}4$s."
+
+#. %1$s = Monnam(mtmp)
+#: src/mthrowu.c:1172
+#, c-format
+msgid "%s breathes fragments!"
+msgstr "%s soffia frammenti!"
+
+#. %1$s = Monnam(mtmp)
+#: src/mthrowu.c:1175
+#, c-format
+msgid "%s breathes fire!"
+msgstr "%s soffia fuoco!"
+
+#. %1$s = Monnam(mtmp)
+#: src/mthrowu.c:1178
+#, c-format
+msgid "%s breathes frost!"
+msgstr "%s soffia gelo!"
+
+#. %1$s = Monnam(mtmp)
+#: src/mthrowu.c:1181
+#, c-format
+msgid "%s breathes sleep gas!"
+msgstr "%s soffia gas soporifero!"
+
+#. %1$s = Monnam(mtmp)
+#: src/mthrowu.c:1184
+#, c-format
+msgid "%s breathes a disintegration blast!"
+msgstr "%s emette un soffio disintegrante!"
+
+#. %1$s = Monnam(mtmp)
+#: src/mthrowu.c:1188
+#, c-format
+msgid "%s breathes lightning!"
+msgstr "%s soffia fulmini!"
+
+#. %1$s = Monnam(mtmp)
+#: src/mthrowu.c:1191
+#, c-format
+msgid "%s breathes poison gas!"
+msgstr "%s soffia gas velenoso!"
+
+#. %1$s = Monnam(mtmp)
+#: src/mthrowu.c:1194
+#, c-format
+msgid "%s breathes acid!"
+msgstr "%s sputa acido!"
+
+#: src/o_init.c:993
+msgid "You haven't discovered any items yet."
+msgstr "Non hai ancora scoperto alcun oggetto."
+
+#: src/o_init.c:1062
+msgid "You haven't discovered any unique items or relics yet."
+msgstr "Non hai ancora scoperto alcun oggetto unico o reliquia."
+
+#: src/o_init.c:1077
+msgid "You haven't discovered any artifacts yet."
+msgstr "Non hai ancora scoperto alcun artefatto."
+
+#: src/pager.c:2854
+msgid "Ask about '&' or '?' to get more info.  (For ESC, type it twice.)"
+msgstr ""
+"Chiedi di '&' o '?' per avere maggiori informazioni.  (Per ESC, "
+"premilo due volte.)"
+
+#: src/pager.c:2858
+msgid "Ask about '&' or '?' to get more info."
+msgstr "Chiedi di '&' o '?' per avere maggiori informazioni."
+
+#: src/pickup.c:4238
+msgid "Your box is now empty."
+msgstr "La tua cassa è ora vuota."
+
+#: src/pickup.c:4240
+msgid "The box is now empty."
+msgstr "La cassa è ora vuota."
+
+#. %1$s = corpse_name
+#: src/polyself.c:1931
+#, c-format
+msgid "Hiding under %s is a fatal mistake..."
+msgstr "Nasconderti sotto %1$s è un errore fatale..."
+
+#. %1$s = corpse_name
+#: src/polyself.c:1933
+#, c-format
+msgid "Hiding under %ss is a fatal mistake..."
+msgstr "Nasconderti sotto un mucchio di cadaveri è un errore fatale..."
+
+#: src/priest.c:443
+msgid "A nearby voice intones:"
+msgstr "Una voce vicina intona:"
+
+#. %1$s = Monnam(priest), %2$s = currency(pmoney) [currency: noun]
+#: src/priest.c:623
+#, c-format
+msgid "%s gives you one %s for an ale."
+msgstr "%1$s ti dà %{a}2$s per una birra."
+
+#. %1$s = Monnam(priest), %2$s = currency(pmoney) [currency: noun]
+#: src/priest.c:623
+#, c-format
+msgid "%s gives you two %s for an ale."
+msgstr "%1$s ti dà due %2$s per una birra."
+
+#. %1$s = Monnam(priest)
+#: src/priest.c:627
+#, c-format
+msgid "%s gives you one bit for an ale."
+msgstr "%s ti dà un soldo per una birra."
+
+#. %1$s = Monnam(priest)
+#: src/priest.c:627
+#, c-format
+msgid "%s gives you two bits for an ale."
+msgstr "%s ti dà due soldi per una birra."
+
+#: src/region.c:470
+msgid "You see a gas cloud dissipate."
+msgstr "Vedi una nuvola di gas che si dissolve."
+
+#. You_see variant, selected when Unaware
+#: src/region.c:470
+msgid "You dream that you see a gas cloud dissipate."
+msgstr "Sogni di vedere una nuvola di gas che si dissolve."
+
+#. You_see variant, selected when Blind (and not Unaware)
+#: src/region.c:470
+msgid "You sense a gas cloud dissipate."
+msgstr "Percepisci una nuvola di gas che si dissolve."
+
+#: src/region.c:472
+msgid "You see some gas clouds dissipate."
+msgstr "Vedi delle nuvole di gas che si dissolvono."
+
+#. You_see variant, selected when Unaware
+#: src/region.c:472
+msgid "You dream that you see some gas clouds dissipate."
+msgstr "Sogni di vedere delle nuvole di gas che si dissolvono."
+
+#. You_see variant, selected when Blind (and not Unaware)
+#: src/region.c:472
+msgid "You sense some gas clouds dissipate."
+msgstr "Percepisci delle nuvole di gas che si dissolvono."
+
+#: src/region.c:1203
+msgid "You are enveloped in a cloud of noxious gas!"
+msgstr "Una nuvola di gas nocivo ti avvolge!"
+
+#: src/region.c:1205
+msgid "You are enveloped in a cloud of steam!"
+msgstr "Una nuvola di vapore ti avvolge!"
+
+#. FRAGMENT?
+#: src/rumors.c:578
+msgid "True to her word, the Oracle offhandedly signs: "
+msgstr ""
+"Fedele alla parola data, l'Oracolo comunica a gesti con aria "
+"distaccata: "
+
+#. FRAGMENT?
+#: src/rumors.c:578
+msgid "True to her word, the Oracle offhandedly says: "
+msgstr "Fedele alla parola data, l'Oracolo dice con aria distaccata: "
+
+#. FRAGMENT?
+#: src/rumors.c:581
+msgid "True to her word, the Oracle casually signs: "
+msgstr ""
+"Fedele alla parola data, l'Oracolo comunica a gesti con disinvoltura: "
+
+#. FRAGMENT?
+#: src/rumors.c:581
+msgid "True to her word, the Oracle casually says: "
+msgstr "Fedele alla parola data, l'Oracolo dice con disinvoltura: "
+
+#. FRAGMENT?
+#: src/rumors.c:584
+msgid "True to her word, the Oracle nonchalantly signs: "
+msgstr "Fedele alla parola data, l'Oracolo comunica a gesti con noncuranza: "
+
+#. FRAGMENT?
+#: src/rumors.c:584
+msgid "True to her word, the Oracle nonchalantly says: "
+msgstr "Fedele alla parola data, l'Oracolo dice con noncuranza: "
+
+#. FRAGMENT?
+#: src/rumors.c:587
+msgid "True to her word, the Oracle signs: "
+msgstr "Fedele alla parola data, l'Oracolo comunica a gesti: "
+
+#. FRAGMENT?
+#: src/rumors.c:587
+msgid "True to her word, the Oracle says: "
+msgstr "Fedele alla parola data, l'Oracolo dice: "
+
+#. whole message given as the argument of "%s"
+#: src/sounds.c:1366 src/sounds.c:1379
+msgid "The wall gripes about its job."
+msgstr "Il muro si lamenta del suo lavoro."
+
+#. whole message given as the argument of "%s"
+#: src/sounds.c:1367 src/sounds.c:1379
+msgid "The wall tells you a funny joke!"
+msgstr "Il muro ti racconta una barzelletta!"
+
+#. whole message given as the argument of "%s"
+#: src/sounds.c:1368 src/sounds.c:1379
+msgid "The wall insults your heritage!"
+msgstr "Il muro insulta le tue origini!"
+
+#. whole message given as the argument of "%s"
+#: src/sounds.c:1369 src/sounds.c:1379
+msgid "The wall chuckles."
+msgstr "Il muro ridacchia."
+
+#. whole message given as the argument of "%s"
+#: src/sounds.c:1370 src/sounds.c:1379
+msgid "The wall guffaws merrily!"
+msgstr "Il muro ride a crepapelle!"
+
+#. whole message given as the argument of "%s"
+#: src/sounds.c:1371 src/sounds.c:1379
+msgid "The wall deprecates your exploration efforts."
+msgstr "Il muro disapprova i tuoi sforzi di esplorazione."
+
+#. whole message given as the argument of "%s"
+#: src/sounds.c:1372 src/sounds.c:1379
+msgid "The wall suggests a stint of rehab..."
+msgstr "Il muro suggerisce un periodo di riabilitazione..."
+
+#. whole message given as the argument of "%s"
+#: src/sounds.c:1373 src/sounds.c:1379
+msgid "The wall doesn't seem to be interested."
+msgstr "Il muro non sembra interessato."
+
+#: src/symbols.c:1052
+msgid "There are no appropriate rogue level symbol sets available."
+msgstr "Non ci sono set di simboli adatti al livello rogue."
+
+#: src/symbols.c:1055
+msgid "There are no appropriate primary symbol sets available."
+msgstr "Non ci sono set di simboli primari adatti."
+
+#: src/teleport.c:1070
+msgid "You float onto the teleportation trap."
+msgstr "Fluttui sulla trappola di teletrasporto."
+
+#: src/teleport.c:1072
+msgid "You fly onto the teleportation trap."
+msgstr "Voli sulla trappola di teletrasporto."
+
+#: src/teleport.c:1567
+msgid "You float onto a level teleport trap!"
+msgstr "Fluttui su una trappola di teletrasporto di livello!"
+
+#: src/teleport.c:1569
+msgid "You fly onto a level teleport trap!"
+msgstr "Voli su una trappola di teletrasporto di livello!"
+
+#: src/were.c:36
+msgid "You hear a wolf howling at the moon."
+msgstr "Senti un lupo ululare alla luna."
+
+#. You_hear variant, selected when Underwater
+#: src/were.c:36
+msgid "You barely hear a wolf howling at the moon."
+msgstr "Senti a malapena un lupo ululare alla luna."
+
+#. You_hear variant, selected when Unaware (and not Underwater)
+#: src/were.c:36
+msgid "You dream that you hear a wolf howling at the moon."
+msgstr "Sogni di sentire un lupo ululare alla luna."
+
+#: src/were.c:38
+msgid "You hear a jackal howling at the moon."
+msgstr "Senti uno sciacallo ululare alla luna."
+
+#. You_hear variant, selected when Underwater
+#: src/were.c:38
+msgid "You barely hear a jackal howling at the moon."
+msgstr "Senti a malapena uno sciacallo ululare alla luna."
+
+#. You_hear variant, selected when Unaware (and not Underwater)
+#: src/were.c:38
+msgid "You dream that you hear a jackal howling at the moon."
+msgstr "Sogni di sentire uno sciacallo ululare alla luna."
+
+#. %1$s = Monnam(mon)
+#: src/were.c:117
+#, c-format
+msgid "%s changes into a human."
+msgstr "%s si trasforma in un essere umano."
+
+#. %1$s = Monnam(mon)
+#: src/were.c:119
+#, c-format
+msgid "%s changes into a wolf."
+msgstr "%s si trasforma in un lupo."
+
+#. %1$s = Monnam(mon)
+#: src/were.c:121
+#, c-format
+msgid "%s changes into a jackal."
+msgstr "%s si trasforma in uno sciacallo."
+
+#. %1$s = Monnam(mon)
+#: src/were.c:123
+#, c-format
+msgid "%s changes into a rat."
+msgstr "%s si trasforma in un ratto."

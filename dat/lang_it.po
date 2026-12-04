@@ -78309,3 +78309,254 @@ msgstr "Senti odore di gas di palude!"
 #: src/zap.c:3086
 msgid "Your vision quickly clears."
 msgstr "La tua vista si schiarisce subito."
+
+# --- fourth frequency sweep: batch-01.po
+
+# mhitu.c: a seducer
+#, c-format
+msgid "%s takes off your %s."
+msgstr "%1$s ti toglie %{the}2$s."
+
+#, c-format
+msgid "\"Take off your %s; let's get a little closer.\""
+msgstr "\"Togliti %{the}1$s; avviciniamoci un po' di più.\""
+
+#, c-format
+msgid "\"Take off your %s; it's in the way.\""
+msgstr "\"Togliti %{the}1$s; è d'intralcio.\""
+
+#, c-format
+msgid "\"Take off your %s; let me rub your feet.\""
+msgstr "\"Togliti %{the}1$s; lascia che ti massaggi i piedi.\""
+
+#, c-format
+msgid "\"Take off your %s; they're too clumsy.\""
+msgstr "\"Togliti %{the}1$s; sono troppo goffi.\""
+
+#, c-format
+msgid "\"Take off your %s; let me massage you.\""
+msgstr "\"Togliti %{the}1$s; lascia che ti massaggi.\""
+
+#, c-format
+msgid "\"Take off your %s; let me run my fingers through your %s.\""
+msgstr "\"Togliti %{the}1$s; lascia che ti passi le dita tra %{the}2$s.\""
+
+#, c-format
+msgid "\"Shall I remove your %s, %s?\""
+msgstr "\"Vuoi che ti tolga %{the}1$s, %2$s?\""
+
+msgid "lover"
+msgstr "amore"
+
+msgid "dear"
+msgstr "tesoro"
+
+msgid "sweetheart"
+msgstr "dolcezza"
+
+# uhitm.c: knockback
+#, c-format
+msgid "You knock %s %s with %s!"
+msgstr "Spingi %s %s con %s!"
+
+#, c-format
+msgid "%s %s you and %s %s with %s!"
+msgstr "%1$s ti spinge %4$s insieme a %3$s con %5$s!"
+
+#, c-format
+msgid "%s %s you %s with %s!"
+msgstr "%1$s ti spinge %3$s con %4$s!"
+
+#, c-format
+msgid "%s %s %s %s with %s!"
+msgstr "%1$s spinge %3$s %4$s con %5$s!"
+
+msgid "backward"
+msgstr "indietro"
+
+msgid "back"
+msgstr "indietro"
+
+msgid "out of your saddle"
+msgstr "fuori dalla tua sella"
+
+msgid "a forceful blow"
+msgstr "un colpo violento"
+
+msgid "a forceful strike"
+msgstr "un affondo violento"
+
+msgid "a powerful blow"
+msgstr "un colpo poderoso"
+
+msgid "a powerful strike"
+msgstr "un affondo potente"
+
+# explode.c
+#, c-format
+msgid "%s is caught in the %s explosion!"
+msgstr "%s è travolt%{1:o|a|i|e} dall'esplosione di %s!"
+
+#, c-format
+msgid "%s is caught in the %s!"
+msgstr "%s è travolt%{1:o|a|i|e} da %s!"
+
+#, c-format
+msgid "%s resists the %s explosion!"
+msgstr "%s resiste all'esplosione di %s!"
+
+#, c-format
+msgid "%s resists the %s!"
+msgstr "%s resiste a %s!"
+
+#, c-format
+msgid "You are caught in the %s explosion!"
+msgstr "Sei travolt%{u:o|a} dall'esplosione di %s!"
+
+#, c-format
+msgid "You are caught in the %s!"
+msgstr "Sei travolt%{u:o|a} da %s!"
+
+msgid "explosion"
+msgstr "un'esplosione"
+
+msgid "splash of acid"
+msgstr "uno spruzzo di acido"
+
+msgid "poison gas cloud"
+msgstr "una nube di gas velenoso"
+
+msgid "ball of lightning"
+msgstr "una sfera di fulmini"
+
+msgid "death field"
+msgstr "un campo di morte"
+
+msgid "disintegration field"
+msgstr "un campo di disintegrazione"
+
+msgid "ball of cold"
+msgstr "una palla di gelo"
+
+msgid "burning oil"
+msgstr "olio in fiamme"
+
+msgid "tower of flame"
+msgstr "una colonna di fiamme"
+
+msgid "fireball"
+msgstr "una palla di fuoco"
+
+msgid "magical blast"
+msgstr "una vampata magica"
+
+# invent.c: the hands of a prompt and of the inventory
+#, c-format
+msgid "your %s"
+msgstr "%{your}1$s"
+
+#, c-format
+msgid "your gloved %s (wielded)"
+msgstr "%{your}1$s inguantat%{1:o|a|i|e} (impugnat%{1:o|a|i|e})"
+
+#, c-format
+msgid "your gloved %s"
+msgstr "%{your}1$s inguantat%{1:o|a|i|e}"
+
+#, c-format
+msgid "your bare %s (wielded)"
+msgstr "%{your}1$s nud%{1:o|a|i|e} (impugnat%{1:o|a|i|e})"
+
+#, c-format
+msgid "your bare %s"
+msgstr "%{your}1$s nud%{1:o|a|i|e}"
+
+msgid "empty quiver (nothing readied)"
+msgstr "faretra vuota (nulla di pronto)"
+
+msgid "empty quiver"
+msgstr "faretra vuota"
+
+#, c-format
+msgid "gloved %s (no weapon)"
+msgstr "%s inguantat%{1:o|a|i|e} (senza arma)"
+
+#, c-format
+msgid "bare %s (no weapon)"
+msgstr "%s nud%{1:o|a|i|e} (senza arma)"
+
+# spell.c
+msgid "This spellbook is very difficult to comprehend.  Continue?"
+msgstr "Questo libro di incantesimi è molto difficile da comprendere.  Continuare?"
+
+msgid "This spellbook is difficult to comprehend.  Continue?"
+msgstr "Questo libro di incantesimi è difficile da comprendere.  Continuare?"
+
+# potion.c
+#, c-format
+msgid "(But in fact it was mildly stale %s.)"
+msgstr "(Ma in realtà aveva solo il sapore stantio %{the:di}1$s.)"
+
+# i18n_obj.c: texts that xname() adds at the end of the game
+#, c-format
+msgctxt "objnam"
+msgid "%s with text \"%s\""
+msgstr "%s con la scritta \"%s\""
+
+#, c-format
+msgctxt "objnam"
+msgid "%s labeled \"%s\""
+msgstr "%s con l'etichetta \"%s\""
+
+#, c-format
+msgctxt "objnam"
+msgid "%s with %s motif"
+msgstr "%s con motivo di %s"
+
+msgid "flamingo"
+msgstr "fenicotteri"
+
+msgid "parrot"
+msgstr "pappagalli"
+
+msgid "toucan"
+msgstr "tucani"
+
+msgid "bird of paradise"
+msgstr "uccelli del paradiso"
+
+msgid "sea turtle"
+msgstr "tartarughe marine"
+
+msgid "tropical fish"
+msgstr "pesci tropicali"
+
+msgid "jellyfish"
+msgstr "meduse"
+
+msgid "giant eel"
+msgstr "anguille giganti"
+
+msgid "water nymph"
+msgstr "ninfe d'acqua"
+
+msgid "plumeria"
+msgstr "plumerie"
+
+msgid "orchid"
+msgstr "orchidee"
+
+msgid "hibiscus flower"
+msgstr "fiori di ibisco"
+
+msgid "palm tree"
+msgstr "palme"
+
+msgid "hula dancer"
+msgstr "ballerine di hula"
+
+msgid "sailboat"
+msgstr "barche a vela"
+
+msgid "ukulele"
+msgstr "ukulele"

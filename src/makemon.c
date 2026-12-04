@@ -1488,15 +1488,31 @@ makemon(
                 what = upstart(mbuf);
             }
             if (what) {
+                /* 'what' might be "gold pieces" so need plural verb */
+                const char *appear = vtense(what, "appear");
+
                 set_msg_xy(mtmp->mx, mtmp->my);
-                Norep("%s%s %s%s%c", what,
-                      exclaim ? " suddenly" : "",
-                      /* 'what' might be "gold pieces" so need plural verb */
-                      vtense(what, "appear"),
-                      next2u(x, y) ? " next to you"
-                      : (distu(x, y) <= (BOLT_LIM * BOLT_LIM)) ? " close by"
-                        : "",
-                      exclaim ? '!' : '.');
+                if (!strcmp(appear, "appears")) {
+                    if (next2u(x, y))
+                        Norep(exclaim ? "%s suddenly appears next to you!"
+                                      : "%s appears next to you.", what);
+                    else if (distu(x, y) <= (BOLT_LIM * BOLT_LIM))
+                        Norep(exclaim ? "%s suddenly appears close by!"
+                                      : "%s appears close by.", what);
+                    else
+                        Norep(exclaim ? "%s suddenly appears!"
+                                      : "%s appears.", what);
+                } else {
+                    /* a plural subject keeps the composed sentence */
+                    Norep("%s%s %s%s%c", what,
+                          exclaim ? " suddenly" : "",
+                          appear,
+                          next2u(x, y) ? " next to you"
+                          : (distu(x, y) <= (BOLT_LIM * BOLT_LIM))
+                              ? " close by"
+                              : "",
+                          exclaim ? '!' : '.');
+                }
             }
         }
         /* if discernable and a threat, stop fiddling while Rome burns */
@@ -2123,10 +2139,17 @@ grow_up(struct monst *mtmp, struct monst *victim)
         fem = is_male(ptr) ? 0 : is_female(ptr) ? 1 : mtmp->female;
 
         if (svm.mvitals[newtype].mvflags & G_GENOD) { /* allow G_EXTINCT */
-            if (canspotmon(mtmp))
-                pline("As %s grows up into %s, %s %s!", mon_nam(mtmp),
-                      an(pmname(ptr, Mgender(mtmp))), mhe(mtmp),
-                      nonliving(ptr) ? "expires" : "dies");
+            if (canspotmon(mtmp)) {
+                if (nonliving(ptr))
+                    pline("As %s grows up into %s, %s expires!",
+                          mon_nam(mtmp),
+                          an(i18n_species(pmname(ptr, Mgender(mtmp)), FALSE)),
+                          mhe(mtmp));
+                else
+                    pline("As %s grows up into %s, %s dies!", mon_nam(mtmp),
+                          an(i18n_species(pmname(ptr, Mgender(mtmp)), FALSE)),
+                          mhe(mtmp));
+            }
             set_mon_data(mtmp, ptr); /* keep svm.mvitals[] accurate */
             mondied(mtmp);
             return (struct permonst *) 0;
@@ -2144,11 +2167,14 @@ grow_up(struct monst *mtmp, struct monst *victim)
                            slightly less sexist if prepared for it...) */
                       : (fem && !mtmp->female) ? "female " : "",
                     pmname(ptr, fem));
-            pline_mon(mtmp, "%s %s %s.", YMonnam(mtmp),
-                      (fem != mtmp->female) ? "changes into"
-                                            : humanoid(ptr) ? "becomes"
-                                                            : "grows up into",
-                      an(buf));
+            if (fem != mtmp->female)
+                pline_mon(mtmp, "%s changes into %s.", YMonnam(mtmp),
+                          an(buf));
+            else if (humanoid(ptr))
+                pline_mon(mtmp, "%s becomes %s.", YMonnam(mtmp), an(buf));
+            else
+                pline_mon(mtmp, "%s grows up into %s.", YMonnam(mtmp),
+                          an(buf));
         }
         set_mon_data(mtmp, ptr);
         if (mtmp->cham == oldtype && is_shapeshifter(ptr))

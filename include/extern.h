@@ -1571,6 +1571,7 @@ extern void rustm(struct monst *, struct obj *);
 extern void hitmsg(struct monst *, struct attack *) NONNULLARG12;
 extern int mswings_verb(struct obj *, boolean) NONNULLARG1;
 extern const char *mpoisons_subj(struct monst *, struct attack *) NONNULLARG12;
+extern void mpoisons_msg(struct monst *, struct attack *) NONNULLARG12;
 extern void u_slow_down(void);
 extern struct monst *cloneu(void);
 extern void expels(struct monst *, struct permonst *, boolean) NONNULLARG12;

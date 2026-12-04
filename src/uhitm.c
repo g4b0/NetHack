@@ -3279,7 +3279,6 @@ mhitm_ad_drst(
     } else if (mdef == &gy.youmonst) {
         /* mhitu */
         int ptmp = A_STR;  /* A_STR == 0 */
-        char buf[BUFSZ];
 
         switch (mattk->adtyp) {
         case AD_DRST: ptmp = A_STR; break;
@@ -3288,9 +3287,10 @@ mhitm_ad_drst(
         }
         hitmsg(magr, mattk);
         if (!negated && !rn2(8)) {
-            Sprintf(buf, "%s %s", s_suffix(Monnam(magr)),
-                    mpoisons_subj(magr, mattk));
-            poisoned(buf, ptmp, pmname(pa, Mgender(magr)), 30, FALSE);
+            /* the message is given whole; "poison" in the reason keeps
+               poisoned() from giving it again */
+            mpoisons_msg(magr, mattk);
+            poisoned("poison", ptmp, pmname(pa, Mgender(magr)), 30, FALSE);
         }
     } else {
         /* mhitm */
@@ -4245,18 +4245,16 @@ mhitm_ad_phys(
                 }
                 rustm(&gy.youmonst, otmp);
                 if (was_poisoned && gm.mhitu_dieroll <= 5) {
-                    char buf[BUFSZ];
-
                     /* similar to mhitm_really_poison, but we don't use the
                      * exact same values, nor do we want same 1/8 chance of
                      * poison taking (use 1/4, same as in the mhitm case). */
-                    Sprintf(buf, "%s %s", s_suffix(Monnam(magr)),
-                            mpoisons_subj(magr, mattk));
+                    mpoisons_msg(magr, mattk);
                     /* arbitrary, but most poison sources in the game are
                      * strength-based. With hpdamchance = 10, HP damage occurs
                      * 1/2 of the time and it will hit Str rest of the time.
                      * (This is the same as poisoned ammo.) */
-                    poisoned(buf, A_STR, pmname(magr->data, Mgender(magr)),
+                    poisoned("poison", A_STR, pmname(magr->data,
+                                                     Mgender(magr)),
                              10, FALSE);
                 }
             } else if (mattk->aatyp != AT_TUCH || mhm->damage != 0
@@ -5525,19 +5523,34 @@ mhitm_knockback(
 
     /* give the message */
     if (u_def || canseemon(mdef)) {
+        /* the arguments of one pline() are evaluated from the last to the
+           first, in practice: blow or strike is chosen before forceful or
+           powerful, and the order is kept */
+        boolean blow = rn2(2) != 0, forceful = rn2(2) != 0;
+        const char *how = i18n_gettext(knockedhow),
+                   *with = i18n_gettext(forceful ? (blow ? "a forceful blow"
+                                                    : "a forceful strike")
+                                        : (blow ? "a powerful blow"
+                                           : "a powerful strike"));
+
         Strcpy(magrbuf, u_agr ? "You" : Monnam(magr));
         Strcpy(mdefbuf, (u_def || was_u) ? "you" : y_monnam(mdef));
-        if (was_u)
-            Snprintf(eos(mdefbuf), sizeof mdefbuf - strlen(mdefbuf),
-                     " and %s", y_monnam(u.usteed));
         /*
          * uhitm: You knock the gnome back with a powerful blow!
          * mhitu: The red dragon knocks you back with a forceful blow!
          * mhitm: The fire giant knocks the gnome back with a forceful strike!
          */
-        pline("%s %s %s %s with a %s %s!",
-              magrbuf, vtense(magrbuf, "knock"), mdefbuf, knockedhow,
-              rn2(2) ? "forceful" : "powerful", rn2(2) ? "blow" : "strike");
+        if (u_agr)
+            pline("You knock %s %s with %s!", mdefbuf, how, with);
+        else if (was_u)
+            pline("%s %s you and %s %s with %s!", magrbuf,
+                  vtense(magrbuf, "knock"), y_monnam(u.usteed), how, with);
+        else if (u_def)
+            pline("%s %s you %s with %s!", magrbuf,
+                  vtense(magrbuf, "knock"), how, with);
+        else
+            pline("%s %s %s %s with %s!", magrbuf, vtense(magrbuf, "knock"),
+                  mdefbuf, how, with);
     } else if (u_agr) {
         /* hero knocks unseen foe back; noticed by touch */
         if (dismount)

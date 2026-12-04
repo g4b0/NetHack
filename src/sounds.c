@@ -1344,7 +1344,7 @@ dochat(void)
                 /* if hallucinating, you can't tell it's a statue */
                 if (Hallucination)
                     pline_The("%s seems not to notice you.",
-                              rndmonnam((char *) 0));
+                              i18n_species(rndmonnam((char *) 0), FALSE));
                 else
                     pline_The("statue seems not to notice you.");
             }
@@ -1363,20 +1363,20 @@ dochat(void)
                 pline("It's like talking to a wall.");
             } else {
                 static const char *const walltalk[] = {
-                    "gripes about its job.",
-                    "tells you a funny joke!",
-                    "insults your heritage!",
-                    "chuckles.",
-                    "guffaws merrily!",
-                    "deprecates your exploration efforts.",
-                    "suggests a stint of rehab...",
-                    "doesn't seem to be interested.",
+                    "The wall gripes about its job.",
+                    "The wall tells you a funny joke!",
+                    "The wall insults your heritage!",
+                    "The wall chuckles.",
+                    "The wall guffaws merrily!",
+                    "The wall deprecates your exploration efforts.",
+                    "The wall suggests a stint of rehab...",
+                    "The wall doesn't seem to be interested.",
                 };
                 int idx = rn2(10);
 
                 if (idx >= SIZE(walltalk))
                     idx = SIZE(walltalk) - 1;
-                pline_The("wall %s", walltalk[idx]);
+                pline("%s", walltalk[idx]);
             }
             return ECMD_OK;
         }

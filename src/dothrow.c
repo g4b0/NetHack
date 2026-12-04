@@ -1654,13 +1654,22 @@ throwit(
         boolean slipok = TRUE;
 
         if (toss_type == launcher_fired_ammo) {
-            pline("%s!", Tobjnam(obj, "misfire"));
+            /* Tobjnam() with no verb gives "The <obj>" */
+            if (is_plural(obj))
+                pline("%s misfire!", Tobjnam(obj, (char *) 0));
+            else
+                pline("%s misfires!", Tobjnam(obj, (char *) 0));
         } else {
             /* only slip if it's greased or meant to be thrown */
             if (obj->greased || throwing_weapon(obj))
                 /* BUG: this message is grammatically incorrect if obj has
                    a plural name; greased gloves or boots for instance. */
-                pline("%s as you throw it!", Tobjnam(obj, "slip"));
+                if (is_plural(obj))
+                    pline("%s slip as you throw it!",
+                          Tobjnam(obj, (char *) 0));
+                else
+                    pline("%s slips as you throw it!",
+                          Tobjnam(obj, (char *) 0));
             else
                 slipok = FALSE;
         }
@@ -2654,9 +2663,12 @@ breakobj(
                     } else {
                         const char *eyes = body_part(EYE);
 
-                        if (eyecount(gy.youmonst.data) != 1)
+                        if (eyecount(gy.youmonst.data) != 1) {
                             eyes = makeplural(eyes);
-                        Your("%s %s.", eyes, vtense(eyes, "water"));
+                            Your("%s water.", eyes);
+                        } else {
+                            Your("%s waters.", eyes);
+                        }
                     }
                 }
                 potionbreathe(obj);

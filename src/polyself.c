@@ -652,7 +652,9 @@ polyself(int psflags)
                        0 and trigger thats_enough_tries message */
                     ++tryct;
                 }
-                pm_name = pmname(&mons[mntmp], flags.female ? FEMALE : MALE);
+                pm_name = i18n_species(pmname(&mons[mntmp],
+                                              flags.female ? FEMALE : MALE),
+                                       FALSE);
                 if (the_unique_pm(&mons[mntmp]))
                     pm_name = the(pm_name);
                 else if (!type_is_pname(&mons[mntmp]))
@@ -1023,7 +1025,7 @@ polymon(int mntmp)
 
     if (u.usteed) {
         if (touch_petrifies(u.usteed->data) && !Stone_resistance && rnl(3)) {
-            pline("%s touch %s.", no_longer_petrify_resistant,
+            pline("No longer petrify-resistant, you touch %s.",
                   mon_nam(u.usteed));
             Sprintf(buf, "riding %s",
                     an(pmname(u.usteed->data, Mgender(u.usteed))));
@@ -1925,8 +1927,10 @@ dohide(void)
                 corpse_name = an(corpse_name);
             /* no need to check poly_when_stoned(); no hide-underers can
                turn into stone golems instead of becoming petrified */
-            pline("Hiding under %s%s is a fatal mistake...",
-                  corpse_name, plur(ct));
+            if (ct == 1)
+                pline("Hiding under %s is a fatal mistake...", corpse_name);
+            else
+                pline("Hiding under %ss is a fatal mistake...", corpse_name);
             Sprintf(kbuf, "hiding under %s%s", corpse_name, plur(ct));
             instapetrify(kbuf);
             /* only reach here if life-saved */

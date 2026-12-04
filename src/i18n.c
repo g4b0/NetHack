@@ -263,6 +263,7 @@ staticfn void i18n_agree(char *, size_t, const char *,
                          const struct i18n_noun *);
 
 static char i18n_lang[I18N_CODELEN];    /* "" when no language is set */
+static char i18n_want[I18N_CODELEN];    /* what the option asked for */
 static struct i18n_entry **i18n_tab;    /* hash buckets, a power of two */
 static unsigned i18n_ntab, i18n_nent;
 static int i18n_nskipped;               /* entries dropped by last load */
@@ -308,6 +309,49 @@ i18n_set_language(const char *code)
     i18n_check_grammar();
     Strcpy(i18n_lang, code);
     return TRUE;
+}
+
+/* record the language the player asked for, without reading the catalog
+   (the data library may not be open yet); FALSE if the code is not usable */
+boolean
+i18n_choose_language(const char *code)
+{
+    if (!code || !*code || !strcmp(code, "en")) {
+        i18n_want[0] = '\0';
+        return TRUE;
+    }
+    if (!i18n_valid_code(code))
+        return FALSE;
+    Strcpy(i18n_want, code);
+    return TRUE;
+}
+
+/* read the catalog of the recorded language; called once the data library
+   is open and before the game windows exist, so a failure is reported
+   with raw_printf() and the game goes on in English */
+void
+i18n_load_chosen(void)
+{
+    int nskipped;
+
+    if (!*i18n_want || !strcmp(i18n_want, i18n_lang))
+        return;
+    if (!i18n_set_language(i18n_want)) {
+        raw_printf("Cannot load language '%s'.", i18n_want);
+        wait_synch();
+    } else if ((nskipped = i18n_skipped()) > 0) {
+        raw_printf("Language '%s': %d bad catalog entr%s skipped.",
+                   i18n_want, nskipped, (nskipped == 1) ? "y" : "ies");
+        wait_synch();
+    }
+}
+
+/* the code recorded by i18n_choose_language(), "" for none; it is what
+   gets saved, so it survives a catalog that would not load */
+const char *
+i18n_chosen(void)
+{
+    return i18n_want;
 }
 
 const char *
@@ -2857,8 +2901,6 @@ i18n_load(const char *code)
     int c;
 
     Sprintf(fname, "lang_%s.po", code);
-    /* startup reads options before the data library is opened */
-    dlb_init();
     fp = dlb_fopen(fname, RDTMODE);
     if (!fp)
         return FALSE;

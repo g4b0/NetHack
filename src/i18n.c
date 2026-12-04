@@ -835,7 +835,8 @@ i18n_fmt_types(const char *fmt, char *types, int maxn)
     int ncv, n, i;
     boolean positional;
 
-    if (!i18n_scan(fmt, cvs, &ncv, &positional) || positional
+    if (!i18n_scan(fmt, cvs, &ncv, &positional, FALSE,
+                   (const enum i18n_atype *) 0, 0) || positional
         || (n = i18n_slots(cvs, ncv, slots)) < 0 || n > maxn)
         return -1;
     for (i = 0; i < n; ++i)

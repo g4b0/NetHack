@@ -40,7 +40,7 @@ extern int i18n_fmt_types(const char *, char *, int);
 /* vsnprintf() that formats the translation of the format if it has one;
    otherwise, or if the translation does not fit, the format itself */
 extern int i18n_vsnprintf(char *, size_t, const char *, va_list);
-extern int i18n_snprintf(char *, size_t, const char *, ...);
+extern int i18n_snprintf(char *, size_t, const char *, ...) PRINTF_F(3, 4);
 /* the same for a sentence around an object name: conversion number 'at' of
    the English format (1 for the first, or i18n_vsnprintf_first()) is the
    string passed separately, the rest come from the va_list */
@@ -53,7 +53,8 @@ extern int i18n_vsnprintf_first(char *, size_t, const char *, const char *,
    site sized the buffer for; if even that does not fit it is cut off as
    snprintf() would.  Never calls impossible() or panic(). */
 extern int i18n_vsnprintf_fit(char *, size_t, const char *, va_list);
-extern int i18n_snprintf_fit(char *, size_t, const char *, ...);
+extern int i18n_snprintf_fit(char *, size_t, const char *,
+                             ...) PRINTF_F(3, 4);
 
 /* grammar: what is known about a noun phrase the game produced */
 struct i18n_noun {

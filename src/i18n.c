@@ -1236,8 +1236,6 @@ i18n_vsnprintf_first(
     return i18n_vsnprintf_at(buf, siz, fmt, 1, first, ap);
 }
 
-RESTORE_WARNING_FORMAT_NONLITERAL
-
 /* i18n_vsnprintf() for text that goes into a buffer sized for the English:
    a translation that does not fit is dropped for the English, so the player
    sees a complete sentence in one language, not half of one.  While names
@@ -1284,6 +1282,8 @@ i18n_snprintf(char *buf, size_t siz, const char *fmt, ...)
     va_end(ap);
     return ret;
 }
+
+RESTORE_WARNING_FORMAT_NONLITERAL
 
 /* ---- grammar ---- */
 

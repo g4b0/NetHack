@@ -141,6 +141,8 @@ enl_name(const char *text, const char *key)
     Snprintf(enl_named.key, sizeof enl_named.key, "%s", key);
 }
 
+DISABLE_WARNING_FORMAT_NONLITERAL
+
 /* a line of enlightenment in the language.  The lines are composed of
    pieces ("You are" + "blind" + "."), so the catalog is looked up with the
    finished English line; a line with numbers is looked up with each
@@ -233,6 +235,8 @@ enl_i18n(const char *line, char *out, size_t siz)
     }
     return out;
 }
+
+RESTORE_WARNING_FORMAT_NONLITERAL
 
 staticfn void
 enlght_out(const char *buf)
@@ -1483,6 +1487,8 @@ status_enlightenment(int mode, int final)
     }
 }
 
+DISABLE_WARNING_FORMAT_NONLITERAL
+
 /* "You have basic skill with <skill>." and its kin for one weapon, whole
    sentences, in the language; FALSE for English or for a level that has
    no format (a language that lacks the entry gets the English words) */
@@ -1540,6 +1546,8 @@ enl_skill_i18n(int sklvl, int wtype, int final)
     enlght_out(line);
     return TRUE;
 }
+
+RESTORE_WARNING_FORMAT_NONLITERAL
 
 /* "You are wielding a long sword." whole, in the language: the kind of
    weapon is the noun of an object of that name (spear, long sword,

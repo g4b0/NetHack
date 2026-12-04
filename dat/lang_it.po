@@ -78236,3 +78236,76 @@ msgstr "%s si trasforma in uno sciacallo."
 #, c-format
 msgid "%s changes into a rat."
 msgstr "%s si trasforma in un ratto."
+
+#. whole message of You1(), with its prefix
+#: src/hack.c:826
+msgid "You chew a hole in the wall."
+msgstr "Rosicchi un buco nel muro."
+
+#. whole message of You1(), with its prefix
+#: src/hack.c:826
+msgid "You chew a passage through the rock."
+msgstr "Rosicchi un passaggio nella roccia."
+
+#. whole message of You1(), with its prefix
+#: src/hack.c:826
+msgid "You chew through the door."
+msgstr "Rosicchi la porta da parte a parte."
+
+#. whole message of You1(), with its prefix
+#: src/hack.c:826
+msgid "You chew through the secret door."
+msgstr "Rosicchi la porta segreta da parte a parte."
+
+#. whole message of You1(), with its prefix
+#: src/hack.c:826
+msgid "You chew through the tree."
+msgstr "Rosicchi l'albero da parte a parte."
+
+#. whole message of You1(), with its prefix
+#: src/hack.c:826
+msgid "You devour the iron bars."
+msgstr "Divori le sbarre di ferro."
+
+#. whole message of You1(), with its prefix
+#: src/trap.c:929
+msgid "You don't fall in."
+msgstr "Non ci cadi dentro."
+
+#. whole message of You1(), with its prefix
+#: src/trap.c:929
+msgid "You don't fit through."
+msgstr "Non riesci a passarci."
+
+#. whole message of You1(), with its prefix
+#: src/hack.c:826
+msgid "You eat through the bars."
+msgstr "Ti apri un varco nelle sbarre mangiandole."
+
+#. whole message of You1(), with its prefix
+#: src/zap.c:5571
+msgid "You feel a burst of cool air."
+msgstr "Senti una ventata d'aria fresca."
+
+#. whole message of You1(), with its prefix
+#: src/sounds.c:235
+msgid "You hear Donald Duck!"
+msgstr "Senti Paperino!"
+
+#. whole message of You1(), with its prefix
+#: src/sounds.c:235
+msgid "You hear mosquitoes!"
+msgstr "Senti delle zanzare!"
+
+#. whole message of You1(), with its prefix
+#: src/sounds.c:235
+msgid "You smell marsh gas!"
+msgstr "Senti odore di gas di palude!"
+
+#. whole message of Your1(), with its prefix
+#: src/detect.c:1251 src/dothrow.c:1367 src/eat.c:1914 src/engrave.c:1421
+#: src/mcastu.c:747 src/mhitu.c:1558 src/mhitu.c:1718 src/mhitu.c:1902
+#: src/mthrowu.c:875 src/potion.c:2114 src/trap.c:4816 src/uhitm.c:3091
+#: src/zap.c:3086
+msgid "Your vision quickly clears."
+msgstr "La tua vista si schiarisce subito."

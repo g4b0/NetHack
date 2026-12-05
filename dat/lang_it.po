@@ -78642,7 +78642,8 @@ msgstr "La coda %{:di}1$s blocca la strada!"
 msgid "%s blocks the way!"
 msgstr "%s blocca la strada!"
 
-msgid "You hear the rattle of battle gear being readied."
+#, c-format
+msgid "%s the rattle of battle gear being readied."
 msgstr "Senti il rumore di armature che vengono preparate."
 
 #, c-format

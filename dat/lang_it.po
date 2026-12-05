@@ -78635,22 +78635,6 @@ msgid "%s candelabrum's flame dies."
 msgstr "La fiamma del candelabro %{:di}1$s si spegne."
 
 #, c-format
-msgid "%s candles' flames are extinguished."
-msgstr "Le fiamme delle candele %{:di}1$s vengono spente."
-
-#, c-format
-msgid "%s candle's flame is extinguished."
-msgstr "La fiamma della candela %{:di}1$s viene spenta."
-
-#, c-format
-msgid "%s candelabrum's candles' flames are extinguished."
-msgstr "Le fiamme delle candele del candelabro %{:di}1$s vengono spente."
-
-#, c-format
-msgid "%s candelabrum's candle's flame is extinguished."
-msgstr "La fiamma della candela del candelabro %{:di}1$s viene spenta."
-
-#, c-format
 msgid "%s tail blocks the way!"
 msgstr "La coda %{:di}1$s blocca la strada!"
 

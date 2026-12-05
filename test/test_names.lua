@@ -36,6 +36,9 @@
 -- language, with a catalog that has no grammar section, and, for the names
 -- it does not translate, with one that has.  A deliberate change to a name
 -- means editing its rows.
+--
+-- At the end the shipped Italian catalog names the default fruit and
+-- leaves a fruit the player named as typed.
 
 local orig_lang = nh.language();
 
@@ -1957,7 +1960,31 @@ if u.role ~= "Valkyrie" or nh.get_config("fruit") ~= "slime mold" then
 end
 local orig_iu = nh.get_config("implicit_uncursed");
 local orig_ww = nh.get_config("wizweight");
+local orig_fruit = nh.get_config("fruit");
 nh.parse_config("OPTIONS=implicit_uncursed,!wizweight");
+
+-- the game's own fruit is a noun of the Italian catalog (dat/lang_it.po),
+-- a fruit the player named is left as typed
+local function fruits_in_italian()
+   local lang, nbad = nh.language("it");
+   check("language(it)", lang, "it");
+   check("entries dropped at load", nbad, 0);
+   check("default fruit", obj.new("uncursed fruit"):doname(true),
+         "una muffa mucillaginosa non maledetta");
+   check("default fruit, plural", obj.new("2 blessed fruit"):doname(true),
+         "2 muffe mucillaginose benedette");
+   check("default fruit, xname", obj.new("2 uncursed fruit"):xname(true),
+         "muffe mucillaginose");
+   nh.parse_config("OPTIONS=fruit:kumquat");
+   check("named fruit", obj.new("uncursed fruit"):doname(true),
+         "an uncursed kumquat");
+   check("named fruit, plural", obj.new("2 uncursed fruit"):doname(true),
+         "2 uncursed kumquats");
+   nh.parse_config("OPTIONS=fruit:slime mold");
+   nh.language("");
+   check("named fruit, English", obj.new("2 uncursed fruit"):doname(true),
+         "2 uncursed slime molds");
+end
 
 local function run()
    nh.language("");
@@ -1985,10 +2012,12 @@ local function run()
    end);
    nh.language("");
    english();
+   fruits_in_italian();
 end
 
 local ok, err = pcall(run);
 nh.language(orig_lang);
+nh.parse_config("OPTIONS=fruit:" .. orig_fruit);
 nh.parse_config("OPTIONS=" .. (orig_iu == "true" and "" or "!")
                 .. "implicit_uncursed," .. (orig_ww == "true" and "" or "!")
                 .. "wizweight");

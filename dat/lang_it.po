@@ -78583,3 +78583,99 @@ msgstr "Senti odore di %s in putrefazione."
 #, c-format
 msgid "(But in fact it was biologically contaminated %s.)"
 msgstr "(Ma in realtà era %1$s %{1:contaminato|contaminata|contaminati|contaminate} biologicamente.)"
+
+# --- long tail 4: batch-02.po
+
+#, c-format
+msgid "%s potion of oil has burnt away."
+msgstr "La pozione d'olio %{:di}1$s si è consumata."
+
+#, c-format
+msgid "%s lantern has run out of power."
+msgstr "La lanterna %{:di}1$s ha esaurito l'energia."
+
+#, c-format
+msgid "%s candelabrum's candles are getting short."
+msgstr "Le candele del candelabro %{:di}1$s si stanno accorciando."
+
+#, c-format
+msgid "%s candelabrum's candle is getting short."
+msgstr "La candela del candelabro %{:di}1$s si sta accorciando."
+
+#, c-format
+msgid "%s candles are getting short."
+msgstr "Le candele %{:di}1$s si stanno accorciando."
+
+#, c-format
+msgid "%s candle is getting short."
+msgstr "La candela %{:di}1$s si sta accorciando."
+
+#, c-format
+msgid "%s candelabrum's candles' flames flicker low!"
+msgstr "Le fiamme delle candele del candelabro %{:di}1$s tremolano debolmente!"
+
+#, c-format
+msgid "%s candelabrum's candle's flame flickers low!"
+msgstr "La fiamma della candela del candelabro %{:di}1$s tremola debolmente!"
+
+#, c-format
+msgid "%s candles' flames flicker low!"
+msgstr "Le fiamme delle candele %{:di}1$s tremolano debolmente!"
+
+#, c-format
+msgid "%s candle's flame flickers low!"
+msgstr "La fiamma della candela %{:di}1$s tremola debolmente!"
+
+#, c-format
+msgid "%s candelabrum's flames die."
+msgstr "Le fiamme del candelabro %{:di}1$s si spengono."
+
+#, c-format
+msgid "%s candelabrum's flame dies."
+msgstr "La fiamma del candelabro %{:di}1$s si spegne."
+
+#, c-format
+msgid "%s candles' flames are extinguished."
+msgstr "Le fiamme delle candele %{:di}1$s vengono spente."
+
+#, c-format
+msgid "%s candle's flame is extinguished."
+msgstr "La fiamma della candela %{:di}1$s viene spenta."
+
+#, c-format
+msgid "%s candelabrum's candles' flames are extinguished."
+msgstr "Le fiamme delle candele del candelabro %{:di}1$s vengono spente."
+
+#, c-format
+msgid "%s candelabrum's candle's flame is extinguished."
+msgstr "La fiamma della candela del candelabro %{:di}1$s viene spenta."
+
+#, c-format
+msgid "%s tail blocks the way!"
+msgstr "La coda %{:di}1$s blocca la strada!"
+
+#, c-format
+msgid "%s blocks the way!"
+msgstr "%s blocca la strada!"
+
+msgid "You hear the rattle of battle gear being readied."
+msgstr "Senti il rumore di armature che vengono preparate."
+
+#, c-format
+msgid "%s is blinded by %s."
+msgstr "%1$s è accecat%{1:o|a|i|e} %{the:da}2$s."
+
+#, c-format
+msgid "The portcullis misses %s!"
+msgstr "La saracinesca manca %s!"
+
+#, c-format
+msgid "The %s inside the box is dead!"
+msgstr "%{^the}1$s nella scatola è mort%{1:o|a|i|e}!"
+
+#, c-format
+msgid "Several %s buzz angrily around the sink."
+msgstr "Un furioso ronzio di %1$s si leva intorno al lavello."
+
+msgid "Thwwpingg!"
+msgstr "Tuiiing!"

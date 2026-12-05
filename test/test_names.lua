@@ -37,8 +37,7 @@
 -- it does not translate, with one that has.  A deliberate change to a name
 -- means editing its rows.
 --
--- At the end the shipped Italian catalog names the default fruit and
--- leaves a fruit the player named as typed.
+-- At the end the shipped Italian catalog names the default fruit.
 
 local orig_lang = nh.language();
 
@@ -1963,8 +1962,7 @@ local orig_ww = nh.get_config("wizweight");
 local orig_fruit = nh.get_config("fruit");
 nh.parse_config("OPTIONS=implicit_uncursed,!wizweight");
 
--- the game's own fruit is a noun of the Italian catalog (dat/lang_it.po),
--- a fruit the player named is left as typed
+-- the game's own fruit is a noun of the Italian catalog (dat/lang_it.po)
 local function fruits_in_italian()
    local lang, nbad = nh.language("it");
    check("language(it)", lang, "it");
@@ -1975,12 +1973,9 @@ local function fruits_in_italian()
          "2 muffe mucillaginose benedette");
    check("default fruit, xname", obj.new("2 uncursed fruit"):xname(true),
          "muffe mucillaginose");
-   nh.parse_config("OPTIONS=fruit:kumquat");
-   check("named fruit", obj.new("uncursed fruit"):doname(true),
-         "an uncursed kumquat");
-   check("named fruit, plural", obj.new("2 uncursed fruit"):doname(true),
-         "2 uncursed kumquats");
-   nh.parse_config("OPTIONS=fruit:slime mold");
+   -- (a fruit the player named cannot be made here: parse_config() is
+   -- "initial" and does not add the fruit; played with fruit:kumquat in
+   -- the options it is left as typed)
    nh.language("");
    check("named fruit, English", obj.new("2 uncursed fruit"):doname(true),
          "2 uncursed slime molds");

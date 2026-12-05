@@ -78361,7 +78361,7 @@ msgstr "Spingi %s %s con %s!"
 
 #, c-format
 msgid "%s %s you and %s %s with %s!"
-msgstr "%1$s ti spinge %4$s insieme a %3$s con %5$s!"
+msgstr "%1$s ti spinge %4$s insieme %{:a}3$s con %5$s!"
 
 #, c-format
 msgid "%s %s you %s with %s!"
@@ -78511,7 +78511,7 @@ msgstr "%s con l'etichetta \"%s\""
 #, c-format
 msgctxt "objnam"
 msgid "%s with %s motif"
-msgstr "%s con motivo di %s"
+msgstr "%s con motivo a %s"
 
 msgid "flamingo"
 msgstr "fenicotteri"

@@ -1563,12 +1563,18 @@ snuff_candle(struct obj *otmp)
 
         (void) get_obj_location(otmp, &x, &y, 0);
         if (otmp->where == OBJ_MINVENT ? cansee(x, y) : !Blind) {
-            /* somebody else's candles keep the composed sentence */
-            if (strcmp(Shk_Your(buf, otmp), "Your "))
-                pline("%s%scandle%s flame%s extinguished.", buf,
-                      (candle ? "" : "candelabrum's "), (many ? "s'" : "'s"),
-                      (many ? "s are" : " is"));
-            else if (candle)
+            if (strcmp(Shk_Your(buf, otmp), "Your ")) {
+                /* "Fred's" or "The goblin's", without the space */
+                buf[strlen(buf) - 1] = '\0';
+                pline(candle
+                      ? (many ? "%s candles' flames are extinguished."
+                              : "%s candle's flame is extinguished.")
+                      : (many ? "%s candelabrum's candles' flames are"
+                                " extinguished."
+                              : "%s candelabrum's candle's flame is"
+                                " extinguished."),
+                      buf);
+            } else if (candle)
                 pline(many ? "Your candles' flames are extinguished."
                            : "Your candle's flame is extinguished.");
             else

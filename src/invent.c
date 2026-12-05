@@ -1747,8 +1747,9 @@ getobj_hands_txt(const char *action, char *qbuf)
                           !uwep ? "your bare %s (wielded)"
                                 : "your bare %s", hands);
     } else if (!strcmp(action, "ready")) {
-        i18n_snprintf(qbuf, QBUFSZ, !uquiver ? "empty quiver (nothing readied)"
-                                             : "empty quiver");
+        i18n_snprintf(qbuf, QBUFSZ,
+                      !uquiver ? "empty quiver (nothing readied)"
+                               : "empty quiver");
     } else {
         i18n_snprintf(qbuf, QBUFSZ, "your %s", makeplural(body_part(HAND)));
     }

@@ -551,13 +551,14 @@ explode(
 
                     if (resist(mtmp, olet, 0, FALSE)) {
                         /* inside_engulfer: <xx,yy> == <u.ux,u.uy> */
-                        if ((cansee(xx, yy) || inside_engulfer)
-                            && unmorphed_str)
-                            pline("%s resists the %s explosion!",
-                                  Monnam(mtmp), s_suffix(unmorphed_str));
-                        else if (cansee(xx, yy) || inside_engulfer)
-                            pline("%s resists the %s!", Monnam(mtmp),
-                                  i18n_gettext(str));
+                        if (cansee(xx, yy) || inside_engulfer) {
+                            if (unmorphed_str)
+                                pline("%s resists the %s explosion!",
+                                      Monnam(mtmp), s_suffix(unmorphed_str));
+                            else
+                                pline("%s resists the %s!", Monnam(mtmp),
+                                      i18n_gettext(str));
+                        }
                         mdam = (dam + 1) / 2;
                     }
                     /* if grabber is reaching into hero's spot and

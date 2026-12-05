@@ -78560,3 +78560,26 @@ msgstr "barche a vela"
 
 msgid "ukulele"
 msgstr "ukulele"
+
+# --- long tail 4: batch-01.po
+
+# the game's own fruit; a fruit the player named stays as typed
+msgctxt "object"
+msgid "slime mold"
+msgid_plural "slime molds"
+msgstr[0] "{f}muffa mucillaginosa"
+msgstr[1] "muffe mucillaginose"
+
+msgctxt "liquid"
+msgid "slime mold juice"
+msgstr "{m}succo di muffa mucillaginosa"
+
+# do.c: a ring of poison resistance dropped in a sink
+#, c-format
+msgid "You smell rotten %s."
+msgstr "Senti odore di %s in putrefazione."
+
+# potion.c
+#, c-format
+msgid "(But in fact it was biologically contaminated %s.)"
+msgstr "(Ma in realtà era %1$s %{1:contaminato|contaminata|contaminati|contaminate} biologicamente.)"

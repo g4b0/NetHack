@@ -1565,11 +1565,11 @@ enl_wield_i18n(const char *what, long quan, int final)
         return FALSE;
     noun = i18n_term("object", what, quan);
     if (noun == what) {
-        /* a few skills have a name no object has */
+        /* a few skills have a name no object has; "saber" is left out:
+           a scimitar is one too, and no object's name fits both */
         static const char *const skillobj[][2] = {
-            { "whip", "bullwhip" }, { "saber", "silver saber" },
-            { "hammer", "war hammer" }, { "mattock", "dwarvish mattock" },
-            { "hook", "grappling hook" }
+            { "whip", "bullwhip" }, { "hammer", "war hammer" },
+            { "mattock", "dwarvish mattock" }, { "hook", "grappling hook" }
         };
         int i;
 

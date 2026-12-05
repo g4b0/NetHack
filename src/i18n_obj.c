@@ -77,8 +77,7 @@ staticfn boolean
 objkey(struct obj *obj, char *key, size_t siz)
 {
     char *s, *save_oname = (char *) 0;
-    unsigned save_dil = 0, save_poi = 0;
-    boolean save_over;
+    unsigned save_dil = 0, save_poi = 0, save_oid;
 
     if (obj->otyp == SLIME_MOLD)
         return FALSE;
@@ -95,13 +94,14 @@ objkey(struct obj *obj, char *key, size_t siz)
         obj->opoisoned = 0;
     }
     /* the English name, with its side effects (dknown, found artifact);
-       the text xname() adds at the end of the game is no part of the key */
-    save_over = program_state.gameover;
-    program_state.gameover = 0;
+       the text xname() adds at the end of the game is no part of the key,
+       and an o_id of 0 keeps it out, as distant_name() does */
+    save_oid = obj->o_id;
+    obj->o_id = 0;
     i18n_names_suspend(1);
     s = cxname_singular(obj);
     i18n_names_suspend(-1);
-    program_state.gameover = save_over;
+    obj->o_id = save_oid;
     Snprintf(key, siz, "%s", s);
     maybereleaseobuf(s);
     if (obj->oclass == POTION_CLASS)

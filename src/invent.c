@@ -4381,8 +4381,17 @@ look_here(
             else
                 You("try to feel what is lying here on the %s.", surf);
 
-            if (dfeature && !drift && !strcmp(dfeature, surf))
-                skip_dfeature = TRUE; /* terrain feature already identified */
+            if (dfeature && !drift) {
+                const char *eng = surf;
+
+                if (i18n_names()) { /* dfeature is English */
+                    i18n_names_suspend(1);
+                    eng = surface(u.ux, u.uy);
+                    i18n_names_suspend(-1);
+                }
+                if (!strcmp(dfeature, eng)) /* feature already identified */
+                    skip_dfeature = TRUE;
+            }
         }
         trap = t_at(u.ux, u.uy);
         if (!can_reach_floor(trap && is_pit(trap->ttyp))) {

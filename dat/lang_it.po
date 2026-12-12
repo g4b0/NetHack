@@ -555,7 +555,7 @@ msgstr "{f}massa informe"
 #: include/defsym.h:297
 msgctxt "symbol"
 msgid "cockatrice"
-msgstr "{m}cockatrice"
+msgstr "{f}cocatrice"
 
 #. def_monsyms[].explain: a class of monsters
 #: include/defsym.h:298
@@ -609,7 +609,7 @@ msgstr "{m}coboldo"
 #: include/defsym.h:308
 msgctxt "symbol"
 msgid "leprechaun"
-msgstr "{m}leprecauno"
+msgstr "{m}leprechaun"
 
 #. def_monsyms[].explain: a class of monsters
 #: include/defsym.h:309 include/defsym.h:366
@@ -657,7 +657,7 @@ msgstr "{m}aracnide o centopiedi"
 #: include/defsym.h:317
 msgctxt "symbol"
 msgid "trapper or lurker above"
-msgstr "{m}trapper o lurker above"
+msgstr "{m}trappolatore o predatore dall'alto"
 
 #. def_monsyms[].explain: a class of monsters
 #: include/defsym.h:319
@@ -753,7 +753,7 @@ msgstr "{m}mostro invisibile"
 #: include/defsym.h:337
 msgctxt "symbol"
 msgid "jabberwock"
-msgstr "{m}jabberwock"
+msgstr "{m}ciciarampa"
 
 #. def_monsyms[].explain: a class of monsters
 #: include/defsym.h:338
@@ -777,13 +777,13 @@ msgstr "{f}mummia"
 #: include/defsym.h:341
 msgctxt "symbol"
 msgid "naga"
-msgstr "{m}naga"
+msgstr "{f}naga"
 
 #. def_monsyms[].explain: a class of monsters
 #: include/defsym.h:342
 msgctxt "symbol"
 msgid "ogre"
-msgstr "{m}orco gigante"
+msgstr "{m}ogre"
 
 #. def_monsyms[].explain: a class of monsters
 #: include/defsym.h:343
@@ -849,7 +849,7 @@ msgstr "{f}creatura scimmiesca"
 #: include/defsym.h:355
 msgctxt "symbol"
 msgid "zombie"
-msgstr "{m}zombi"
+msgstr "{m}zombie"
 
 #. def_monsyms[].explain: a class of monsters
 #: include/defsym.h:356
@@ -47571,7 +47571,7 @@ msgstr "{m}Cavaliere|{f}Cavaliera"
 #: src/role.c:195
 msgctxt "rank"
 msgid "Gallant"
-msgstr "{m}Paggio|{f}Paggia"
+msgstr "{m}Paggio|{f}Damigella"
 
 #. roles[].rank[].m
 #: src/role.c:196
@@ -47938,7 +47938,7 @@ msgstr "{m}Novellino|{f}Novellina"
 #: src/role.c:374
 msgctxt "rank"
 msgid "Lookout"
-msgstr "{m}Vedetta|{f}Vedetta"
+msgstr "{f}Vedetta"
 
 #. roles[].rank[].m
 #: src/role.c:375
@@ -48184,7 +48184,7 @@ msgstr "{m}Valchiria|{f}Valchiria"
 #: src/role.c:494
 msgctxt "rank"
 msgid "Stripling"
-msgstr "{m}Recluta|{f}Recluta"
+msgstr "{f}Recluta"
 
 #. roles[].rank[].m
 #: src/role.c:495
@@ -48462,13 +48462,13 @@ msgstr "orco"
 #: src/role.c:664
 msgctxt "race"
 msgid "orc"
-msgstr "{m}orco|{f}orca"
+msgstr "{m}orco|{f}orchessa"
 
 #. races[].adj
 #: src/role.c:665
 msgctxt "raceadj"
 msgid "orcish"
-msgstr "orco|orca|orchi|orche"
+msgstr "orco|orchessa|orchi|orchesse"
 
 #. races[].coll
 #: src/role.c:666

@@ -1824,7 +1824,9 @@ add_quoted_engraving(
                           headstone ? " whose headstone you haven't read"
                                     : " that you haven't read");
 
-    (void) strncat(buf, temp_buf, BUFSZ - strlen(buf) - 1);
+    /* what does not fit is cut between characters */
+    temp_buf[utf8_cut_bytes(temp_buf, BUFSZ - strlen(buf) - 1)] = '\0';
+    Strcat(buf, temp_buf);
     return TRUE;
 }
 

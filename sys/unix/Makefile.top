@@ -100,10 +100,11 @@ QUEST_LEVS = ???-goal.lua ???-fil?.lua ???-loca.lua ???-strt.lua
 LANG_PO = lang_*.po
 # translated data files, <file>.<language>, like help.it: they go where the
 # file they translate goes, and the game uses them when a language is set
-# (the paths are relative to dat/, the wildcard runs from the top)
-LANG_DAT = $(patsubst dat/%,%,$(wildcard $(addprefix dat/,\
-	$(addsuffix .*,help hh keyhelp history opthelp optmenu usagehlp \
-	wizhelp))))
+# (the paths are relative to dat/, the wildcard runs from the top; editor
+# and patch leftovers are not data)
+LANG_DAT = $(filter-out %~ %.orig %.rej,$(patsubst dat/%,%,$(wildcard \
+	$(addprefix dat/,$(addsuffix .*,help hh keyhelp history opthelp \
+	optmenu usagehlp wizhelp)))))
 # the compiled ones (rumors.it, oracles.it...) do not exist before they are
 # built, so they are named after their sources, as dat/Makefile does
 LANG_VARDAT = $(patsubst dat/data.base.%,data.%,$(wildcard dat/data.base.*)) \

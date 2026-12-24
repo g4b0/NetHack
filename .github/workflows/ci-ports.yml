@@ -1,0 +1,183 @@
+# Temporary, for a test branch of a fork: builds the branch, and the commit of
+# NetHack/NetHack that it starts from, with Visual Studio, with nmake and on
+# macOS, and keeps the programs and the logs.
+name: ci-ports
+
+on:
+  push:
+    branches: [ 'task/ci-*' ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  visual-studio:
+    name: Visual Studio ${{ matrix.config }}, ${{ matrix.tree }}
+    runs-on: windows-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        config: [ Release, Debug ]
+        tree: [ branch, base ]
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ matrix.tree == 'base' && '27ebf5acb478cde34e8ddf49dd91021475c06992' || github.sha }}
+
+      - name: Fetch PDCursesMod
+        shell: cmd
+        run: call sys\windows\fetch.cmd pdcursesmod
+
+      - name: Build the solution
+        shell: pwsh
+        run: |
+          $vswhere = "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe"
+          $msbuild = & $vswhere -latest -requires Microsoft.Component.MSBuild -find 'MSBuild\**\Bin\MSBuild.exe' | Select-Object -First 1
+          & $msbuild sys\windows\vs\NetHack.sln -m -nologo -v:m -p:Configuration=${{ matrix.config }} -p:Platform=x64 -fl "-flp:logfile=build.log;verbosity=normal"
+          exit $LASTEXITCODE
+
+      - name: What is in nhdat
+        if: matrix.tree == 'branch'
+        shell: pwsh
+        run: |
+          $bin = "binary\${{ matrix.config }}\x64"
+          Get-ChildItem $bin
+          $dat = Get-ChildItem $bin\nhdat* | Select-Object -First 1
+          $list = & tools\${{ matrix.config }}\x64\dlb.exe tf $dat.FullName
+          $list | Where-Object { $_ -notmatch '\.lua' }
+          foreach ($f in 'lang_it.po','help.it','hh.it','keyhelp.it','history.it','opthelp.it','optmenu.it','usagehlp.it','wizhelp.it','data.it','rumors.it','oracles.it','engrave.it','epitaph.it') {
+            if (-not ($list -match [regex]::Escape($f))) { Write-Error "$f is not in nhdat"; exit 1 }
+          }
+
+      - name: Version
+        shell: cmd
+        run: binary\${{ matrix.config }}\x64\NetHack.exe --version
+
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: vs-${{ matrix.config }}-${{ matrix.tree }}
+          path: |
+            binary/${{ matrix.config }}/x64
+            build.log
+
+  nmake:
+    name: nmake, ${{ matrix.tree }}
+    runs-on: windows-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        tree: [ branch, base ]
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ matrix.tree == 'base' && '27ebf5acb478cde34e8ddf49dd91021475c06992' || github.sha }}
+
+      - name: Build with nmake
+        shell: cmd
+        run: |
+          for /f "usebackq delims=" %%i in (`"%ProgramFiles(x86)%\Microsoft Visual Studio\Installer\vswhere.exe" -latest -property installationPath`) do call "%%i\VC\Auxiliary\Build\vcvars64.bat"
+          cd sys\windows
+          call nhsetup.bat
+          call fetch.cmd pdcursesmod
+          cd ..\..\src
+          nmake /NOLOGO package > ..\nmake.log 2>&1
+          set ret=%ERRORLEVEL%
+          type ..\nmake.log
+          exit /b %ret%
+
+      - name: What is in nhdat
+        if: matrix.tree == 'branch'
+        shell: pwsh
+        run: |
+          $dat = Get-ChildItem binary\nhdat* | Select-Object -First 1
+          $list = & util\dlb.exe tf $dat.FullName
+          $list | Where-Object { $_ -notmatch '\.lua' }
+          foreach ($f in 'lang_it.po','help.it','hh.it','keyhelp.it','history.it','opthelp.it','optmenu.it','usagehlp.it','wizhelp.it','data.it','rumors.it','oracles.it','engrave.it','epitaph.it') {
+            if (-not ($list -match [regex]::Escape($f))) { Write-Error "$f is not in nhdat"; exit 1 }
+          }
+
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: nmake-${{ matrix.tree }}
+          path: |
+            binary
+            nmake.log
+
+  macos:
+    name: macOS, ${{ matrix.tree }}
+    runs-on: macos-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        tree: [ branch, base ]
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ matrix.tree == 'base' && '27ebf5acb478cde34e8ddf49dd91021475c06992' || github.sha }}
+
+      - name: Build and install
+        run: |
+          cd sys/unix && sh setup.sh hints/macOS.501 && cd ../..
+          set -o pipefail
+          make WANT_SOURCE_INSTALL=1 WANT_WIN_TTY=1 WANT_WIN_CURSES=1 WANT_MACSOUND=1 install 2>&1 | tee build.log
+          grep -c 'warning:' build.log || true
+
+      - name: Play a few turns in Italian, tty and curses
+        run: |
+          cat > "$RUNNER_TEMP/play.py" <<'PY'
+          import os, pty, select, sys, time, fcntl, struct, termios
+          game, windows, out = sys.argv[1:4]
+          home = os.path.join(os.environ['RUNNER_TEMP'], 'home-' + windows)
+          os.makedirs(home, exist_ok=True)
+          with open(os.path.join(home, '.nethackrc'), 'w') as f:
+              f.write('OPTIONS=language:it,windowtype:%s,symset:DECgraphics\n'
+                      'OPTIONS=name:Prova,role:Val,race:hum,gender:fem,align:neu\n'
+                      'OPTIONS=!legacy,!tutorial,!splash_screen\n' % windows)
+          pid, fd = pty.fork()
+          if pid == 0:
+              os.environ.update(HOME=home, TERM='xterm-256color', LC_ALL='en_US.UTF-8')
+              os.execv(game, [game])
+          fcntl.ioctl(fd, termios.TIOCSWINSZ, struct.pack('HHHH', 24, 80, 0, 0))
+          got = b''
+          def read(sec):
+              global got
+              end = time.time() + sec
+              while time.time() < end:
+                  if select.select([fd], [], [], 0.2)[0]:
+                      try:
+                          got += os.read(fd, 65536)
+                      except OSError:
+                          return
+          read(4)
+          for keys in (b'\r', b'i', b'\x1b', b'20s', b'\x1b', b':', b'\x1b', b'?', b'\x1b', b'\x1b'):
+              os.write(fd, keys)
+              read(1)
+          os.write(fd, b'S')
+          read(1)
+          os.write(fd, b'y')
+          read(2)
+          open(out, 'wb').write(got)
+          text = got.decode('utf-8', 'replace')
+          print(windows, len(got), 'bytes; bad UTF-8:', text.count('\ufffd'))
+          for word in ('spada', 'Sicuro', 'guerriera', 'Aiuto'):
+              print(' ', word, word in text)
+          PY
+          for w in tty curses; do
+            python3 "$RUNNER_TEMP/play.py" "$PWD/playground/nethack" $w $w.txt || true
+          done
+          ls playground | head -40
+
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: macos-${{ matrix.tree }}
+          path: |
+            build.log
+            tty.txt
+            curses.txt

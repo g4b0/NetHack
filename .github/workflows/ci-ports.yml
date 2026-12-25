@@ -20,7 +20,7 @@ jobs:
       fail-fast: false
       matrix:
         config: [ Release, Debug ]
-        tree: [ branch, base ]
+        tree: [ branch ]
     steps:
       - uses: actions/checkout@v7
         with:
@@ -45,7 +45,8 @@ jobs:
           $bin = "binary\${{ matrix.config }}\x64"
           Get-ChildItem $bin
           $dat = Get-ChildItem $bin\nhdat* | Select-Object -First 1
-          $list = & tools\${{ matrix.config }}\x64\dlb.exe tf $dat.FullName
+          # dlb puts the version number after the name by itself
+          $list = & tools\${{ matrix.config }}\x64\dlb.exe tf ($dat.FullName -replace '[0-9]+$', '')
           $list | Where-Object { $_ -notmatch '\.lua' }
           foreach ($f in 'lang_it.po','help.it','hh.it','keyhelp.it','history.it','opthelp.it','optmenu.it','usagehlp.it','wizhelp.it','data.it','rumors.it','oracles.it','engrave.it','epitaph.it') {
             if (-not ($list -match [regex]::Escape($f))) { Write-Error "$f is not in nhdat"; exit 1 }
@@ -80,9 +81,9 @@ jobs:
         shell: cmd
         run: |
           for /f "usebackq delims=" %%i in (`"%ProgramFiles(x86)%\Microsoft Visual Studio\Installer\vswhere.exe" -latest -property installationPath`) do call "%%i\VC\Auxiliary\Build\vcvars64.bat"
+          call sys\windows\fetch.cmd pdcursesmod
           cd sys\windows
           call nhsetup.bat
-          call fetch.cmd pdcursesmod
           cd ..\..\src
           nmake /NOLOGO package > ..\nmake.log 2>&1
           set ret=%ERRORLEVEL%
@@ -94,7 +95,8 @@ jobs:
         shell: pwsh
         run: |
           $dat = Get-ChildItem binary\nhdat* | Select-Object -First 1
-          $list = & util\dlb.exe tf $dat.FullName
+          # dlb puts the version number after the name by itself
+          $list = & util\dlb.exe tf ($dat.FullName -replace '[0-9]+$', '')
           $list | Where-Object { $_ -notmatch '\.lua' }
           foreach ($f in 'lang_it.po','help.it','hh.it','keyhelp.it','history.it','opthelp.it','optmenu.it','usagehlp.it','wizhelp.it','data.it','rumors.it','oracles.it','engrave.it','epitaph.it') {
             if (-not ($list -match [regex]::Escape($f))) { Write-Error "$f is not in nhdat"; exit 1 }
@@ -109,13 +111,16 @@ jobs:
             nmake.log
 
   macos:
-    name: macOS, ${{ matrix.tree }}
-    runs-on: macos-latest
+    name: ${{ matrix.os }}, ${{ matrix.tree }}
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
-        tree: [ branch, base ]
+        include:
+          - { tree: branch, os: macos-latest }
+          - { tree: branch, os: macos-15-intel }
+          - { tree: base, os: macos-15-intel }
     steps:
       - uses: actions/checkout@v7
         with:
@@ -176,7 +181,7 @@ jobs:
       - uses: actions/upload-artifact@v7
         if: always()
         with:
-          name: macos-${{ matrix.tree }}
+          name: ${{ matrix.os }}-${{ matrix.tree }}
           path: |
             build.log
             tty.txt

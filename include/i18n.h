@@ -221,7 +221,7 @@ extern int i18n_pformat(char *, size_t, const char *, const char *, ...);
 #define i18n_known(ctx, msgid) FALSE
 #define i18n_note(phrase, noun) nhUse(noun)
 #define i18n_recall(phrase, noun, len) (nhUse(noun), nhUse(len), FALSE)
-#define i18n_english(phrase, out, siz) FALSE
+#define i18n_english(phrase, out, siz) (nhUse(out), FALSE)
 #define i18n_number(phrase, plural, out, siz) FALSE
 #define i18n_the(out, siz, phrase, definite) FALSE
 #define i18n_rekind(out, siz, phrase, kind) FALSE

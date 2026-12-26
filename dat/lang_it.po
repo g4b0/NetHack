@@ -17645,7 +17645,7 @@ msgstr "un mostro nascosto"
 #. text
 #: src/detect.c:2129
 msgid "another search"
-msgstr "cercare di nuovo"
+msgstr "un'altra ricerca"
 
 #. text
 #: src/detect.c:2130
@@ -20961,7 +20961,7 @@ msgstr "Rallenti."
 #: src/do_wear.c:909
 #, c-format
 msgid "%s %s to shine %s!"
-msgstr "%{^}1$s cominci%{1:a|a|ano|ano} a splendere!"
+msgstr "%{^}1$s %{1:inizia|inizia|iniziano|iniziano} a brillare!"
 
 #. %1$s = Yname2(uarm)
 #: src/do_wear.c:910
@@ -25503,7 +25503,7 @@ msgstr "Riesci solo a liberarti dalla tagliola."
 #. whole message given to pline1()
 #: src/eat.c:3747
 msgid "You only manage to disarm the bear trap."
-msgstr "Riesci solo a disarmare la tagliola."
+msgstr "Riesci solo a disinnescare la tagliola."
 
 #. %1$s = urole_shown(flags.female)
 #: src/eat.c:3587
@@ -37628,7 +37628,7 @@ msgstr "non abbastanza %{=u}1$s"
 #: src/insight.c:3930
 #, c-format
 msgid ", tame%.0s"
-msgstr ", addomesticat%{1:o|a|i|e}"
+msgstr ", domestic%{1:o|a|i|he}"
 
 #. buffer
 #. %1$s = monnambuf
@@ -40173,7 +40173,7 @@ msgstr "C'è scritto:  \"In allegato trovi un piccolo segnalino che rappresenta 
 #. whole message given to pline1()
 #: src/mail.c:507 src/mail.c:539 src/mail.c:541
 msgid "It reads:  \"**FR33 P0T10N 0F FULL H34L1NG**\""
-msgstr "C'è scritto:  \"**P0Z10N3 D1 GU4R1G10N3 T0T4L3 GR4T1S**\""
+msgstr "C'è scritto:  \"**P0Z10N3 D1 GU4R1G10N3 C0MPL3T4 GR4T1S**\""
 
 #. whole message given to pline1()
 #: src/mail.c:508 src/mail.c:539 src/mail.c:541
@@ -45218,13 +45218,13 @@ msgstr "%1$s finisce su una trappola di fuoco!"
 #: src/muse.c:3310
 #, c-format
 msgid "%s breathe fire on %s."
-msgstr "%{^}1$s sputa fuoco su di sé."
+msgstr "%{^}1$s soffia fuoco su di sé."
 
 #. %1$s = who, %2$s = himself
 #: src/muse.c:3310
 #, c-format
 msgid "%s breathes fire on %s."
-msgstr "%{^}1$s sputa fuoco su di sé."
+msgstr "%{^}1$s soffia fuoco su di sé."
 
 #. %1$s = s_suffix(Monnam(mon))
 #: src/muse.c:3234
@@ -47863,7 +47863,7 @@ msgstr "Oggetti mostrati ora vicino a te:"
 #: src/pager.c:2332 src/pager.c:2432
 #, c-format
 msgid "%s, obscured by %s"
-msgstr "%1$s, copert%{1:o|a|i|e} da %2$s"
+msgstr "%1$s, sotto %2$s"
 
 #. putstr
 #: src/pager.c:2344
@@ -49046,7 +49046,7 @@ msgstr "Non puoi rovesciarne uno mentre porti così tanta roba."
 #. whole message given to pline1()
 #: src/pickup.c:3751
 msgid "You can't tip it while carrying so much."
-msgstr "Non puoi rovesciarlo mentre porti così tanta roba."
+msgstr "Non puoi rovesciare il contenitore mentre porti così tanta roba."
 
 #. buffer
 #. %1$s = thesimpleoname(obj)
@@ -56661,7 +56661,7 @@ msgstr "{m}male"
 #: src/artifact.c:1170
 msgctxt "align"
 msgid "non-aligned"
-msgstr "non allineato|non allineata|non allineati|non allineate"
+msgstr "senza allineamento"
 
 #. looked up directly
 #. not a role: the word the role selection prompt uses before a role is chosen
@@ -59375,19 +59375,19 @@ msgstr "\"Tariffa d'uso, %ld %s.\""
 #: src/shk.c:6060
 #, c-format
 msgid "\"Watch it!  Emptying that will cost you %ld %s.\""
-msgstr "\"Attenzione!  Svuotarlo ti costerà %ld %s.\""
+msgstr "\"Attenzione!  Svuotare quell'oggetto ti costerà %ld %s.\""
 
 #. %1$d = tmp, %2$s = currency(tmp) [currency: noun]
 #: src/shk.c:6060
 #, c-format
 msgid "\"Whoa!  Emptying that will cost you %ld %s.\""
-msgstr "\"Ehi, ehi!  Svuotarlo ti costerà %ld %s.\""
+msgstr "\"Ehi, ehi!  Svuotare quell'oggetto ti costerà %ld %s.\""
 
 #. %1$d = tmp, %2$s = currency(tmp) [currency: noun]
 #: src/shk.c:6060
 #, c-format
 msgid "\"Emptying that will cost you %ld %s.\""
-msgstr "\"Svuotarlo ti costerà %ld %s.\""
+msgstr "\"Svuotare quell'oggetto ti costerà %ld %s.\""
 
 #. %1$d = tmp, %2$s = currency(tmp) [currency: noun]
 #: src/shk.c:6060
@@ -59399,7 +59399,7 @@ msgstr "\"Questo ti costerà %ld %s (accisa yendoriana sui carburanti).\""
 #: src/shk.c:6060
 #, c-format
 msgid "\"You owe an additional %ld %s.\""
-msgstr "\"Mi devi altre %ld %s.\""
+msgstr "\"Mi devi altr%{2:o|a|i|e} %1$ld %2$s.\""
 
 #. %1$d = tmp, %2$s = currency(tmp) [currency: noun]
 #: src/shk.c:6060
@@ -59411,7 +59411,7 @@ msgstr "\"Mi devi %ld %s.\""
 #: src/shk.c:6060
 #, c-format
 msgid "\"This is no free library, cad!  You owe an additional %ld %s.\""
-msgstr "\"Questa non è una biblioteca, mascalzone!  Mi devi altre %ld %s.\""
+msgstr "\"Questa non è una biblioteca, mascalzone!  Mi devi altr%{2:o|a|i|e} %1$ld %2$s.\""
 
 #. %1$d = tmp, %2$s = currency(tmp) [currency: noun]
 #: src/shk.c:6060
@@ -59423,7 +59423,7 @@ msgstr "\"Questa non è una biblioteca, mascalzone!  Mi devi %ld %s.\""
 #: src/shk.c:6060
 #, c-format
 msgid "\"This is no free library, minx!  You owe an additional %ld %s.\""
-msgstr "\"Questa non è una biblioteca, sfacciata!  Mi devi altre %ld %s.\""
+msgstr "\"Questa non è una biblioteca, sfacciata!  Mi devi altr%{2:o|a|i|e} %1$ld %2$s.\""
 
 #. %1$d = tmp, %2$s = currency(tmp) [currency: noun]
 #: src/shk.c:6060
@@ -59435,7 +59435,7 @@ msgstr "\"Questa non è una biblioteca, sfacciata!  Mi devi %ld %s.\""
 #: src/shk.c:6060
 #, c-format
 msgid "\"This is no free library, beast!  You owe an additional %ld %s.\""
-msgstr "\"Questa non è una biblioteca, bestia!  Mi devi altre %ld %s.\""
+msgstr "\"Questa non è una biblioteca, bestia!  Mi devi altr%{2:o|a|i|e} %1$ld %2$s.\""
 
 #. %1$d = tmp, %2$s = currency(tmp) [currency: noun]
 #: src/shk.c:6060
@@ -59447,7 +59447,7 @@ msgstr "\"Questa non è una biblioteca, bestia!  Mi devi %ld %s.\""
 #: src/shk.c:6060
 #, c-format
 msgid "\"This is no free library, fiend!  You owe an additional %ld %s.\""
-msgstr "\"Questa non è una biblioteca, demonio!  Mi devi altre %ld %s.\""
+msgstr "\"Questa non è una biblioteca, demonio!  Mi devi altr%{2:o|a|i|e} %1$ld %2$s.\""
 
 #. %1$d = tmp, %2$s = currency(tmp) [currency: noun]
 #: src/shk.c:6060
@@ -59459,7 +59459,7 @@ msgstr "\"Questa non è una biblioteca, demonio!  Mi devi %ld %s.\""
 #: src/shk.c:6060
 #, c-format
 msgid "\"This is no free library, thing!  You owe an additional %ld %s.\""
-msgstr "\"Questa non è una biblioteca, coso!  Mi devi altre %ld %s.\""
+msgstr "\"Questa non è una biblioteca, coso!  Mi devi altr%{2:o|a|i|e} %1$ld %2$s.\""
 
 #. %1$d = tmp, %2$s = currency(tmp) [currency: noun]
 #: src/shk.c:6060
@@ -74485,7 +74485,7 @@ msgstr "Puoi indicare 'nothing' per rifiutare esplicitamente questo desiderio."
 #. putstr
 #: src/zap.c:6419
 msgid "Doing so will preserve 'wishless' conduct."
-msgstr "Così manterrai la condotta \"senza desideri\"."
+msgstr "Così non perderai la sfida \"senza desideri\"."
 
 #. putstr
 #: src/zap.c:6422
@@ -91527,16 +91527,16 @@ msgstr[1] "veleni"
 msgctxt "object"
 msgid "glob"
 msgid_plural "globs"
-msgstr[0] "{m}globo"
-msgstr[1] "globi"
+msgstr[0] "{f}massa"
+msgstr[1] "masse"
 
 #. weapon_descr(): an object that is wielded
 #: src/weapon.c:131
 msgctxt "object"
 msgid "bolt"
 msgid_plural "bolts"
-msgstr[0] "{m}dardo"
-msgstr[1] "dardi"
+msgstr[0] "{m}quadrello"
+msgstr[1] "quadrelli"
 
 #. weapon_descr(): an object that is wielded
 #: src/weapon.c:135
@@ -91551,8 +91551,8 @@ msgstr[1] "rampini"
 msgctxt "object"
 msgid "mattock"
 msgid_plural "mattocks"
-msgstr[0] "{m}piccone"
-msgstr[1] "picconi"
+msgstr[0] "{m}zappone"
+msgstr[1] "zapponi"
 
 #. weapon_descr(): the skill of a weapon that is wielded
 #: src/weapon.c:55

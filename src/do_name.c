@@ -325,9 +325,10 @@ do_oname(struct obj *obj)
         /* this used to give "The artifact seems to resist the attempt."
            but resisting is definite, no "seems to" about it */
         pline("%s resists the attempt.",
+              i18n_names() ? bare_artifactname(obj)
               /* any artifact should always pass the has_oname() test
                  but be careful just in case */
-              has_oname(obj) ? ONAME(obj) : "The artifact");
+              : has_oname(obj) ? ONAME(obj) : "The artifact");
         if (undiscovered_artifact(obj->oartifact)) {
             fully_identify_obj(obj);
             update_inventory();

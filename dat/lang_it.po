@@ -77853,6 +77853,13 @@ msgctxt "zap"
 msgid "sleep ray"
 msgstr "{m}raggio del sonno"
 
+#. any ray while hallucinating; %s is a word of hallublasts[], below; msgstr starts with the gender tag of the whole, {m}getto %{:di}1$s
+#: src/zap.c:0
+#, c-format
+msgctxt "zap"
+msgid "blast of %s"
+msgstr "{m}getto %{:di}1$s"
+
 #. flash_types[]
 #: src/zap.c:5083
 msgctxt "zap"
@@ -77927,11 +77934,589 @@ msgid "wand"
 msgstr "{f}bacchetta"
 
 # ===== rays: msgid is the name of a ray as flash_str() says it (bolt of fire, blast of frost), or of another thing that kills a monster (gas cloud, fire): a noun, msgstr starts with its gender tag, {m}dardo di fuoco; no plural. =====
+# ===== rays: msgid is the name of a ray as flash_str() says it (bolt of fire, blast of frost), or of another thing that kills a monster (gas cloud, fire): a noun, msgstr starts with its gender tag, {m}dardo di fuoco; no plural. =====
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "X-rays"
+msgstr "{m+}raggi X"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "asteroids"
+msgstr "{m+}asteroidi"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "beads"
+msgstr "{f+}perline"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "bubbles"
+msgstr "{f+}bolle"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "butterflies"
+msgstr "{f+}farfalle"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "champagne"
+msgstr "{m}champagne"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "chaos"
+msgstr "{m}caos"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "coins"
+msgstr "{f+}monetine"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "cotton candy"
+msgstr "{m}zucchero filato"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "crumbs"
+msgstr "{f+}briciole"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "dark matter"
+msgstr "{f}materia oscura"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "darkness"
+msgstr "{f}oscurità"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "data"
+msgstr "{m+}dati"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "dust specks"
+msgstr "{m+}granelli di polvere"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "emoticons"
+msgstr "{f+}faccine"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "emotions"
+msgstr "{f+}emozioni"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "entropy"
+msgstr "{f}entropia"
+
+# ===== rays: msgid is the name of a ray as flash_str() says it (bolt of fire, blast of frost), or of another thing that kills a monster (gas cloud, fire): a noun, msgstr starts with its gender tag, {m}dardo di fuoco; no plural. =====
 #. flash_types[]
 #: src/muse.c:3394
 msgctxt "zap"
 msgid "fire"
 msgstr "{m}fuoco"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "flowers"
+msgstr "{m+}fiori"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "foam"
+msgstr "{f}schiuma"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "fog"
+msgstr "{f}nebbia"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "gamma rays"
+msgstr "{m+}raggi gamma"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "gelatin"
+msgstr "{f}gelatina"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "gemstones"
+msgstr "{f+}pietre preziose"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "ghosts"
+msgstr "{m+}fantasmi"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "glass shards"
+msgstr "{f+}schegge di vetro"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "glitter"
+msgstr "{m+}brillantini"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "good vibes"
+msgstr "{f+}vibrazioni positive"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "gravel"
+msgstr "{f}ghiaia"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "gravity"
+msgstr "{f}gravità"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "gravy"
+msgstr "{m}sugo d'arrosto"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "grawlixes"
+msgstr "{f+}parolacce da fumetto"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "holy light"
+msgstr "{f}luce sacra"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "hornets"
+msgstr "{m+}calabroni"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "hot air"
+msgstr "{f}aria fritta"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "hyphens"
+msgstr "{m+}trattini"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "hypnosis"
+msgstr "{f}ipnosi"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "infrared"
+msgstr "{m+}infrarossi"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "insects"
+msgstr "{m+}insetti"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "jargon"
+msgstr "{m}gergo"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "laser beams"
+msgstr "{m+}raggi laser"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "leaves"
+msgstr "{f+}foglie"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "lightening"
+msgstr "{m}alleggerimento"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "logic gates"
+msgstr "{f+}porte logiche"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "magma"
+msgstr "{m}magma"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "marbles"
+msgstr "{f+}biglie"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "mathematics"
+msgstr "{f}matematica"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "megabytes"
+msgstr "{m+}megabyte"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "metal shavings"
+msgstr "{m+}trucioli di metallo"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "metapatterns"
+msgstr "{m+}metaschemi"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "meteors"
+msgstr "{f+}meteore"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "mist"
+msgstr "{f}foschia"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "mud"
+msgstr "{m}fango"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "music"
+msgstr "{f}musica"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "nanites"
+msgstr "{m+}naniti"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "needles"
+msgstr "{m+}aghi"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "noise"
+msgstr "{m}rumore"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "nostalgia"
+msgstr "{f}nostalgia"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "oil"
+msgstr "{m}olio"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "paint"
+msgstr "{f}vernice"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "photons"
+msgstr "{m+}fotoni"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "pixels"
+msgstr "{m+}pixel"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "plasma"
+msgstr "{m}plasma"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "polarity"
+msgstr "{f}polarità"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "powder"
+msgstr "{f}polvere"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "powerups"
+msgstr "{m+}potenziamenti"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "prismatic light"
+msgstr "{f}luce prismatica"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "pure logic"
+msgstr "{f}logica pura"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "purple"
+msgstr "{m}viola"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "radio waves"
+msgstr "{f+}onde radio"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "rainbows"
+msgstr "{m+}arcobaleni"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "rock music"
+msgstr "{f}musica rock"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "rocket fuel"
+msgstr "{m}carburante per razzi"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "rope"
+msgstr "{f}corda"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "sadness"
+msgstr "{f}tristezza"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "salt"
+msgstr "{m}sale"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "sand"
+msgstr "{f}sabbia"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "scrolls"
+msgstr "{f+}pergamene"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "sludge"
+msgstr "{f}melma"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "smileys"
+msgstr "{m+}sorrisini"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "snowflakes"
+msgstr "{m+}fiocchi di neve"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "sparkles"
+msgstr "{f+}scintille"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "specularity"
+msgstr "{f}specularità"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "spores"
+msgstr "{f+}spore"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "stars"
+msgstr "{f+}stelle"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "steam"
+msgstr "{m}vapore"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "tetrahedrons"
+msgstr "{m+}tetraedri"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "text"
+msgstr "{m}testo"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "the past"
+msgstr "{m}passato"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "tornadoes"
+msgstr "{m+}tornado"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "toxic waste"
+msgstr "{f+}scorie tossiche"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "ultraviolet light"
+msgstr "{f}luce ultravioletta"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "viruses"
+msgstr "{m+}virus"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "water"
+msgstr "{f}acqua"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "waveforms"
+msgstr "{f+}forme d'onda"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "wind"
+msgstr "{m}vento"
+
+#. flash_types[]
+#: src/mthrowu.c:1191
+msgctxt "zap"
+msgid "zorkmids"
+msgstr "{m+}zorkmid"
 
 #. flash_types[]
 #: src/region.c:1158
@@ -95780,3 +96365,48 @@ msgstr "fai ossidare"
 msgctxt "alteration"
 msgid "crack"
 msgstr "incrini"
+
+# ===== gods that only a hallucinating hero hears of: nouns, the language puts the article =====
+# ===== gods that only a hallucinating hero hears of: nouns, the language puts the article =====
+# ===== gods that only a hallucinating hero hears of: nouns, the language puts the article =====
+#. hallu_gods[]
+#: src/pray.c:2650
+msgctxt "god"
+msgid "Flying Spaghetti Monster"
+msgstr "{m}Prodigioso Spaghetto Volante"
+
+#. hallu_gods[]
+#: src/pray.c:2652
+msgctxt "god"
+msgid "Martians"
+msgstr "{m+}Marziani"
+
+#. hallu_gods[]
+#: src/pray.c:2655
+msgctxt "god"
+msgid "Central Bank of Yendor"
+msgstr "{f}Banca Centrale di Yendor"
+
+#. hallu_gods[]
+#: src/pray.c:2656
+msgctxt "god"
+msgid "Tooth Fairy"
+msgstr "{f}Fatina dei denti"
+
+#. hallu_gods[]
+#: src/pray.c:2661
+msgctxt "god"
+msgid "Ori"
+msgstr "{m+}Ori"
+
+#. hallu_gods[]
+#: src/pray.c:2662
+msgctxt "god"
+msgid "destiny"
+msgstr "{m}destino"
+
+#. hallu_gods[]
+#: src/pray.c:2663
+msgctxt "god"
+msgid "your Friend the Computer"
+msgstr "{m}tuo Amico Computer"

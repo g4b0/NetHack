@@ -28,7 +28,7 @@ msgstr "ms fs mp fp"
 msgctxt "grammar"
 msgid "phonology"
 msgstr ""
-"impure=sb,sc,sd,sf,sg,sh,sk,sl,sm,sn,sp,sq,sr,st,sv,sz,z,x,y,gn,ps,pn,ts "
+"impure=sb,sc,sd,sf,sg,sh,sk,sl,sm,sn,sp,sq,sr,st,sv,sz,z,x,y,cn,gn,ps,pn,pt,ts "
 "vowel=a,e,i,o,u,h,à,è,é,ì,ò,ù,À,È,É,Ì,Ò,Ù"
 
 #. The definite article by gender, number and class of the word that follows: ms=il ms.impure=lo ... Keys are a class of 'agreement', optionally followed by .phonology-class; '_' stands for a space.
@@ -5414,6 +5414,770 @@ msgid "demon"
 msgid_plural "demons"
 msgstr[0] "{m}demone"
 msgstr[1] "{m}demoni"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:32
+msgctxt "monster"
+msgid "digger"
+msgstr "{m}scavatore|{f}scavatrice"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:33
+msgctxt "monster"
+msgid "field worker"
+msgstr "{m}operaio di scavo|{f}operaia di scavo"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:34
+msgctxt "monster"
+msgid "investigator"
+msgstr "{m}investigatore|{f}investigatrice"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:35
+msgctxt "monster"
+msgid "exhumer"
+msgstr "{m}esumatore|{f}esumatrice"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:36
+msgctxt "monster"
+msgid "excavator"
+msgstr "{m}escavatore|{f}escavatrice"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:37
+msgctxt "monster"
+msgid "spelunker"
+msgstr "{m}esploratore di grotte|{f}esploratrice di grotte"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:38
+msgctxt "monster"
+msgid "speleologist"
+msgstr "{m}speleologo|{f}speleologa"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:39
+msgctxt "monster"
+msgid "collector"
+msgstr "{m}collezionista|{f}collezionista"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:40
+msgctxt "monster"
+msgid "curator"
+msgstr "{m}curatore|{f}curatrice"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:73
+msgctxt "monster"
+msgid "plunderer"
+msgstr "{m}predatore|{f}predatrice"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:73
+msgctxt "monster"
+msgid "plunderess"
+msgstr "{f}predatrice"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:74
+msgctxt "monster"
+msgid "pillager"
+msgstr "{m}saccheggiatore|{f}saccheggiatrice"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:75
+msgctxt "monster"
+msgid "bandit"
+msgstr "{m}bandito|{f}bandita"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:76
+msgctxt "monster"
+msgid "brigand"
+msgstr "{m}brigante|{f}brigantessa"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:77
+msgctxt "monster"
+msgid "raider"
+msgstr "{m}razziatore|{f}razziatrice"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:78
+msgctxt "monster"
+msgid "reaver"
+msgstr "{m}predone|{f}predona"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:79
+msgctxt "monster"
+msgid "slayer"
+msgstr "{m}sterminatore|{f}sterminatrice"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:80
+msgctxt "monster"
+msgid "chieftainess"
+msgstr "{f}capotribù"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:81
+msgctxt "monster"
+msgid "conqueror"
+msgstr "{m}conquistatore|{f}conquistatrice"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:81
+msgctxt "monster"
+msgid "conqueress"
+msgstr "{f}conquistatrice"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:114
+msgctxt "monster"
+msgid "troglodyte"
+msgstr "{m}troglodita|{f}troglodita"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:115
+msgctxt "monster"
+msgid "aborigine"
+msgstr "{m}aborigeno|{f}aborigena"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:116
+msgctxt "monster"
+msgid "wanderer"
+msgstr "{m}errabondo|{f}errabonda"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:117
+msgctxt "monster"
+msgid "vagrant"
+msgstr "{m}vagabondo|{f}vagabonda"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:118
+msgctxt "monster"
+msgid "wayfarer"
+msgstr "{m}viandante|{f}viandante"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:119
+msgctxt "monster"
+msgid "roamer"
+msgstr "{m}errante|{f}errante"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:120
+msgctxt "monster"
+msgid "nomad"
+msgstr "{m}nomade|{f}nomade"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:121
+msgctxt "monster"
+msgid "rover"
+msgstr "{m}vagante|{f}vagante"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:122
+msgctxt "monster"
+msgid "pioneer"
+msgstr "{m}pioniere|{f}pioniera"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:155
+msgctxt "monster"
+msgid "rhizotomist"
+msgstr "{m}rizotomo|{f}rizotoma"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:156
+msgctxt "monster"
+msgid "empiric"
+msgstr "{m}empirico|{f}empirica"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:157
+msgctxt "monster"
+msgid "embalmer"
+msgstr "{m}imbalsamatore|{f}imbalsamatrice"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:158
+msgctxt "monster"
+msgid "dresser"
+msgstr "{m}medicatore|{f}medicatrice"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:159
+msgctxt "monster"
+msgid "medicus ossium"
+msgstr "{m}medicus ossium|{f}medica ossium"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:159
+msgctxt "monster"
+msgid "medica ossium"
+msgstr "{f}medica ossium"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:160
+msgctxt "monster"
+msgid "herbalist"
+msgstr "{m}erborista|{f}erborista"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:161
+msgctxt "monster"
+msgid "magister"
+msgstr "{m}magister|{f}magistra"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:161
+msgctxt "monster"
+msgid "magistra"
+msgstr "{f}magistra"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:162
+msgctxt "monster"
+msgid "physician"
+msgstr "{m}medico|{f}medica"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:163
+msgctxt "monster"
+msgid "chirurgeon"
+msgstr "{m}chirurgo|{f}chirurga"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:195
+msgctxt "monster"
+msgid "gallant"
+msgstr "{m}paggio|{f}damigella"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:196
+msgctxt "monster"
+msgid "esquire"
+msgstr "{m}scudiero|{f}scudiera"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:197
+msgctxt "monster"
+msgid "bachelor"
+msgstr "{m}baccelliere|{f}baccelliera"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:200
+msgctxt "monster"
+msgid "banneret"
+msgstr "{m}banderese|{f}banderese"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:201
+msgctxt "monster"
+msgid "chevalier"
+msgstr "{m}chevalier|{f}chevaliere"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:201
+msgctxt "monster"
+msgid "chevaliere"
+msgstr "{f}chevaliere"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:202
+msgctxt "monster"
+msgid "seignieur"
+msgstr "{m}signore|{f}dama"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:202
+msgctxt "monster"
+msgid "dame"
+msgstr "{f}dama"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:203
+msgctxt "monster"
+msgid "paladin"
+msgstr "{m}paladino|{f}paladina"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:235
+msgctxt "monster"
+msgid "candidate"
+msgstr "{m}candidato|{f}candidata"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:236
+msgctxt "monster"
+msgid "novice"
+msgstr "{m}novizio|{f}novizia"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:237
+msgctxt "monster"
+msgid "initiate"
+msgstr "{m}iniziato|{f}iniziata"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:238
+msgctxt "monster"
+msgid "student of stones"
+msgstr "{m}discepolo delle pietre|{f}discepola delle pietre"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:239
+msgctxt "monster"
+msgid "student of waters"
+msgstr "{m}discepolo delle acque|{f}discepola delle acque"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:240
+msgctxt "monster"
+msgid "student of metals"
+msgstr "{m}discepolo dei metalli|{f}discepola dei metalli"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:241
+msgctxt "monster"
+msgid "student of winds"
+msgstr "{m}discepolo dei venti|{f}discepola dei venti"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:242
+msgctxt "monster"
+msgid "student of fire"
+msgstr "{m}discepolo del fuoco|{f}discepola del fuoco"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:243
+msgctxt "monster"
+msgid "master"
+msgstr "{m}maestro|{f}maestra"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:276
+msgctxt "monster"
+msgid "aspirant"
+msgstr "{m}aspirante|{f}aspirante"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:278
+msgctxt "monster"
+msgid "adept"
+msgstr "{m}adepto|{f}adepta"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:280
+msgctxt "monster"
+msgid "curate"
+msgstr "{m}curato|{f}curata"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:281
+msgctxt "monster"
+msgid "canon"
+msgstr "{m}canonico|{f}canonichessa"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:281
+msgctxt "monster"
+msgid "canoness"
+msgstr "{f}canonichessa"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:282
+msgctxt "monster"
+msgid "lama"
+msgstr "{m}lama|{f}lama"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:283
+msgctxt "monster"
+msgid "patriarch"
+msgstr "{m}patriarca|{f}matriarca"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:283
+msgctxt "monster"
+msgid "matriarch"
+msgstr "{f}matriarca"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:319
+msgctxt "monster"
+msgid "footpad"
+msgstr "{m}grassatore|{f}grassatrice"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:320
+msgctxt "monster"
+msgid "cutpurse"
+msgstr "{m}tagliaborse|{f}tagliaborse"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:322
+msgctxt "monster"
+msgid "pilferer"
+msgstr "{m}ladruncolo|{f}ladruncola"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:323
+msgctxt "monster"
+msgid "robber"
+msgstr "{m}rapinatore|{f}rapinatrice"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:324
+msgctxt "monster"
+msgid "burglar"
+msgstr "{m}scassinatore|{f}scassinatrice"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:325
+msgctxt "monster"
+msgid "filcher"
+msgstr "{m}sgraffignatore|{f}sgraffignatrice"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:326
+msgctxt "monster"
+msgid "magsman"
+msgstr "{m}truffatore|{f}truffatrice"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:326
+msgctxt "monster"
+msgid "magswoman"
+msgstr "{f}truffatrice"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:327
+msgctxt "monster"
+msgid "thief"
+msgstr "{m}ladro|{f}ladra"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:373
+msgctxt "monster"
+msgid "tenderfoot"
+msgstr "{m}novellino|{f}novellina"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:374
+msgctxt "monster"
+msgid "lookout"
+msgstr "{f}vedetta"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:375
+msgctxt "monster"
+msgid "trailblazer"
+msgstr "{m}battistrada|{f}battistrada"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:376
+msgctxt "monster"
+msgid "reconnoiterer"
+msgstr "{m}ricognitore|{f}ricognitrice"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:376
+msgctxt "monster"
+msgid "reconnoiteress"
+msgstr "{f}ricognitrice"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:377
+msgctxt "monster"
+msgid "scout"
+msgstr "{m}scout|{f}scout"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:378
+msgctxt "monster"
+msgid "arbalester"
+msgstr "{m}balestriere|{f}balestriera"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:379
+msgctxt "monster"
+msgid "archer"
+msgstr "{m}arciere|{f}arciera"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:380
+msgctxt "monster"
+msgid "sharpshooter"
+msgstr "{m}tiratore scelto|{f}tiratrice scelta"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:381
+msgctxt "monster"
+msgid "marksman"
+msgstr "{m}cecchino|{f}cecchina"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:381
+msgctxt "monster"
+msgid "markswoman"
+msgstr "{f}cecchina"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:414
+msgctxt "monster"
+msgid "hatamoto"
+msgstr "{m}hatamoto|{f}hatamoto"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:415
+msgctxt "monster"
+msgid "ronin"
+msgstr "{m}ronin|{f}ronin"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:416
+msgctxt "monster"
+msgid "kunoichi"
+msgstr "{f}kunoichi"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:417
+msgctxt "monster"
+msgid "joshu"
+msgstr "{m}joshu|{f}joshu"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:418
+msgctxt "monster"
+msgid "ryoshu"
+msgstr "{m}ryoshu|{f}ryoshu"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:419
+msgctxt "monster"
+msgid "kokushu"
+msgstr "{m}kokushu|{f}kokushu"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:420
+msgctxt "monster"
+msgid "daimyo"
+msgstr "{m}daimyo|{f}daimyo"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:421
+msgctxt "monster"
+msgid "kuge"
+msgstr "{m}kuge|{f}kuge"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:422
+msgctxt "monster"
+msgid "shogun"
+msgstr "{m}shogun|{f}shogun"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:454
+msgctxt "monster"
+msgid "rambler"
+msgstr "{m}gitante|{f}gitante"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:455
+msgctxt "monster"
+msgid "sightseer"
+msgstr "{m}visitatore|{f}visitatrice"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:456
+msgctxt "monster"
+msgid "excursionist"
+msgstr "{m}escursionista|{f}escursionista"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:457
+msgctxt "monster"
+msgid "peregrinator"
+msgstr "{m}pellegrino|{f}pellegrina"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:457
+msgctxt "monster"
+msgid "peregrinatrix"
+msgstr "{f}pellegrina"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:458
+msgctxt "monster"
+msgid "traveler"
+msgstr "{m}viaggiatore|{f}viaggiatrice"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:459
+msgctxt "monster"
+msgid "journeyer"
+msgstr "{m}girovago|{f}girovaga"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:460
+msgctxt "monster"
+msgid "voyager"
+msgstr "{m}navigante|{f}navigante"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:461
+msgctxt "monster"
+msgid "explorer"
+msgstr "{m}esploratore|{f}esploratrice"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:462
+msgctxt "monster"
+msgid "adventurer"
+msgstr "{m}avventuriero|{f}avventuriera"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:494
+msgctxt "monster"
+msgid "stripling"
+msgstr "{f}recluta"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:495
+msgctxt "monster"
+msgid "skirmisher"
+msgstr "{m}scaramucciatore|{f}scaramucciatrice"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:496
+msgctxt "monster"
+msgid "fighter"
+msgstr "{m}combattente|{f}combattente"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:497
+msgctxt "monster"
+msgid "man-at-arms"
+msgstr "{m}uomo d'armi|{f}donna d'armi"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:497
+msgctxt "monster"
+msgid "woman-at-arms"
+msgstr "{f}donna d'armi"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:499
+msgctxt "monster"
+msgid "swashbuckler"
+msgstr "{m}spadaccino|{f}spadaccina"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:500
+msgctxt "monster"
+msgid "hero"
+msgstr "{m}eroe|{f}eroina"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:500
+msgctxt "monster"
+msgid "heroine"
+msgstr "{f}eroina"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:501
+msgctxt "monster"
+msgid "champion"
+msgstr "{m}campione|{f}campionessa"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:502
+msgctxt "monster"
+msgid "lord"
+msgstr "{m}signore|{f}signora"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:502
+msgctxt "monster"
+msgid "lady"
+msgstr "{f}signora"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:534
+msgctxt "monster"
+msgid "evoker"
+msgstr "{m}evocatore|{f}evocatrice"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:535
+msgctxt "monster"
+msgid "conjurer"
+msgstr "{m}incantatore|{f}incantatrice"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:536
+msgctxt "monster"
+msgid "thaumaturge"
+msgstr "{m}taumaturgo|{f}taumaturga"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:537
+msgctxt "monster"
+msgid "magician"
+msgstr "{m}illusionista|{f}illusionista"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:538
+msgctxt "monster"
+msgid "enchanter"
+msgstr "{m}ammaliatore|{f}ammaliatrice"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:538
+msgctxt "monster"
+msgid "enchantress"
+msgstr "{f}ammaliatrice"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:539
+msgctxt "monster"
+msgid "sorcerer"
+msgstr "{m}stregone|{f}strega"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:539
+msgctxt "monster"
+msgid "sorceress"
+msgstr "{f}strega"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:540
+msgctxt "monster"
+msgid "necromancer"
+msgstr "{m}negromante|{f}negromante"
+
+#. a player monster, called by the title of its rank; English writes it in small letters
+#: src/role.c:542
+msgctxt "monster"
+msgid "mage"
+msgstr "{m}arcimago|{f}arcimaga"
+
+#. what a hallucinating hero takes a priest for: a pompous person of importance; a high priest is a "grand %s"
+#: src/priest.c:0
+msgctxt "monster"
+msgid "poohbah"
+msgid_plural "poohbahs"
+msgstr[0] "{m}pezzo grosso"
+msgstr[1] "{m}pezzi grossi"
 
 #. identified name
 #: include/objects.h:141
@@ -29425,14 +30189,14 @@ msgid "You can't do that while carrying so much stuff."
 msgstr "Non puoi farlo mentre porti così tanta roba."
 
 # the High Priest(ess)
-#. a template i18n_mon.c applies
+#. the high priest of a temple
 #: src/i18n_mon.c:70
 #, c-format
 msgctxt "monnam"
 msgid "high %s"
 msgstr "%{1:sommo|somma|sommi|somme} %s"
 
-#. a template i18n_mon.c applies
+#. a minion that has left its god
 #: src/i18n_mon.c:70
 #, c-format
 msgctxt "monnam"
@@ -29440,20 +30204,48 @@ msgid "renegade %s"
 msgstr "%s rinnegat%{1:o|a|i|e}"
 
 # a tame Angel
-#. a template i18n_mon.c applies
+#. a tame Angel
 #: src/i18n_mon.c:70
 #, c-format
 msgctxt "monnam"
 msgid "guardian %s"
 msgstr "%s custode"
 
+#. the high priest, to a hero who hallucinates
+#: src/i18n_mon.c:94
+#, c-format
+msgctxt "monnam"
+msgid "grand %s"
+msgstr "gran %s"
+
 # a priest or minion and its god
-#. a template i18n_mon.c applies
-#: src/i18n_mon.c:116
+#. a priest or a minion and the god
+#: src/i18n_mon.c:177
 #, c-format
 msgctxt "monnam"
 msgid "%s of %s"
-msgstr "%1$s di %2$s"
+msgstr "%1$s %{:di}2$s"
+
+#. a name and a noun: a shopkeeper that is something else ("Izchak the newt"), another adventurer and the rank ("Olga the Skirmisher"); with the article, if the language wants one
+#: src/i18n_mon.c:303
+#, c-format
+msgctxt "monnam"
+msgid "%s the %s"
+msgstr "%1$s %{the}2$s"
+
+#. what a monster is and the name it was given
+#: src/i18n_mon.c:303
+#, c-format
+msgctxt "monnam"
+msgid "%s called %s"
+msgstr "%1$s di nome %2$s"
+
+#. the ghost of somebody, the name first; with the article, if the language wants one
+#: src/i18n_mon.c:303
+#, c-format
+msgctxt "monnam"
+msgid "%s's %s"
+msgstr "%{the}2$s %{:di}1$s"
 
 #. a thing with a monster in it; %s is the monster
 #. %s is the monster; bare (cadavere di tritone)
@@ -39408,6 +40200,16 @@ msgstr "Oggetti %{:di}1$s:"
 msgid "%s armament:"
 msgstr "Armamento %{:di}1$s:"
 
+#. menu
+#: src/invent.c:5699
+msgid "(none)"
+msgstr "(niente)"
+
+#. menu
+#: src/invent.c:5797
+msgid "(empty)"
+msgstr "(vuoto)"
+
 #. buffer
 #. %1$s = seen_liquid
 #: src/invent.c:5840
@@ -43105,13 +43907,13 @@ msgstr "Passi attraverso un'apertura %{the:in}2$s appena creat%{2:o|a|i|e}."
 #: src/mon.c:3399
 #, c-format
 msgid "%s is destroyed by the %s!"
-msgstr "%1$s è distrutt%{1:o|a|i|e} da %2$s!"
+msgstr "%1$s è distrutt%{1:o|a|i|e} %{the:da}2$s!"
 
 #. %1$s = Monnam(mdef), %2$s = fltxt
 #: src/mon.c:3399
 #, c-format
 msgid "%s is killed by the %s!"
-msgstr "%1$s è uccis%{1:o|a|i|e} da %2$s!"
+msgstr "%1$s è uccis%{1:o|a|i|e} %{the:da}2$s!"
 
 #. %1$s = noit_mon_nam(mdef)
 #: src/mon.c:3433
@@ -53282,10 +54084,10 @@ msgstr "Sogni di sentire di stare cadendo a pezzi."
 
 #. %1$s = align_gname(alignment)
 #. %1$s = Gname
-#: src/pray.c:2308
+#: src/pray.c:2390 src/pray.c:2542
 #, c-format
 msgid "Since you are in Gehennom, %s can't help you."
-msgstr "Poiché sei in Gehennom, %s non può aiutarti."
+msgstr "Poiché sei in Gehennom, %1$s non %{1:può|può|possono|possono} aiutarti."
 
 #. text
 #: src/pray.c:2325
@@ -53314,10 +54116,10 @@ msgid "You don't know how to turn undead!"
 msgstr "Non sai come scacciare i non morti!"
 
 #. %1$s = Gname
-#: src/pray.c:2445
+#: src/pray.c:2531
 #, c-format
 msgid "For some reason, %s seems to ignore you."
-msgstr "Per qualche motivo %s sembra ignorarti."
+msgstr "Per qualche motivo %1$s %{1:sembra|sembra|sembrano|sembrano} ignorarti."
 
 #. %1$s = Gname
 #: src/pray.c:2458
@@ -53338,10 +54140,10 @@ msgid "You are incapable of calling upon %s to turn aside evilness."
 msgstr "Sei incapace di invocare %s per respingere il male."
 
 #. %1$s = Gname
-#: src/pray.c:2522
+#: src/pray.c:2540
 #, c-format
 msgid "Since you are in Gehennom, %s won't help you."
-msgstr "Poiché sei in Gehennom, %s non vuole aiutarti."
+msgstr "Poiché sei in Gehennom, %1$s non %{1:vuole|vuole|vogliono|vogliono} aiutarti."
 
 #: src/pray.c:2667
 msgid "\"Thou shalt pay, infidel!\""
@@ -65085,6 +65887,12 @@ msgstr "Invece di frantumarsi, %s all'improvviso si muove!"
 msgid "Instead of shattering, %s suddenly comes to life!"
 msgstr "Invece di frantumarsi, %s prende vita all'improvviso!"
 
+#. %1$s = i18n_species(rndmonnam((char *) 0), FALSE)
+#: src/trap.c:1158
+#, c-format
+msgid "The %s suddenly seems more animated."
+msgstr "%{^the}1$s sembra improvvisamente più animat%{1:o|a|i|e}."
+
 #: src/trap.c:1055
 msgid "You can fly."
 msgstr "Puoi volare."
@@ -73300,6 +74108,12 @@ msgstr "Senti un profumo delizioso."
 #, c-format
 msgid "%s trapped!"
 msgstr "%{}1$s %{1:ha|ha|hanno|hanno} una trappola!"
+
+#. %1$s = the(xname(obj)), %2$s = an(i18n_species(rndmonnam((char *) 0), FALSE))
+#: src/zap.c:2291
+#, c-format
+msgid "You aren't sure whether %s has %s or its corpse inside."
+msgstr "Non sai se %{the}1$s contiene %2$s o il suo cadavere."
 
 #. %1$s = the(xname(obj))
 #: src/zap.c:2296
@@ -88119,12 +88933,6 @@ msgctxt "pronoun"
 msgid "itself"
 msgstr "{m}se stesso"
 
-#. reflexive for several monsters; takes no article
-#. what stands in for a monster
-msgctxt "pronoun"
-msgid "themselves"
-msgstr "{m}se stessi"
-
 #. a monster you see although it is invisible
 #. what a monster name says besides the noun
 #, c-format
@@ -90005,6 +90813,12 @@ msgstr "%s soffia gas velenoso!"
 #, c-format
 msgid "%s breathes acid!"
 msgstr "%s sputa acido!"
+
+#. %1$s = Monnam(mtmp), %2$s = i18n_term("zap", breathwep_name(typ), 1L)
+#: src/mthrowu.c:1190
+#, c-format
+msgid "%s breathes %s!"
+msgstr "%s soffia %s!"
 
 #: src/o_init.c:993
 msgid "You haven't discovered any items yet."

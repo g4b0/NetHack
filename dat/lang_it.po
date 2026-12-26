@@ -6179,6 +6179,2990 @@ msgid_plural "poohbahs"
 msgstr[0] "{m}pezzo grosso"
 msgstr[1] "{m}pezzi grossi"
 
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:16
+msgctxt "monster"
+msgid "jumbo shrimp"
+msgid_plural "jumbo shrimps"
+msgstr[0] "{m}gamberetto colossale"
+msgstr[1] "{m}gamberetti colossali"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:17
+msgctxt "monster"
+msgid "giant pigmy"
+msgid_plural "giant pigmies"
+msgstr[0] "{m}pigmeo gigante"
+msgstr[1] "{m}pigmei giganti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:18
+msgctxt "monster"
+msgid "gnu"
+msgid_plural "gnus"
+msgstr[0] "{m}gnu"
+msgstr[1] "{m}gnu"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:19
+msgctxt "monster"
+msgid "killer penguin"
+msgid_plural "killer penguins"
+msgstr[0] "{m}pinguino assassino"
+msgstr[1] "{m}pinguini assassini"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:20
+msgctxt "monster"
+msgid "giant cockroach"
+msgid_plural "giant cockroaches"
+msgstr[0] "{m}scarafaggio gigante"
+msgstr[1] "{m}scarafaggi giganti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:21
+msgctxt "monster"
+msgid "giant slug"
+msgid_plural "giant slugs"
+msgstr[0] "{f}lumaca gigante"
+msgstr[1] "{f}lumache giganti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:22
+msgctxt "monster"
+msgid "maggot"
+msgid_plural "maggots"
+msgstr[0] "{f}larva di mosca"
+msgstr[1] "{f}larve di mosca"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:23
+msgctxt "monster"
+msgid "pterodactyl"
+msgid_plural "pterodactyls"
+msgstr[0] "{m}pterodattilo"
+msgstr[1] "{m}pterodattili"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:24
+msgctxt "monster"
+msgid "tyrannosaurus rex"
+msgid_plural "tyrannosaurus rexes"
+msgstr[0] "{m}tirannosauro"
+msgstr[1] "{m}tirannosauri"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:25
+msgctxt "monster"
+msgid "basilisk"
+msgid_plural "basilisks"
+msgstr[0] "{m}basilisco"
+msgstr[1] "{m}basilischi"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:26
+msgctxt "monster"
+msgid "beholder"
+msgid_plural "beholders"
+msgstr[0] "{m}beholder"
+msgstr[1] "{m}beholder"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:27
+msgctxt "monster"
+msgid "nightmare"
+msgid_plural "nightmares"
+msgstr[0] "{m}destriero da incubo"
+msgstr[1] "{m}destrieri da incubo"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:28
+msgctxt "monster"
+msgid "efreeti"
+msgid_plural "efreetis"
+msgstr[0] "{m}efreeti"
+msgstr[1] "{m}efreeti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:29
+msgctxt "monster"
+msgid "marid"
+msgid_plural "marids"
+msgstr[0] "{m}marid"
+msgstr[1] "{m}marid"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:30
+msgctxt "monster"
+msgid "rot grub"
+msgid_plural "rot grubs"
+msgstr[0] "{f}larva putrida"
+msgstr[1] "{f}larve putride"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:31
+msgctxt "monster"
+msgid "bookworm"
+msgid_plural "bookworms"
+msgstr[0] "{m}topo di biblioteca"
+msgstr[1] "{m}topi di biblioteca"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:32
+msgctxt "monster"
+msgid "master lichen"
+msgid_plural "master lichens"
+msgstr[0] "{m}maestro lichene"
+msgstr[1] "{m}maestri licheni"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:33
+msgctxt "monster"
+msgid "shadow"
+msgid_plural "shadows"
+msgstr[0] "{f}penombra"
+msgstr[1] "{f}penombre"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:34
+msgctxt "monster"
+msgid "hologram"
+msgid_plural "holograms"
+msgstr[0] "{m}ologramma"
+msgstr[1] "{m}ologrammi"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:35
+msgctxt "monster"
+msgid "jester"
+msgid_plural "jesters"
+msgstr[0] "{m}giullare"
+msgstr[1] "{m}giullari"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:36
+msgctxt "monster"
+msgid "attorney"
+msgid_plural "attorneys"
+msgstr[0] "{m}avvocato"
+msgstr[1] "{m}avvocati"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:37
+msgctxt "monster"
+msgid "sleazoid"
+msgid_plural "sleazoids"
+msgstr[0] "{m}viscidone"
+msgstr[1] "{m}viscidoni"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:38
+msgctxt "monster"
+msgid "killer tomato"
+msgid_plural "killer tomatoes"
+msgstr[0] "{m}pomodoro assassino"
+msgstr[1] "{m}pomodori assassini"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:39
+msgctxt "monster"
+msgid "amazon"
+msgid_plural "amazons"
+msgstr[0] "{f}amazzone"
+msgstr[1] "{f}amazzoni"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:40
+msgctxt "monster"
+msgid "robot"
+msgid_plural "robots"
+msgstr[0] "{m}robot"
+msgstr[1] "{m}robot"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:41
+msgctxt "monster"
+msgid "battlemech"
+msgid_plural "battlemechs"
+msgstr[0] "{m}battlemech"
+msgstr[1] "{m}battlemech"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:42
+msgctxt "monster"
+msgid "rhinovirus"
+msgid_plural "rhinoviri"
+msgstr[0] "{m}rinovirus"
+msgstr[1] "{m}rinovirus"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:43
+msgctxt "monster"
+msgid "harpy"
+msgid_plural "harpies"
+msgstr[0] "{f}arpia"
+msgstr[1] "{f}arpie"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:44
+msgctxt "monster"
+msgid "lion-dog"
+msgid_plural "lion-dogs"
+msgstr[0] "{m}cane leone"
+msgstr[1] "{m}cani leone"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:45
+msgctxt "monster"
+msgid "rat-ant"
+msgid_plural "rat-ants"
+msgstr[0] "{f}formica ratto"
+msgstr[1] "{f}formiche ratto"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:46
+msgctxt "monster"
+msgid "Y2K bug"
+msgid_plural "Y2K bugs"
+msgstr[0] "{m}baco del millennio"
+msgstr[1] "{m}bachi del millennio"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:47
+msgctxt "monster"
+msgid "angry mariachi"
+msgid_plural "angry mariachis"
+msgstr[0] "{m}mariachi arrabbiato"
+msgstr[1] "{m}mariachi arrabbiati"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:48
+msgctxt "monster"
+msgid "arch-pedant"
+msgid_plural "arch-pedants"
+msgstr[0] "{m}arcipedante"
+msgstr[1] "{m}arcipedanti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:49
+msgctxt "monster"
+msgid "bluebird of happiness"
+msgid_plural "bluebirds of happiness"
+msgstr[0] "{m}uccellino azzurro della felicità"
+msgstr[1] "{m}uccellini azzurri della felicità"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:50
+msgctxt "monster"
+msgid "cardboard golem"
+msgid_plural "cardboard golems"
+msgstr[0] "{m}golem di cartone"
+msgstr[1] "{m}golem di cartone"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:51
+msgctxt "monster"
+msgid "duct tape golem"
+msgid_plural "duct tape golems"
+msgstr[0] "{m}golem di nastro adesivo"
+msgstr[1] "{m}golem di nastro adesivo"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:52
+msgctxt "monster"
+msgid "diagonally moving grid bug"
+msgid_plural "diagonally moving grid bugs"
+msgstr[0] "{m}insetto a griglia che si muove in diagonale"
+msgstr[1] "{m}insetti a griglia che si muovono in diagonale"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:53
+msgctxt "monster"
+msgid "evil overlord"
+msgid_plural "evil overlords"
+msgstr[0] "{m}signore del male"
+msgstr[1] "{m}signori del male"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:54
+msgctxt "monster"
+msgid "newsgroup troll"
+msgid_plural "newsgroup trolls"
+msgstr[0] "{m}troll da newsgroup"
+msgstr[1] "{m}troll da newsgroup"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:55
+msgctxt "monster"
+msgid "ninja pirate zombie robot"
+msgid_plural "ninja pirate zombie robots"
+msgstr[0] "{m}robot zombie pirata ninja"
+msgstr[1] "{m}robot zombie pirati ninja"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:56
+msgctxt "monster"
+msgid "octarine dragon"
+msgid_plural "octarine dragons"
+msgstr[0] "{m}drago ottarino"
+msgstr[1] "{m}draghi ottarini"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:57
+msgctxt "monster"
+msgid "plaid unicorn"
+msgid_plural "plaid unicorns"
+msgstr[0] "{m}unicorno scozzese"
+msgstr[1] "{m}unicorni scozzesi"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:58
+msgctxt "monster"
+msgid "gonzo journalist"
+msgid_plural "gonzo journalists"
+msgstr[0] "{m}giornalista gonzo"
+msgstr[1] "{m}giornalisti gonzo"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:59
+msgctxt "monster"
+msgid "lag monster"
+msgid_plural "lag monsters"
+msgstr[0] "{m}mostro del lag"
+msgstr[1] "{m}mostri del lag"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:60
+msgctxt "monster"
+msgid "loan shark"
+msgid_plural "loan sharks"
+msgstr[0] "{m}squalo usuraio"
+msgstr[1] "{m}squali usurai"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:61
+msgctxt "monster"
+msgid "possessed waffle iron"
+msgid_plural "possessed waffle irons"
+msgstr[0] "{f}piastra per waffle posseduta"
+msgstr[1] "{f}piastre per waffle possedute"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:62
+msgctxt "monster"
+msgid "poultrygeist"
+msgid_plural "poultrygeists"
+msgstr[0] "{m}pollergeist"
+msgstr[1] "{m}pollergeist"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:63
+msgctxt "monster"
+msgid "stuffed raccoon puppet"
+msgid_plural "stuffed raccoon puppets"
+msgstr[0] "{m}procione di peluche"
+msgstr[1] "{m}procioni di peluche"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:64
+msgctxt "monster"
+msgid "viking"
+msgid_plural "vikings"
+msgstr[0] "{m}vichingo"
+msgstr[1] "{m}vichinghi"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:65
+msgctxt "monster"
+msgid "wee green blobbie"
+msgid_plural "wee green blobbies"
+msgstr[0] "{m}blobbino verde"
+msgstr[1] "{m}blobbini verdi"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:66
+msgctxt "monster"
+msgid "wereplatypus"
+msgid_plural "wereplatypi"
+msgstr[0] "{m}ornitorinco mannaro"
+msgstr[1] "{m}ornitorinchi mannari"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:67
+msgctxt "monster"
+msgid "hag of bolding"
+msgid_plural "hags of bolding"
+msgstr[0] "{f}orsa conservante"
+msgstr[1] "{f}orse conservanti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:68
+msgctxt "monster"
+msgid "blancmange"
+msgid_plural "blancmanges"
+msgstr[0] "{m}biancomangiare"
+msgstr[1] "{m}biancomangiari"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:69
+msgctxt "monster"
+msgid "raging nerd"
+msgid_plural "raging nerds"
+msgstr[0] "{m}nerd furioso"
+msgstr[1] "{m}nerd furiosi"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:70
+msgctxt "monster"
+msgid "spelling bee"
+msgid_plural "spelling bees"
+msgstr[0] "{f}ape ortografica"
+msgstr[1] "{f}api ortografiche"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:71
+msgctxt "monster"
+msgid "land octopus"
+msgid_plural "land octopi"
+msgstr[0] "{m}polpo di terra"
+msgstr[1] "{m}polpi di terra"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:72
+msgctxt "monster"
+msgid "frog prince"
+msgid_plural "frog princes"
+msgstr[0] "{m}principe ranocchio"
+msgstr[1] "{m}principi ranocchio"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:73
+msgctxt "monster"
+msgid "pigasus"
+msgid_plural "pigasi"
+msgstr[0] "{m}pegasuino"
+msgstr[1] "{m}pegasuini"
+
+#. an invented monster, seen while hallucinating: female
+#: dat/bogusmon.txt:74
+msgctxt "monster"
+msgid "Semigorgon"
+msgid_plural "Semigorgons"
+msgstr[0] "{f}Semigorgone"
+msgstr[1] "{f}Semigorgoni"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:75
+msgctxt "monster"
+msgid "conventioneer"
+msgid_plural "conventioneers"
+msgstr[0] "{m}congressista"
+msgstr[1] "{m}congressisti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:76
+msgctxt "monster"
+msgid "large microbat"
+msgid_plural "large microbats"
+msgstr[0] "{m}grosso micropipistrello"
+msgstr[1] "{m}grossi micropipistrelli"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:77
+msgctxt "monster"
+msgid "small megabat"
+msgid_plural "small megabats"
+msgstr[0] "{m}piccolo megapipistrello"
+msgstr[1] "{m}piccoli megapipistrelli"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:78
+msgctxt "monster"
+msgid "uberhulk"
+msgid_plural "uberhulks"
+msgstr[0] "{m}uber hulk"
+msgstr[1] "{m}uber hulk"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:79
+msgctxt "monster"
+msgid "tofurkey"
+msgid_plural "tofurkeys"
+msgstr[0] "{m}tofacchino"
+msgstr[1] "{m}tofacchini"
+
+#. an invented monster, seen while hallucinating: a name, male
+#: dat/bogusmon.txt:80
+msgctxt "monster"
+msgid "Dudley"
+msgid_plural "Dudleys"
+msgstr[0] "{m}Dudley"
+msgstr[1] "{m}Dudley"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:81
+msgctxt "monster"
+msgid "shrinking violet"
+msgid_plural "shrinking violets"
+msgstr[0] "{f}timida mammola"
+msgstr[1] "{f}timide mammole"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:82
+msgctxt "monster"
+msgid "shallow one"
+msgid_plural "shallow ones"
+msgstr[0] "{m}abitatore dei bassifondi"
+msgstr[1] "{m}abitatori dei bassifondi"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:83
+msgctxt "monster"
+msgid "spherical cow"
+msgid_plural "spherical cows"
+msgstr[0] "{f}mucca sferica"
+msgstr[1] "{f}mucche sferiche"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:84
+msgctxt "monster"
+msgid "electric giraffe"
+msgid_plural "electric giraffes"
+msgstr[0] "{f}giraffa elettrica"
+msgstr[1] "{f}giraffe elettriche"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:85
+msgctxt "monster"
+msgid "steam dragon"
+msgid_plural "steam dragons"
+msgstr[0] "{m}drago a vapore"
+msgstr[1] "{m}draghi a vapore"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:86
+msgctxt "monster"
+msgid "omnibus"
+msgid_plural "omnibi"
+msgstr[0] "{m}omnibus"
+msgstr[1] "{m}omnibus"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:87
+msgctxt "monster"
+msgid "slinky"
+msgid_plural "slinkies"
+msgstr[0] "{f}molla scendiscale"
+msgstr[1] "{f}molle scendiscale"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:88
+msgctxt "monster"
+msgid "maxotaur"
+msgid_plural "maxotaurs"
+msgstr[0] "{m}maxotauro"
+msgstr[1] "{m}maxotauri"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:89
+msgctxt "monster"
+msgid "millitaur"
+msgid_plural "millitaurs"
+msgstr[0] "{m}millitauro"
+msgstr[1] "{m}millitauri"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:90
+msgctxt "monster"
+msgid "octahedron"
+msgid_plural "octahedrons"
+msgstr[0] "{m}ottaedro"
+msgstr[1] "{m}ottaedri"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:91
+msgctxt "monster"
+msgid "dungeon core"
+msgid_plural "dungeon cores"
+msgstr[0] "{m}nucleo del dungeon"
+msgstr[1] "{m}nuclei del dungeon"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:92
+msgctxt "monster"
+msgid "quale"
+msgid_plural "quales"
+msgstr[0] "{m}quale"
+msgstr[1] "{m}qualia"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:93
+msgctxt "monster"
+msgid "holloway"
+msgid_plural "holloways"
+msgstr[0] "{f}via cava"
+msgstr[1] "{f}vie cave"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:94
+msgctxt "monster"
+msgid "chiasmus"
+msgid_plural "chiasmi"
+msgstr[0] "{m}chiasmo"
+msgstr[1] "{m}chiasmi"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:95
+msgctxt "monster"
+msgid "giant tetrapod"
+msgid_plural "giant tetrapods"
+msgstr[0] "{m}tetrapode gigante"
+msgstr[1] "{m}tetrapodi giganti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:96
+msgctxt "monster"
+msgid "voussoir"
+msgid_plural "voussoirs"
+msgstr[0] "{m}concio di volta"
+msgstr[1] "{m}conci di volta"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:97
+msgctxt "monster"
+msgid "barking spider"
+msgid_plural "barking spiders"
+msgstr[0] "{m}ragno che abbaia"
+msgstr[1] "{m}ragni che abbaiano"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:98
+msgctxt "monster"
+msgid "frog cloud"
+msgid_plural "frog clouds"
+msgstr[0] "{f}nube di rane"
+msgstr[1] "{f}nubi di rane"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:99
+msgctxt "monster"
+msgid "toothsayer"
+msgid_plural "toothsayers"
+msgstr[0] "{m}veggidente"
+msgstr[1] "{m}veggidenti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:100
+msgctxt "monster"
+msgid "third eye"
+msgid_plural "third eyes"
+msgstr[0] "{m}terzo occhio"
+msgstr[1] "{m}terzi occhi"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:101
+msgctxt "monster"
+msgid "owlpug"
+msgid_plural "owlpugs"
+msgstr[0] "{m}gufocarlino"
+msgstr[1] "{m}gufocarlini"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:102
+msgctxt "monster"
+msgid "pugasus"
+msgid_plural "pugasi"
+msgstr[0] "{m}pegacarlino"
+msgstr[1] "{m}pegacarlini"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:103
+msgctxt "monster"
+msgid "acorn"
+msgid_plural "acorns"
+msgstr[0] "{f}ghianda"
+msgstr[1] "{f}ghiande"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:104
+msgctxt "monster"
+msgid "red dot"
+msgid_plural "red dots"
+msgstr[0] "{m}puntino rosso"
+msgstr[1] "{m}puntini rossi"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:105
+msgctxt "monster"
+msgid "robot chicken"
+msgid_plural "robot chickens"
+msgstr[0] "{m}pollo robot"
+msgstr[1] "{m}polli robot"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:106
+msgctxt "monster"
+msgid "doozer"
+msgid_plural "doozers"
+msgstr[0] "{m}doozer"
+msgstr[1] "{m}doozer"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:107
+msgctxt "monster"
+msgid "poison cackler"
+msgid_plural "poison cacklers"
+msgstr[0] "{m}sghignazzatore velenoso"
+msgstr[1] "{m}sghignazzatori velenosi"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:108
+msgctxt "monster"
+msgid "lhurgoyf"
+msgid_plural "lhurgoyfs"
+msgstr[0] "{m}lhurgoyf"
+msgstr[1] "{m}lhurgoyf"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:109
+msgctxt "monster"
+msgid "phelddagrif"
+msgid_plural "phelddagrives"
+msgstr[0] "{m}phelddagrif"
+msgstr[1] "{m}phelddagrif"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:110
+msgctxt "monster"
+msgid "tiktaalik"
+msgid_plural "tiktaaliks"
+msgstr[0] "{m}tiktaalik"
+msgstr[1] "{m}tiktaalik"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:111
+msgctxt "monster"
+msgid "weremoustache"
+msgid_plural "weremoustaches"
+msgstr[0] "{m}baffo mannaro"
+msgstr[1] "{m}baffi mannari"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:112
+msgctxt "monster"
+msgid "rapier tapir"
+msgid_plural "rapier tapirs"
+msgstr[0] "{m}tapiro spadaccino"
+msgstr[1] "{m}tapiri spadaccini"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:113
+msgctxt "monster"
+msgid "choplet"
+msgid_plural "choplets"
+msgstr[0] "{f}braciolina"
+msgstr[1] "{f}bracioline"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:114
+msgctxt "monster"
+msgid "pommelbug"
+msgid_plural "pommelbugs"
+msgstr[0] "{m}insetto del pomello"
+msgstr[1] "{m}insetti del pomello"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:115
+msgctxt "monster"
+msgid "quest sprout"
+msgid_plural "quest sprouts"
+msgstr[0] "{m}germoglio di missione"
+msgstr[1] "{m}germogli di missione"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:118
+msgctxt "monster"
+msgid "grue"
+msgid_plural "grues"
+msgstr[0] "{m}grue"
+msgstr[1] "{m}grue"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:119
+msgctxt "monster"
+msgid "Christmas-tree monster"
+msgid_plural "Christmas-tree monsters"
+msgstr[0] "{m}mostro albero di Natale"
+msgstr[1] "{m}mostri albero di Natale"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:120
+msgctxt "monster"
+msgid "luck sucker"
+msgid_plural "luck suckers"
+msgstr[0] "{m}succhiafortuna"
+msgstr[1] "{m}succhiafortuna"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:121
+msgctxt "monster"
+msgid "paskald"
+msgid_plural "paskalds"
+msgstr[0] "{m}paskald"
+msgstr[1] "{m}paskald"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:122
+msgctxt "monster"
+msgid "brogmoid"
+msgid_plural "brogmoids"
+msgstr[0] "{m}brogmoide"
+msgstr[1] "{m}brogmoidi"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:123
+msgctxt "monster"
+msgid "dornbeast"
+msgid_plural "dornbeasts"
+msgstr[0] "{f}dornbestia"
+msgstr[1] "{f}dornbestie"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:126
+msgctxt "monster"
+msgid "Ancient Multi-Hued Dragon"
+msgid_plural "Ancient Multi-Hued Dragons"
+msgstr[0] "{m}Antico Drago Multicolore"
+msgstr[1] "{m}Antichi Draghi Multicolori"
+
+#. an invented monster, seen while hallucinating: a name, male
+#: dat/bogusmon.txt:127
+msgctxt "monster"
+msgid "Evil Iggy"
+msgid_plural "Evil Iggies"
+msgstr[0] "{m}Iggy il Malvagio"
+msgstr[1] "{m}Iggy il Malvagio"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:130
+msgctxt "monster"
+msgid "rattlesnake"
+msgid_plural "rattlesnakes"
+msgstr[0] "{m}serpente a sonagli"
+msgstr[1] "{m}serpenti a sonagli"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:131
+msgctxt "monster"
+msgid "ice monster"
+msgid_plural "ice monsters"
+msgstr[0] "{m}mostro di ghiaccio"
+msgstr[1] "{m}mostri di ghiaccio"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:132
+msgctxt "monster"
+msgid "phantom"
+msgid_plural "phantoms"
+msgstr[0] "{f}apparizione"
+msgstr[1] "{f}apparizioni"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:133
+msgctxt "monster"
+msgid "quagga"
+msgid_plural "quaggas"
+msgstr[0] "{m}quagga"
+msgstr[1] "{m}quagga"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:134
+msgctxt "monster"
+msgid "aquator"
+msgid_plural "aquators"
+msgstr[0] "{m}acquatore"
+msgstr[1] "{m}acquatori"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:135
+msgctxt "monster"
+msgid "griffin"
+msgid_plural "griffins"
+msgstr[0] "{m}grifone"
+msgstr[1] "{m}grifoni"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:136
+msgctxt "monster"
+msgid "emu"
+msgid_plural "emus"
+msgstr[0] "{m}emù"
+msgstr[1] "{m}emù"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:137
+msgctxt "monster"
+msgid "kestrel"
+msgid_plural "kestrels"
+msgstr[0] "{m}gheppio"
+msgstr[1] "{m}gheppi"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:138
+msgctxt "monster"
+msgid "xeroc"
+msgid_plural "xerocs"
+msgstr[0] "{m}xeroc"
+msgstr[1] "{m}xeroc"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:139
+msgctxt "monster"
+msgid "venus flytrap"
+msgid_plural "venus flytraps"
+msgstr[0] "{f}venere acchiappamosche"
+msgstr[1] "{f}veneri acchiappamosche"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:142
+msgctxt "monster"
+msgid "creeping coins"
+msgid_plural "creeping coinses"
+msgstr[0] "{m}mucchio di monete strisciante"
+msgstr[1] "{m}mucchi di monete striscianti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:145
+msgctxt "monster"
+msgid "hydra"
+msgid_plural "hydras"
+msgstr[0] "{f}idra"
+msgstr[1] "{f}idre"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:146
+msgctxt "monster"
+msgid "siren"
+msgid_plural "sirens"
+msgstr[0] "{f}sirena"
+msgstr[1] "{f}sirene"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:149
+msgctxt "monster"
+msgid "killer bunny"
+msgid_plural "killer bunnies"
+msgstr[0] "{m}coniglietto assassino"
+msgstr[1] "{m}coniglietti assassini"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:152
+msgctxt "monster"
+msgid "rodent of unusual size"
+msgid_plural "rodents of unusual size"
+msgstr[0] "{m}roditore di taglia insolita"
+msgstr[1] "{m}roditori di taglia insolita"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:155
+msgctxt "monster"
+msgid "were-rabbit"
+msgid_plural "were-rabbits"
+msgstr[0] "{m}coniglio mannaro"
+msgstr[1] "{m}conigli mannari"
+
+#. an invented monster, seen while hallucinating: a name, male
+#: dat/bogusmon.txt:158
+msgctxt "monster"
+msgid "Smokey Bear"
+msgid_plural "Smokey Bears"
+msgstr[0] "{m}Smokey l'Orso"
+msgstr[1] "{m}Smokey l'Orso"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:161
+msgctxt "monster"
+msgid "Luggage"
+msgid_plural "Luggages"
+msgstr[0] "{m}Bagaglio"
+msgstr[1] "{m}Bagagli"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:162
+msgctxt "monster"
+msgid "vampiric watermelon"
+msgid_plural "vampiric watermelons"
+msgstr[0] "{f}anguria vampira"
+msgstr[1] "{f}angurie vampire"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:165
+msgctxt "monster"
+msgid "Ent"
+msgid_plural "Ents"
+msgstr[0] "{m}Ent"
+msgstr[1] "{m}Ent"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:168
+msgctxt "monster"
+msgid "tangle tree"
+msgid_plural "tangle trees"
+msgstr[0] "{m}albero groviglio"
+msgstr[1] "{m}alberi groviglio"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:169
+msgctxt "monster"
+msgid "nickelpede"
+msgid_plural "nickelpedes"
+msgstr[0] "{m}nichelpiedi"
+msgstr[1] "{m}nichelpiedi"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:170
+msgctxt "monster"
+msgid "wiggle"
+msgid_plural "wiggles"
+msgstr[0] "{m}vermetto guizzante"
+msgstr[1] "{m}vermetti guizzanti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:173
+msgctxt "monster"
+msgid "white rabbit"
+msgid_plural "white rabbits"
+msgstr[0] "{m}bianconiglio"
+msgstr[1] "{m}bianconigli"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:174
+msgctxt "monster"
+msgid "snark"
+msgid_plural "snarks"
+msgstr[0] "{m}snark"
+msgstr[1] "{m}snark"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:177
+msgctxt "monster"
+msgid "pushmi-pullyu"
+msgid_plural "pushmi-pullyus"
+msgstr[0] "{m}tiraemolla"
+msgstr[1] "{m}tiraemolla"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:180
+msgctxt "monster"
+msgid "smurf"
+msgid_plural "smurves"
+msgstr[0] "{m}puffo"
+msgstr[1] "{m}puffi"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:183
+msgctxt "monster"
+msgid "tribble"
+msgid_plural "tribbles"
+msgstr[0] "{m}tribolo"
+msgstr[1] "{m}triboli"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:184
+msgctxt "monster"
+msgid "Klingon"
+msgid_plural "Klingons"
+msgstr[0] "{m}Klingon"
+msgstr[1] "{m}Klingon"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:185
+msgctxt "monster"
+msgid "Borg"
+msgid_plural "Borgs"
+msgstr[0] "{m}Borg"
+msgstr[1] "{m}Borg"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:188
+msgctxt "monster"
+msgid "Ewok"
+msgid_plural "Ewoks"
+msgstr[0] "{m}Ewok"
+msgstr[1] "{m}Ewok"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:191
+msgctxt "monster"
+msgid "Totoro"
+msgid_plural "Totoros"
+msgstr[0] "{m}Totoro"
+msgstr[1] "{m}Totoro"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:194
+msgctxt "monster"
+msgid "ohmu"
+msgid_plural "ohmus"
+msgstr[0] "{m}ohmu"
+msgstr[1] "{m}ohmu"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:197
+msgctxt "monster"
+msgid "youma"
+msgid_plural "youmas"
+msgstr[0] "{m}youma"
+msgstr[1] "{m}youma"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:200
+msgctxt "monster"
+msgid "nyaasu"
+msgid_plural "nyaasus"
+msgstr[0] "{m}nyaasu"
+msgstr[1] "{m}nyaasu"
+
+#. an invented monster, seen while hallucinating: a name, female
+#: dat/bogusmon.txt:203
+msgctxt "monster"
+msgid "Godzilla"
+msgid_plural "Godzillas"
+msgstr[0] "{f}Godzilla"
+msgstr[1] "{f}Godzilla"
+
+#. an invented monster, seen while hallucinating: a name, male
+#: dat/bogusmon.txt:204
+msgctxt "monster"
+msgid "King Kong"
+msgid_plural "King Kongs"
+msgstr[0] "{m}King Kong"
+msgstr[1] "{m}King Kong"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:207
+msgctxt "monster"
+msgid "earthquake beast"
+msgid_plural "earthquake beasts"
+msgstr[0] "{f}bestia dei terremoti"
+msgstr[1] "{f}bestie dei terremoti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:210
+msgctxt "monster"
+msgid "Invid"
+msgid_plural "Invids"
+msgstr[0] "{m}Invid"
+msgstr[1] "{m}Invid"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:213
+msgctxt "monster"
+msgid "Terminator"
+msgid_plural "Terminators"
+msgstr[0] "{m}Terminator"
+msgstr[1] "{m}Terminator"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:216
+msgctxt "monster"
+msgid "boomer"
+msgid_plural "boomers"
+msgstr[0] "{m}boomer"
+msgstr[1] "{m}boomer"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:219
+msgctxt "monster"
+msgid "Dalek"
+msgid_plural "Daleks"
+msgstr[0] "{m}Dalek"
+msgstr[1] "{m}Dalek"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:222
+msgctxt "monster"
+msgid "microscopic space fleet"
+msgid_plural "microscopic space fleets"
+msgstr[0] "{f}flotta spaziale microscopica"
+msgstr[1] "{f}flotte spaziali microscopiche"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:223
+msgctxt "monster"
+msgid "Ravenous Bugblatter Beast of Traal"
+msgid_plural "Ravenous Bugblatter Beasts of Traal"
+msgstr[0] "{f}Vorace Bestia Bugblatta di Traal"
+msgstr[1] "{f}Voraci Bestie Bugblatte di Traal"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:226
+msgctxt "monster"
+msgid "leathery-winged avian"
+msgid_plural "leathery-winged avians"
+msgstr[0] "{m}volatile dalle ali coriacee"
+msgstr[1] "{m}volatili dalle ali coriacee"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:229
+msgctxt "monster"
+msgid "teenage mutant ninja turtle"
+msgid_plural "teenage mutant ninja turtles"
+msgstr[0] "{f}tartaruga ninja mutante adolescente"
+msgstr[1] "{f}tartarughe ninja mutanti adolescenti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:232
+msgctxt "monster"
+msgid "samurai rabbit"
+msgid_plural "samurai rabbits"
+msgstr[0] "{m}coniglio samurai"
+msgstr[1] "{m}conigli samurai"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:235
+msgctxt "monster"
+msgid "aardvark"
+msgid_plural "aardvarks"
+msgstr[0] "{m}oritteropo"
+msgstr[1] "{m}oritteropi"
+
+#. an invented monster, seen while hallucinating: a name
+#: dat/bogusmon.txt:238
+msgctxt "monster"
+msgid "Audrey II"
+msgid_plural "Audrey IIS"
+msgstr[0] "{f}Audrey II"
+msgstr[1] "{f}Audrey II"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:241
+msgctxt "monster"
+msgid "witch doctor"
+msgid_plural "witch doctors"
+msgstr[0] "{m}stregone tribale"
+msgstr[1] "{m}stregoni tribali"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:242
+msgctxt "monster"
+msgid "one-eyed one-horned flying purple people eater"
+msgid_plural "one-eyed one-horned flying purple people eaters"
+msgstr[0] "{m}mangiauomini viola volante con un occhio e un corno"
+msgstr[1] "{m}mangiauomini viola volanti con un occhio e un corno"
+
+#. an invented monster, seen while hallucinating: a name, male
+#: dat/bogusmon.txt:245
+msgctxt "monster"
+msgid "Barney the dinosaur"
+msgid_plural "Barney the dinosaurs"
+msgstr[0] "{m}Barney il dinosauro"
+msgstr[1] "{m}Barney il dinosauro"
+
+#. an invented monster, seen while hallucinating: a name, male
+#: dat/bogusmon.txt:248
+msgctxt "monster"
+msgid "Morgoth"
+msgid_plural "Morgoths"
+msgstr[0] "{m}Morgoth"
+msgstr[1] "{m}Morgoth"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:251
+msgctxt "monster"
+msgid "Vorlon"
+msgid_plural "Vorlons"
+msgstr[0] "{m}Vorlon"
+msgstr[1] "{m}Vorlon"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:254
+msgctxt "monster"
+msgid "questing beast"
+msgid_plural "questing beasts"
+msgstr[0] "{f}bestia latrante"
+msgstr[1] "{f}bestie latranti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:257
+msgctxt "monster"
+msgid "Predator"
+msgid_plural "Predators"
+msgstr[0] "{m}Predator"
+msgstr[1] "{m}Predator"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:260
+msgctxt "monster"
+msgid "dementor"
+msgid_plural "dementors"
+msgstr[0] "{m}dissennatore"
+msgstr[1] "{m}dissennatori"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:263
+msgctxt "monster"
+msgid "mother-in-law"
+msgid_plural "mothers-in-law"
+msgstr[0] "{f}suocera"
+msgstr[1] "{f}suocere"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:266
+msgctxt "monster"
+msgid "praying mantis"
+msgid_plural "praying mantises"
+msgstr[0] "{f}mantide religiosa"
+msgstr[1] "{f}mantidi religiose"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:267
+msgctxt "monster"
+msgid "beluga whale"
+msgid_plural "beluga whales"
+msgstr[0] "{m}beluga"
+msgstr[1] "{m}beluga"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:268
+msgctxt "monster"
+msgid "chicken"
+msgid_plural "chickens"
+msgstr[0] "{m}pollo"
+msgstr[1] "{m}polli"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:269
+msgctxt "monster"
+msgid "coelacanth"
+msgid_plural "coelacanths"
+msgstr[0] "{m}celacanto"
+msgstr[1] "{m}celacanti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:270
+msgctxt "monster"
+msgid "star-nosed mole"
+msgid_plural "star-nosed moles"
+msgstr[0] "{f}talpa dal muso stellato"
+msgstr[1] "{f}talpe dal muso stellato"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:271
+msgctxt "monster"
+msgid "lungfish"
+msgid_plural "lungfish"
+msgstr[0] "{m}pesce polmonato"
+msgstr[1] "{m}pesci polmonati"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:272
+msgctxt "monster"
+msgid "slow loris"
+msgid_plural "slow lorises"
+msgstr[0] "{m}lori lento"
+msgstr[1] "{m}lori lenti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:273
+msgctxt "monster"
+msgid "sea cucumber"
+msgid_plural "sea cucumbers"
+msgstr[0] "{m}cetriolo di mare"
+msgstr[1] "{m}cetrioli di mare"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:274
+msgctxt "monster"
+msgid "tapeworm"
+msgid_plural "tapeworms"
+msgstr[0] "{m}verme solitario"
+msgstr[1] "{m}vermi solitari"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:275
+msgctxt "monster"
+msgid "liger"
+msgid_plural "ligers"
+msgstr[0] "{m}ligre"
+msgstr[1] "{m}ligri"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:276
+msgctxt "monster"
+msgid "velociraptor"
+msgid_plural "velociraptors"
+msgstr[0] "{m}velociraptor"
+msgstr[1] "{m}velociraptor"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:277
+msgctxt "monster"
+msgid "corpulent porpoise"
+msgid_plural "corpulent porpoises"
+msgstr[0] "{f}focena corpulenta"
+msgstr[1] "{f}focene corpulente"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:278
+msgctxt "monster"
+msgid "quokka"
+msgid_plural "quokkas"
+msgstr[0] "{m}quokka"
+msgstr[1] "{m}quokka"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:279
+msgctxt "monster"
+msgid "potoo"
+msgid_plural "potoos"
+msgstr[0] "{m}potoo"
+msgstr[1] "{m}potoo"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:280
+msgctxt "monster"
+msgid "lemming"
+msgid_plural "lemmings"
+msgstr[0] "{m}lemming"
+msgstr[1] "{m}lemming"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:281
+msgctxt "monster"
+msgid "dhole"
+msgid_plural "dholes"
+msgstr[0] "{m}dhole"
+msgstr[1] "{m}dhole"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:284
+msgctxt "monster"
+msgid "wolpertinger"
+msgid_plural "wolpertingers"
+msgstr[0] "{m}wolpertinger"
+msgstr[1] "{m}wolpertinger"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:285
+msgctxt "monster"
+msgid "elwedritsche"
+msgid_plural "elwedritsches"
+msgstr[0] "{f}elwedritsche"
+msgstr[1] "{f}elwedritsche"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:286
+msgctxt "monster"
+msgid "skvader"
+msgid_plural "skvaders"
+msgstr[0] "{m}skvader"
+msgstr[1] "{m}skvader"
+
+#. an invented monster, seen while hallucinating: a name, male
+#: dat/bogusmon.txt:287
+msgctxt "monster"
+msgid "Nessie"
+msgid_plural "Nessies"
+msgstr[0] "{m}Nessie"
+msgstr[1] "{m}Nessie"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:288
+msgctxt "monster"
+msgid "tatzelwurm"
+msgid_plural "tatzelwurms"
+msgstr[0] "{m}tatzelwurm"
+msgstr[1] "{m}tatzelwurm"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:289
+msgctxt "monster"
+msgid "dahu"
+msgid_plural "dahus"
+msgstr[0] "{m}dahu"
+msgstr[1] "{m}dahu"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:292
+msgctxt "monster"
+msgid "dropbear"
+msgid_plural "dropbears"
+msgstr[0] "{m}orso cascante"
+msgstr[1] "{m}orsi cascanti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:293
+msgctxt "monster"
+msgid "wild haggis"
+msgid_plural "wild haggis"
+msgstr[0] "{m}haggis selvatico"
+msgstr[1] "{m}haggis selvatici"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:294
+msgctxt "monster"
+msgid "jackalope"
+msgid_plural "jackalopes"
+msgstr[0] "{f}leprantilope"
+msgstr[1] "{f}leprantilopi"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:295
+msgctxt "monster"
+msgid "flying monkey"
+msgid_plural "flying monkeys"
+msgstr[0] "{f}scimmia volante"
+msgstr[1] "{f}scimmie volanti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:296
+msgctxt "monster"
+msgid "flying pig"
+msgid_plural "flying pigs"
+msgstr[0] "{m}maiale volante"
+msgstr[1] "{m}maiali volanti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:297
+msgctxt "monster"
+msgid "hippocampus"
+msgid_plural "hippocampi"
+msgstr[0] "{m}ippocampo"
+msgstr[1] "{m}ippocampi"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:298
+msgctxt "monster"
+msgid "hippogriff"
+msgid_plural "hippogriffs"
+msgstr[0] "{m}ippogrifo"
+msgstr[1] "{m}ippogrifi"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:299
+msgctxt "monster"
+msgid "kelpie"
+msgid_plural "kelpies"
+msgstr[0] "{m}kelpie"
+msgstr[1] "{m}kelpie"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:300
+msgctxt "monster"
+msgid "catoblepas"
+msgid_plural "catoblepases"
+msgstr[0] "{m}catoblepa"
+msgstr[1] "{m}catoblepa"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:301
+msgctxt "monster"
+msgid "phoenix"
+msgid_plural "phoenixes"
+msgstr[0] "{f}fenice"
+msgstr[1] "{f}fenici"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:302
+msgctxt "monster"
+msgid "amphisbaena"
+msgid_plural "amphisbaenas"
+msgstr[0] "{f}anfisbena"
+msgstr[1] "{f}anfisbene"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:305
+msgctxt "monster"
+msgid "bouncing eye"
+msgid_plural "bouncing eyes"
+msgstr[0] "{m}occhio rimbalzante"
+msgstr[1] "{m}occhi rimbalzanti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:306
+msgctxt "monster"
+msgid "floating nose"
+msgid_plural "floating noses"
+msgstr[0] "{m}naso fluttuante"
+msgstr[1] "{m}nasi fluttuanti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:307
+msgctxt "monster"
+msgid "wandering eye"
+msgid_plural "wandering eyes"
+msgstr[0] "{m}occhio errante"
+msgstr[1] "{m}occhi erranti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:310
+msgctxt "monster"
+msgid "buffer overflow"
+msgid_plural "buffer overflows"
+msgstr[0] "{m}buffer overflow"
+msgstr[1] "{m}buffer overflow"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:311
+msgctxt "monster"
+msgid "dangling pointer"
+msgid_plural "dangling pointers"
+msgstr[0] "{m}puntatore penzolante"
+msgstr[1] "{m}puntatori penzolanti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:312
+msgctxt "monster"
+msgid "walking disk drive"
+msgid_plural "walking disk drives"
+msgstr[0] "{m}disco fisso ambulante"
+msgstr[1] "{m}dischi fissi ambulanti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:313
+msgctxt "monster"
+msgid "floating point"
+msgid_plural "floating points"
+msgstr[0] "{f}virgola mobile"
+msgstr[1] "{f}virgole mobili"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:314
+msgctxt "monster"
+msgid "regex engine"
+msgid_plural "regex engines"
+msgstr[0] "{m}motore di espressioni regolari"
+msgstr[1] "{m}motori di espressioni regolari"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:315
+msgctxt "monster"
+msgid "netsplit"
+msgid_plural "netsplits"
+msgstr[0] "{m}netsplit"
+msgstr[1] "{m}netsplit"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:316
+msgctxt "monster"
+msgid "wiki"
+msgid_plural "wikis"
+msgstr[0] "{m}wiki"
+msgstr[1] "{m}wiki"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:317
+msgctxt "monster"
+msgid "peer"
+msgid_plural "peers"
+msgstr[0] "{m}pari"
+msgstr[1] "{m}pari"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:318
+msgctxt "monster"
+msgid "COBOL"
+msgid_plural "COBOLS"
+msgstr[0] "{m}COBOL"
+msgstr[1] "{m}COBOL"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:319
+msgctxt "monster"
+msgid "wire shark"
+msgid_plural "wire sharks"
+msgstr[0] "{m}squalo dei cavi"
+msgstr[1] "{m}squali dei cavi"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:320
+msgctxt "monster"
+msgid "stray tab"
+msgid_plural "stray tabs"
+msgstr[0] "{f}tabulazione vagante"
+msgstr[1] "{f}tabulazioni vaganti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:323
+msgctxt "monster"
+msgid "bohrbug"
+msgid_plural "bohrbugs"
+msgstr[0] "{m}bohrbug"
+msgstr[1] "{m}bohrbug"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:324
+msgctxt "monster"
+msgid "mandelbug"
+msgid_plural "mandelbugs"
+msgstr[0] "{m}mandelbug"
+msgstr[1] "{m}mandelbug"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:325
+msgctxt "monster"
+msgid "schroedinbug"
+msgid_plural "schroedinbugs"
+msgstr[0] "{m}schroedinbug"
+msgstr[1] "{m}schroedinbug"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:326
+msgctxt "monster"
+msgid "heisenbug"
+msgid_plural "heisenbugs"
+msgstr[0] "{m}heisenbug"
+msgstr[1] "{m}heisenbug"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:329
+msgctxt "monster"
+msgid "cacodemon"
+msgid_plural "cacodemons"
+msgstr[0] "{m}cacodemone"
+msgstr[1] "{m}cacodemoni"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:330
+msgctxt "monster"
+msgid "scrag"
+msgid_plural "scrags"
+msgstr[0] "{m}scrag"
+msgstr[1] "{m}scrag"
+
+#. an invented monster, seen while hallucinating: a name, male
+#: dat/bogusmon.txt:333
+msgctxt "monster"
+msgid "Crow T. Robot"
+msgid_plural "Crow T. Robots"
+msgstr[0] "{m}Crow T. Robot"
+msgstr[1] "{m}Crow T. Robot"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:336
+msgctxt "monster"
+msgid "chess pawn"
+msgid_plural "chess pawns"
+msgstr[0] "{m}pedone degli scacchi"
+msgstr[1] "{m}pedoni degli scacchi"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:337
+msgctxt "monster"
+msgid "chocolate pudding"
+msgid_plural "chocolate puddings"
+msgstr[0] "{m}budino al cioccolato"
+msgstr[1] "{m}budini al cioccolato"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:338
+msgctxt "monster"
+msgid "ooblecks"
+msgid_plural "oobleckses"
+msgstr[0] "{m}oobleck"
+msgstr[1] "{m}oobleck"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:339
+msgctxt "monster"
+msgid "terracotta warrior"
+msgid_plural "terracotta warriors"
+msgstr[0] "{m}guerriero di terracotta"
+msgstr[1] "{m}guerrieri di terracotta"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:340
+msgctxt "monster"
+msgid "hearse"
+msgid_plural "hearses"
+msgstr[0] "{m}carro funebre"
+msgstr[1] "{m}carri funebri"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:341
+msgctxt "monster"
+msgid "roomba"
+msgid_plural "roombas"
+msgstr[0] "{m}roomba"
+msgstr[1] "{m}roomba"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:342
+msgctxt "monster"
+msgid "miniature blimp"
+msgid_plural "miniature blimps"
+msgstr[0] "{m}dirigibile in miniatura"
+msgstr[1] "{m}dirigibili in miniatura"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:343
+msgctxt "monster"
+msgid "dust speck"
+msgid_plural "dust specks"
+msgstr[0] "{m}granello di polvere"
+msgstr[1] "{m}granelli di polvere"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:346
+msgctxt "monster"
+msgid "gazebo"
+msgid_plural "gazebos"
+msgstr[0] "{m}gazebo"
+msgstr[1] "{m}gazebo"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:349
+msgctxt "monster"
+msgid "gray goo"
+msgid_plural "gray goos"
+msgstr[0] "{f}poltiglia grigia"
+msgstr[1] "{f}poltiglie grigie"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:350
+msgctxt "monster"
+msgid "magnetic monopole"
+msgid_plural "magnetic monopoles"
+msgstr[0] "{m}monopolo magnetico"
+msgstr[1] "{m}monopoli magnetici"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:351
+msgctxt "monster"
+msgid "first category perpetual motion device"
+msgid_plural "first category perpetual motion devices"
+msgstr[0] "{f}macchina del moto perpetuo di prima specie"
+msgstr[1] "{f}macchine del moto perpetuo di prima specie"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:352
+msgctxt "monster"
+msgid "big dumb object"
+msgid_plural "big dumb objects"
+msgstr[0] "{m}grande oggetto stupido"
+msgstr[1] "{m}grandi oggetti stupidi"
+
+#. an invented monster, seen while hallucinating: a name, male
+#: dat/bogusmon.txt:355
+msgctxt "monster"
+msgid "Lord British"
+msgid_plural "Lord Britishes"
+msgstr[0] "{m}Lord British"
+msgstr[1] "{m}Lord British"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:358
+msgctxt "monster"
+msgid "particle man"
+msgid_plural "particle men"
+msgstr[0] "{m}uomo particella"
+msgstr[1] "{m}uomini particella"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:361
+msgctxt "monster"
+msgid "kitten prospecting robot"
+msgid_plural "kitten prospecting robots"
+msgstr[0] "{m}robot cercagattini"
+msgstr[1] "{m}robot cercagattini"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:364
+msgctxt "monster"
+msgid "guillemet"
+msgid_plural "guillemets"
+msgstr[0] "{f}virgoletta caporale"
+msgstr[1] "{f}virgolette caporali"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:365
+msgctxt "monster"
+msgid "solidus"
+msgid_plural "solidi"
+msgstr[0] "{f}barra obliqua"
+msgstr[1] "{f}barre oblique"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:366
+msgctxt "monster"
+msgid "obelus"
+msgid_plural "obeli"
+msgstr[0] "{m}obelo"
+msgstr[1] "{m}obeli"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:367
+msgctxt "monster"
+msgid "dingbat"
+msgid_plural "dingbats"
+msgstr[0] "{m}dingbat"
+msgstr[1] "{m}dingbat"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:368
+msgctxt "monster"
+msgid "bold face"
+msgid_plural "bold faces"
+msgstr[0] "{m}grassetto"
+msgstr[1] "{m}grassetti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:369
+msgctxt "monster"
+msgid "boustrophedon"
+msgid_plural "boustrophedons"
+msgstr[0] "{m}bustrofedone"
+msgstr[1] "{m}bustrofedoni"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:370
+msgctxt "monster"
+msgid "ligature"
+msgid_plural "ligatures"
+msgstr[0] "{f}legatura"
+msgstr[1] "{f}legature"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:371
+msgctxt "monster"
+msgid "rebus"
+msgid_plural "rebi"
+msgstr[0] "{m}rebus"
+msgstr[1] "{m}rebus"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:372
+msgctxt "monster"
+msgid "dinkus"
+msgid_plural "dinki"
+msgstr[0] "{m}dinkus"
+msgstr[1] "{m}dinkus"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:375
+msgctxt "monster"
+msgid "apostrophe golem"
+msgid_plural "apostrophe golems"
+msgstr[0] "{m}golem di apostrofi"
+msgstr[1] "{m}golem di apostrofi"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:376
+msgctxt "monster"
+msgid "voluptuous ampersand"
+msgid_plural "voluptuous ampersands"
+msgstr[0] "{f}e commerciale voluttuosa"
+msgstr[1] "{f}e commerciali voluttuose"
+
+#. an invented monster, seen while hallucinating: a name, male
+#: dat/bogusmon.txt:379
+msgctxt "monster"
+msgid "Bob the angry flower"
+msgid_plural "Bob the angry flowers"
+msgstr[0] "{m}Bob il fiore arrabbiato"
+msgstr[1] "{m}Bob il fiore arrabbiato"
+
+#. an invented monster, seen while hallucinating: a name, male
+#: dat/bogusmon.txt:380
+msgctxt "monster"
+msgid "Strong Bad"
+msgid_plural "Strong Bads"
+msgstr[0] "{m}Strong Bad"
+msgstr[1] "{m}Strong Bad"
+
+#. an invented monster, seen while hallucinating: a name, male
+#: dat/bogusmon.txt:381
+msgctxt "monster"
+msgid "Magical Trevor"
+msgid_plural "Magical Trevors"
+msgstr[0] "{m}Trevor il Magico"
+msgstr[1] "{m}Trevor il Magico"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:384
+msgctxt "monster"
+msgid "smakken"
+msgid_plural "smakkens"
+msgstr[0] "{m}smakken"
+msgstr[1] "{m}smakken"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:385
+msgctxt "monster"
+msgid "mimmoth"
+msgid_plural "mimmoths"
+msgstr[0] "{m}mimmut"
+msgstr[1] "{m}mimmut"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:388
+msgctxt "monster"
+msgid "one-winged dewinged stab-bat"
+msgid_plural "one-winged dewinged stab-bats"
+msgstr[0] "{m}pipistrello pugnalatore disalato con un'ala sola"
+msgstr[1] "{m}pipistrelli pugnalatori disalati con un'ala sola"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:391
+msgctxt "monster"
+msgid "Invisible Pink Unicorn"
+msgid_plural "Invisible Pink Unicorns"
+msgstr[0] "{m}Unicorno Rosa Invisibile"
+msgstr[1] "{m}Unicorni Rosa Invisibili"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:392
+msgctxt "monster"
+msgid "Flying Spaghetti Monster"
+msgid_plural "Flying Spaghetti Monsters"
+msgstr[0] "{m}Prodigioso Spaghetto Volante"
+msgstr[1] "{m}Prodigiosi Spaghetti Volanti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:395
+msgctxt "monster"
+msgid "three-headed monkey"
+msgid_plural "three-headed monkeys"
+msgstr[0] "{f}scimmia a tre teste"
+msgstr[1] "{f}scimmie a tre teste"
+
+#. an invented monster, seen while hallucinating: a name, male
+#: dat/bogusmon.txt:396
+msgctxt "monster"
+msgid "El Pollo Diablo"
+msgid_plural "El Pollo Diablos"
+msgstr[0] "{m}El Pollo Diablo"
+msgstr[1] "{m}El Pollo Diablo"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:399
+msgctxt "monster"
+msgid "little green man"
+msgid_plural "little green men"
+msgstr[0] "{m}omino verde"
+msgstr[1] "{m}omini verdi"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:402
+msgctxt "monster"
+msgid "weighted Companion Cube"
+msgid_plural "weighted Companion Cubes"
+msgstr[0] "{m}Cubo da Compagnia zavorrato"
+msgstr[1] "{m}Cubi da Compagnia zavorrati"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:405
+msgctxt "monster"
+msgid "manbearpig"
+msgid_plural "manbearpigs"
+msgstr[0] "{m}uomorsomaiale"
+msgstr[1] "{m}uomorsomaiali"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:408
+msgctxt "monster"
+msgid "bonsai-kitten"
+msgid_plural "bonsai-kittens"
+msgstr[0] "{m}gattino bonsai"
+msgstr[1] "{m}gattini bonsai"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:409
+msgctxt "monster"
+msgid "tie-thulu"
+msgid_plural "tie-thulus"
+msgstr[0] "{m}cravathulhu"
+msgstr[1] "{m}cravathulhu"
+
+#. an invented monster, seen while hallucinating: a name, male
+#: dat/bogusmon.txt:410
+msgctxt "monster"
+msgid "Domo-kun"
+msgid_plural "Domo-kuns"
+msgstr[0] "{m}Domo-kun"
+msgstr[1] "{m}Domo-kun"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:411
+msgctxt "monster"
+msgid "looooooooooooong cat"
+msgid_plural "looooooooooooong cats"
+msgstr[0] "{m}gatto luuuuuuuuuuuuungo"
+msgstr[1] "{m}gatti luuuuuuuuuuuuunghi"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:412
+msgctxt "monster"
+msgid "nyan cat"
+msgid_plural "nyan cats"
+msgstr[0] "{m}nyan cat"
+msgstr[1] "{m}nyan cat"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:415
+msgctxt "monster"
+msgid "ceiling cat"
+msgid_plural "ceiling cats"
+msgstr[0] "{m}gatto del soffitto"
+msgstr[1] "{m}gatti del soffitto"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:416
+msgctxt "monster"
+msgid "basement cat"
+msgid_plural "basement cats"
+msgstr[0] "{m}gatto della cantina"
+msgstr[1] "{m}gatti della cantina"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:417
+msgctxt "monster"
+msgid "monorail cat"
+msgid_plural "monorail cats"
+msgstr[0] "{m}gatto monorotaia"
+msgstr[1] "{m}gatti monorotaia"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:420
+msgctxt "monster"
+msgid "tridude"
+msgid_plural "tridudes"
+msgstr[0] "{m}tritizio"
+msgstr[1] "{m}tritizi"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:423
+msgctxt "monster"
+msgid "orcus cosmicus"
+msgid_plural "orcus cosmici"
+msgstr[0] "{m}orcus cosmicus"
+msgstr[1] "{m}orcus cosmicus"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:426
+msgctxt "monster"
+msgid "yeek"
+msgid_plural "yeeks"
+msgstr[0] "{m}yeek"
+msgstr[1] "{m}yeek"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:427
+msgctxt "monster"
+msgid "quylthulg"
+msgid_plural "quylthulgs"
+msgstr[0] "{m}quylthulg"
+msgstr[1] "{m}quylthulg"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:428
+msgctxt "monster"
+msgid "Greater Hell Beast"
+msgid_plural "Greater Hell Beasts"
+msgstr[0] "{f}Grande Bestia Infernale"
+msgstr[1] "{f}Grandi Bestie Infernali"
+
+#. an invented monster, seen while hallucinating: a name, male
+#: dat/bogusmon.txt:431
+msgctxt "monster"
+msgid "Vendor of Yizard"
+msgid_plural "Vendors of Yizard"
+msgstr[0] "{m}Yago di Mendor"
+msgstr[1] "{m}Yago di Mendor"
+
+#. an invented monster, seen while hallucinating: a name, male
+#: dat/bogusmon.txt:434
+msgctxt "monster"
+msgid "Sigmund"
+msgid_plural "Sigmunds"
+msgstr[0] "{m}Sigmund"
+msgstr[1] "{m}Sigmund"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:435
+msgctxt "monster"
+msgid "lernaean hydra"
+msgid_plural "lernaean hydras"
+msgstr[0] "{f}idra di Lerna"
+msgstr[1] "{f}idre di Lerna"
+
+#. an invented monster, seen while hallucinating: a name, female
+#: dat/bogusmon.txt:436
+msgctxt "monster"
+msgid "Ijyb"
+msgid_plural "Ijybs"
+msgstr[0] "{f}Ijyb"
+msgstr[1] "{f}Ijyb"
+
+#. an invented monster, seen while hallucinating: a name
+#: dat/bogusmon.txt:437
+msgctxt "monster"
+msgid "Gloorx Vloq"
+msgid_plural "Gloorx Vloqs"
+msgstr[0] "{m}Gloorx Vloq"
+msgstr[1] "{m}Gloorx Vloq"
+
+#. an invented monster, seen while hallucinating: a name, male
+#: dat/bogusmon.txt:438
+msgctxt "monster"
+msgid "Blork the orc"
+msgid_plural "Blork the orcs"
+msgstr[0] "{m}Blork l'orco"
+msgstr[1] "{m}Blork l'orco"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:441
+msgctxt "monster"
+msgid "unicorn pegasus kitten"
+msgid_plural "unicorn pegasus kittens"
+msgstr[0] "{m}gattino pegaso unicorno"
+msgstr[1] "{m}gattini pegaso unicorno"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:444
+msgctxt "monster"
+msgid "enderman"
+msgid_plural "endermen"
+msgstr[0] "{m}enderman"
+msgstr[1] "{m}enderman"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:447
+msgctxt "monster"
+msgid "wight supremacist"
+msgid_plural "wight supremacists"
+msgstr[0] "{m}suprematista dei tumuli"
+msgstr[1] "{m}suprematisti dei tumuli"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:450
+msgctxt "monster"
+msgid "zergling"
+msgid_plural "zerglings"
+msgstr[0] "{m}zergling"
+msgstr[1] "{m}zergling"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:453
+msgctxt "monster"
+msgid "existential angst"
+msgid_plural "existential angsts"
+msgstr[0] "{f}angoscia esistenziale"
+msgstr[1] "{f}angosce esistenziali"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:454
+msgctxt "monster"
+msgid "figment of your imagination"
+msgid_plural "figments of your imagination"
+msgstr[0] "{m}frutto della tua immaginazione"
+msgstr[1] "{m}frutti della tua immaginazione"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:455
+msgctxt "monster"
+msgid "flash of insight"
+msgid_plural "flashes of insight"
+msgstr[0] "{m}lampo di genio"
+msgstr[1] "{m}lampi di genio"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:458
+msgctxt "monster"
+msgid "ghoti"
+msgid_plural "ghotis"
+msgstr[0] "{m}ghoti"
+msgstr[1] "{m}ghoti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:461
+msgctxt "monster"
+msgid "vermicious knid"
+msgid_plural "vermicious knids"
+msgstr[0] "{m}cnido vermicoloso"
+msgstr[1] "{m}cnidi vermicolosi"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:464
+msgctxt "monster"
+msgid "meeple"
+msgid_plural "meeples"
+msgstr[0] "{m}meeple"
+msgstr[1] "{m}meeple"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:467
+msgctxt "monster"
+msgid "womble"
+msgid_plural "wombles"
+msgstr[0] "{m}womble"
+msgstr[1] "{m}womble"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:470
+msgctxt "monster"
+msgid "fraggle"
+msgid_plural "fraggles"
+msgstr[0] "{m}fraggle"
+msgstr[1] "{m}fraggle"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:473
+msgctxt "monster"
+msgid "stainless steel rat"
+msgid_plural "stainless steel rats"
+msgstr[0] "{m}ratto d'acciaio inossidabile"
+msgstr[1] "{m}ratti d'acciaio inossidabile"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:476
+msgctxt "monster"
+msgid "antagonistic undecagonstring"
+msgid_plural "antagonistic undecagonstrings"
+msgstr[0] "{f}corda undecagonale antagonista"
+msgstr[1] "{f}corde undecagonali antagoniste"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:479
+msgctxt "monster"
+msgid "mock role"
+msgid_plural "mock roles"
+msgstr[0] "{f}ralpa di toccia"
+msgstr[1] "{f}ralpe di toccia"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:482
+msgctxt "monster"
+msgid "clown"
+msgid_plural "clowns"
+msgstr[0] "{m}pagliaccio"
+msgstr[1] "{m}pagliacci"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:483
+msgctxt "monster"
+msgid "mime"
+msgid_plural "mimes"
+msgstr[0] "{m}mimo"
+msgstr[1] "{m}mimi"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:484
+msgctxt "monster"
+msgid "peddler"
+msgid_plural "peddlers"
+msgstr[0] "{m}venditore ambulante"
+msgstr[1] "{m}venditori ambulanti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:485
+msgctxt "monster"
+msgid "haggler"
+msgid_plural "hagglers"
+msgstr[0] "{m}contrattatore"
+msgstr[1] "{m}contrattatori"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:488
+msgctxt "monster"
+msgid "gloating eye"
+msgid_plural "gloating eyes"
+msgstr[0] "{m}occhio gongolante"
+msgstr[1] "{m}occhi gongolanti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:489
+msgctxt "monster"
+msgid "flush golem"
+msgid_plural "flush golems"
+msgstr[0] "{m}golem di carie"
+msgstr[1] "{m}golem di carie"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:490
+msgctxt "monster"
+msgid "martyr orc"
+msgid_plural "martyr orcs"
+msgstr[0] "{m}orco martire"
+msgstr[1] "{m}orchi martiri"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:491
+msgctxt "monster"
+msgid "mortar orc"
+msgid_plural "mortar orcs"
+msgstr[0] "{m}orco di mortaio"
+msgstr[1] "{m}orchi di mortaio"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:492
+msgctxt "monster"
+msgid "acid blog"
+msgid_plural "acid blogs"
+msgstr[0] "{m}blog acido"
+msgstr[1] "{m}blog acidi"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:493
+msgctxt "monster"
+msgid "acute blob"
+msgid_plural "acute blobs"
+msgstr[0] "{m}blob acuto"
+msgstr[1] "{m}blob acuti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:494
+msgctxt "monster"
+msgid "aria elemental"
+msgid_plural "aria elementals"
+msgstr[0] "{m}elementale dell'aria d'opera"
+msgstr[1] "{m}elementali dell'aria d'opera"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:495
+msgctxt "monster"
+msgid "aliasing priest"
+msgid_plural "aliasing priests"
+msgstr[0] "{m}chierico alienato"
+msgstr[1] "{m}chierici alienati"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:496
+msgctxt "monster"
+msgid "aligned parasite"
+msgid_plural "aligned parasites"
+msgstr[0] "{m}parassita allineato"
+msgstr[1] "{m}parassiti allineati"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:497
+msgctxt "monster"
+msgid "aligned parquet"
+msgid_plural "aligned parquets"
+msgstr[0] "{m}parquet allineato"
+msgstr[1] "{m}parquet allineati"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:498
+msgctxt "monster"
+msgid "aligned proctor"
+msgid_plural "aligned proctors"
+msgstr[0] "{m}procuratore allineato"
+msgstr[1] "{m}procuratori allineati"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:499
+msgctxt "monster"
+msgid "baby balky dragon"
+msgid_plural "baby balky dragons"
+msgstr[0] "{m}cucciolo di drago nervoso"
+msgstr[1] "{m}cuccioli di drago nervoso"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:500
+msgctxt "monster"
+msgid "baby blues dragon"
+msgid_plural "baby blues dragons"
+msgstr[0] "{m}cucciolo di drago blues"
+msgstr[1] "{m}cuccioli di drago blues"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:501
+msgctxt "monster"
+msgid "baby caricature"
+msgid_plural "baby caricatures"
+msgstr[0] "{m}cucciolo di caricatura"
+msgstr[1] "{m}cuccioli di caricatura"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:502
+msgctxt "monster"
+msgid "baby crochet"
+msgid_plural "baby crochets"
+msgstr[0] "{m}cucciolo di uncinetto"
+msgstr[1] "{m}cuccioli di uncinetto"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:503
+msgctxt "monster"
+msgid "baby grainy dragon"
+msgid_plural "baby grainy dragons"
+msgstr[0] "{m}cucciolo di drago grigliato"
+msgstr[1] "{m}cuccioli di drago grigliato"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:504
+msgctxt "monster"
+msgid "baby bong worm"
+msgid_plural "baby bong worms"
+msgstr[0] "{m}cucciolo di verme fungo"
+msgstr[1] "{m}cuccioli di verme fungo"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:505
+msgctxt "monster"
+msgid "baby long word"
+msgid_plural "baby long words"
+msgstr[0] "{m}cucciolo di verbo lungo"
+msgstr[1] "{m}cuccioli di verbo lungo"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:506
+msgctxt "monster"
+msgid "baby parable worm"
+msgid_plural "baby parable worms"
+msgstr[0] "{m}cucciolo di verme parabolico"
+msgstr[1] "{m}cuccioli di verme parabolico"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:507
+msgctxt "monster"
+msgid "barfed devil"
+msgid_plural "barfed devils"
+msgstr[0] "{m}diavolo schifoso"
+msgstr[1] "{m}diavoli schifosi"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:508
+msgctxt "monster"
+msgid "beer wight"
+msgid_plural "beer wights"
+msgstr[0] "{m}spettro della birra"
+msgstr[1] "{m}spettri della birra"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:509
+msgctxt "monster"
+msgid "boor wight"
+msgid_plural "boor wights"
+msgstr[0] "{m}spettro dei tumulti"
+msgstr[1] "{m}spettri dei tumulti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:510
+msgctxt "monster"
+msgid "brawny mold"
+msgid_plural "brawny molds"
+msgstr[0] "{f}muffa muscolosa"
+msgstr[1] "{f}muffe muscolose"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:511
+msgctxt "monster"
+msgid "rave spider"
+msgid_plural "rave spiders"
+msgstr[0] "{m}ragno delle taverne"
+msgstr[1] "{m}ragni delle taverne"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:512
+msgctxt "monster"
+msgid "clue golem"
+msgid_plural "clue golems"
+msgstr[0] "{m}golem di arguzia"
+msgstr[1] "{m}golem di arguzia"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:513
+msgctxt "monster"
+msgid "bust vortex"
+msgid_plural "bust vortices"
+msgstr[0] "{m}vortice di polenta"
+msgstr[1] "{m}vortici di polenta"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:514
+msgctxt "monster"
+msgid "errata elemental"
+msgid_plural "errata elementals"
+msgstr[0] "{m}elementale dell'errata corrige"
+msgstr[1] "{m}elementali dell'errata corrige"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:515
+msgctxt "monster"
+msgid "elastic eel"
+msgid_plural "elastic eels"
+msgstr[0] "{f}anguilla elastica"
+msgstr[1] "{f}anguille elastiche"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:516
+msgctxt "monster"
+msgid "electrocardiogram eel"
+msgid_plural "electrocardiogram eels"
+msgstr[0] "{f}anguilla elettrocardiografica"
+msgstr[1] "{f}anguille elettrocardiografiche"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:517
+msgctxt "monster"
+msgid "fir elemental"
+msgid_plural "fir elementals"
+msgstr[0] "{m}elementale del fico"
+msgstr[1] "{m}elementali del fico"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:518
+msgctxt "monster"
+msgid "tire elemental"
+msgid_plural "tire elementals"
+msgstr[0] "{m}elementale del cuoco"
+msgstr[1] "{m}elementali del cuoco"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:519
+msgctxt "monster"
+msgid "flamingo sphere"
+msgid_plural "flamingo spheres"
+msgstr[0] "{f}sfera infiocchettata"
+msgstr[1] "{f}sfere infiocchettate"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:520
+msgctxt "monster"
+msgid "fallacy golem"
+msgid_plural "fallacy golems"
+msgstr[0] "{m}golem di fallacia"
+msgstr[1] "{m}golem di fallacia"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:521
+msgctxt "monster"
+msgid "frizzed centaur"
+msgid_plural "frizzed centaurs"
+msgstr[0] "{m}centauro delle feste"
+msgstr[1] "{m}centauri delle feste"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:522
+msgctxt "monster"
+msgid "forest centerfold"
+msgid_plural "forest centerfolds"
+msgstr[0] "{m}paginone delle foreste"
+msgstr[1] "{m}paginoni delle foreste"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:523
+msgctxt "monster"
+msgid "fierceness sphere"
+msgid_plural "fierceness spheres"
+msgstr[0] "{f}sfera cogitante"
+msgstr[1] "{f}sfere cogitanti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:524
+msgctxt "monster"
+msgid "frosted giant"
+msgid_plural "frosted giants"
+msgstr[0] "{m}gigante del gelato"
+msgstr[1] "{m}giganti del gelato"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:525
+msgctxt "monster"
+msgid "geriatric snake"
+msgid_plural "geriatric snakes"
+msgstr[0] "{m}serpente geriatrico"
+msgstr[1] "{m}serpenti geriatrici"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:526
+msgctxt "monster"
+msgid "gnat ant"
+msgid_plural "gnat ants"
+msgstr[0] "{f}formica gitante"
+msgstr[1] "{f}formiche gitanti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:527
+msgctxt "monster"
+msgid "giant bath"
+msgid_plural "giant baths"
+msgstr[0] "{m}bagno gigante"
+msgstr[1] "{m}bagni giganti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:528
+msgctxt "monster"
+msgid "grant beetle"
+msgid_plural "grant beetles"
+msgstr[0] "{m}coleottero garante"
+msgstr[1] "{m}coleotteri garanti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:529
+msgctxt "monster"
+msgid "greater snake"
+msgid_plural "greater snakes"
+msgstr[0] "{m}serpente maggiore"
+msgstr[1] "{m}serpenti maggiori"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:530
+msgctxt "monster"
+msgid "grind bug"
+msgid_plural "grind bugs"
+msgstr[0] "{m}insetto alla griglia"
+msgstr[1] "{m}insetti alla griglia"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:531
+msgctxt "monster"
+msgid "giant mango"
+msgid_plural "giant mangos"
+msgstr[0] "{m}mango gigante"
+msgstr[1] "{m}manghi giganti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:532
+msgctxt "monster"
+msgid "glossy golem"
+msgid_plural "glossy golems"
+msgstr[0] "{m}golem di vetrina"
+msgstr[1] "{m}golem di vetrina"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:533
+msgctxt "monster"
+msgid "gnome laureate"
+msgid_plural "gnome laureates"
+msgstr[0] "{m}gnomo laureato"
+msgstr[1] "{m}gnomi laureati"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:534
+msgctxt "monster"
+msgid "gnome dummy"
+msgid_plural "gnome dummies"
+msgstr[0] "{f}mamma di gnomo"
+msgstr[1] "{f}mamme di gnomo"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:535
+msgctxt "monster"
+msgid "gooier ooze"
+msgid_plural "gooier oozes"
+msgstr[0] "{m}limone grigio"
+msgstr[1] "{m}limoni grigi"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:536
+msgctxt "monster"
+msgid "green slide"
+msgid_plural "green slides"
+msgstr[0] "{f}mela verde"
+msgstr[1] "{f}mele verdi"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:537
+msgctxt "monster"
+msgid "guardian nacho"
+msgid_plural "guardian nachos"
+msgstr[0] "{m}nacho guardiano"
+msgstr[1] "{m}nachos guardiani"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:538
+msgctxt "monster"
+msgid "hell hound pun"
+msgid_plural "hell hound puns"
+msgstr[0] "{f}freddura di segugio infernale"
+msgstr[1] "{f}freddure di segugio infernale"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:539
+msgctxt "monster"
+msgid "high purist"
+msgid_plural "high purists"
+msgstr[0] "{m}sommo purista"
+msgstr[1] "{m}sommi puristi"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:540
+msgctxt "monster"
+msgid "hairnet devil"
+msgid_plural "hairnet devils"
+msgstr[0] "{m}diavolo cornetto"
+msgstr[1] "{m}diavoli cornetto"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:541
+msgctxt "monster"
+msgid "ice trowel"
+msgid_plural "ice trowels"
+msgstr[0] "{m}trolley di ghiaccio"
+msgstr[1] "{m}trolley di ghiaccio"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:542
+msgctxt "monster"
+msgid "killer beet"
+msgid_plural "killer beets"
+msgstr[0] "{f}rapa assassina"
+msgstr[1] "{f}rape assassine"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:543
+msgctxt "monster"
+msgid "feather golem"
+msgid_plural "feather golems"
+msgstr[0] "{m}golem di cuori"
+msgstr[1] "{m}golem di cuori"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:544
+msgctxt "monster"
+msgid "lounge worm"
+msgid_plural "lounge worms"
+msgstr[0] "{m}verme da salotto"
+msgstr[1] "{m}vermi da salotto"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:545
+msgctxt "monster"
+msgid "mountain lymph"
+msgid_plural "mountain lymphs"
+msgstr[0] "{f}linfa di montagna"
+msgstr[1] "{f}linfe di montagna"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:546
+msgctxt "monster"
+msgid "pager golem"
+msgid_plural "pager golems"
+msgstr[0] "{m}golem di carota"
+msgstr[1] "{m}golem di carota"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:547
+msgctxt "monster"
+msgid "pie fiend"
+msgid_plural "pie fiends"
+msgstr[0] "{m}demonio della torta"
+msgstr[1] "{m}demoni della torta"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:548
+msgctxt "monster"
+msgid "prophylactic worm"
+msgid_plural "prophylactic worms"
+msgstr[0] "{m}verme profilattico"
+msgstr[1] "{m}vermi profilattici"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:549
+msgctxt "monster"
+msgid "sock mole"
+msgid_plural "sock moles"
+msgstr[0] "{f}talpa di doccia"
+msgstr[1] "{f}talpe di doccia"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:550
+msgctxt "monster"
+msgid "rogue piercer"
+msgid_plural "rogue piercers"
+msgstr[0] "{m}perforatore di coccio"
+msgstr[1] "{m}perforatori di coccio"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:551
+msgctxt "monster"
+msgid "seesawing sphere"
+msgid_plural "seesawing spheres"
+msgstr[0] "{f}sfera elettorale"
+msgstr[1] "{f}sfere elettorali"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:552
+msgctxt "monster"
+msgid "simile mimic"
+msgid_plural "simile mimics"
+msgstr[0] "{m}mimic piccante"
+msgstr[1] "{m}mimic piccanti"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:553
+msgctxt "monster"
+msgid "moldier ant"
+msgid_plural "moldier ants"
+msgstr[0] "{f}formica saldata"
+msgstr[1] "{f}formiche saldate"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:554
+msgctxt "monster"
+msgid "stain vortex"
+msgid_plural "stain vortices"
+msgstr[0] "{m}vortice di sapore"
+msgstr[1] "{m}vortici di sapore"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:555
+msgctxt "monster"
+msgid "scone giant"
+msgid_plural "scone giants"
+msgstr[0] "{m}gigante di pietanza"
+msgstr[1] "{m}giganti di pietanza"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:556
+msgctxt "monster"
+msgid "umbrella hulk"
+msgid_plural "umbrella hulks"
+msgstr[0] "{m}ombrello hulk"
+msgstr[1] "{m}ombrelli hulk"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:557
+msgctxt "monster"
+msgid "vampire mace"
+msgid_plural "vampire maces"
+msgstr[0] "{f}mazza vampira"
+msgstr[1] "{f}mazze vampire"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:558
+msgctxt "monster"
+msgid "verbal jabberwock"
+msgid_plural "verbal jabberwocks"
+msgstr[0] "{m}ciciarampa verboso"
+msgstr[1] "{m}ciciarampa verbosi"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:559
+msgctxt "monster"
+msgid "water lemon"
+msgid_plural "water lemons"
+msgstr[0] "{m}limone dell'acqua"
+msgstr[1] "{m}limoni dell'acqua"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:560
+msgctxt "monster"
+msgid "water melon"
+msgid_plural "water melons"
+msgstr[0] "{m}melone d'acqua"
+msgstr[1] "{m}meloni d'acqua"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:561
+msgctxt "monster"
+msgid "winged grizzly"
+msgid_plural "winged grizzlies"
+msgstr[0] "{m}grizzly alato"
+msgstr[1] "{m}grizzly alati"
+
+#. an invented monster, seen while hallucinating
+#: dat/bogusmon.txt:562
+msgctxt "monster"
+msgid "yellow wight"
+msgid_plural "yellow wights"
+msgstr[0] "{m}spettro giallo"
+msgstr[1] "{m}spettri gialli"
+
 #. identified name
 #: include/objects.h:141
 msgctxt "object"

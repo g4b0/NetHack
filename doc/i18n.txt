@@ -269,14 +269,17 @@ Italian catalog has them all, with a comment in most entries; these are the
 larger ones:
 
     object, monster         nouns, with their gender; a monster can have a
-                            form for each sex: {m}gattino|{f}gattina
+                            form for each sex: {m}gattino|{f}gattina.  Those
+                            of dat/bogusmon.txt, which only a hallucinating
+                            hero sees, are among the monsters
     artifact                the names of artifacts
     objnam                  the parts of an object's name: "blessed %s",
                             "%s named %s", "very rusty %s"
-    monnam                  the same for monsters: "invisible %s"
+    monnam                  the same for monsters: "invisible %s",
+                            "%s called %s", "%s the %s"
     body, trap, feature, terrain, liquid, garment, currency, shop, symbol,
-    zap, dungeon            nouns; zap has the rays and blasts that hit
-                            something
+    zap, dungeon, god       nouns; zap has the rays and blasts that hit
+                            something, god the gods of a hallucination
     color, looks, size, raceadj, align, gender
                             adjectives, "rosso|rossa|rossi|rosse", in the
                             order of "agreement"
@@ -302,7 +305,8 @@ larger ones:
 
 The names of objects and monsters are put together by src/i18n_obj.c and
 src/i18n_mon.c from these.  If a part of a name has no translation the whole
-name is in English.
+name is in English.  Only what a hallucinating hero sees is made of both:
+English for the part that has no translation, the language for the rest.
 
 
 VII.  The Other Data Files

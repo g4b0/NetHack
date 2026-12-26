@@ -654,8 +654,7 @@ do_improvisation(struct obj *instr)
                                                              : AD_FIRE);
 
             if (!Blind)
-                pline("A %s blasts out of the horn!",
-                      i18n_term("zap", flash_str(type, FALSE), 1L));
+                pline("A %s blasts out of the horn!", flash_name(type));
             Hero_playnotes(obj_to_instr(&itmp), improvisation, 50);
             gc.current_wand = instr;
             ubuzz(BZ_U_WAND(type), rn1(6, 6));

@@ -1155,7 +1155,8 @@ animate_statue(
                                                     1L))));
         }
     } else if (Hallucination) { /* They don't know it's a statue */
-        pline_The("%s suddenly seems more animated.", rndmonnam((char *) 0));
+        pline_The("%s suddenly seems more animated.",
+                  i18n_species(rndmonnam((char *) 0), FALSE));
     } else if (cause == ANIMATE_SHATTER) {
         if (cansee(x, y))
             statue_msg(comes_to_life, TRUE, yname(statue));

@@ -98,6 +98,7 @@ staticfn int nhl_welcome_text(lua_State *);
 staticfn int nhl_goodbye_text(lua_State *);
 staticfn int nhl_bodyparts(lua_State *);
 staticfn int nhl_hcolor(lua_State *);
+staticfn int nhl_flash_name(lua_State *);
 staticfn int nhl_rndcolor(lua_State *);
 staticfn int nhl_hliquid(lua_State *);
 staticfn int nhl_terrain(lua_State *);
@@ -1899,6 +1900,21 @@ nhl_hcolor(lua_State *L)
     return 1;
 }
 
+/* Test hook for test/test_lang_it.lua: flash_name(type, hallucinating) */
+staticfn int
+nhl_flash_name(lua_State *L)
+{
+    int typ = (int) luaL_checkinteger(L, 1);
+    long save;
+
+    if (typ < 0 || typ > 29) /* wand, spell or breath of the hero */
+        return luaL_error(L, "flash_name: no such type");
+    save = nhl_hallu_on(lua_toboolean(L, 2));
+    lua_pushstring(L, flash_name(typ));
+    HHallucination = save;
+    return 1;
+}
+
 /* Test hook for test/test_words.lua: rndcolor(hallucinating) */
 staticfn int
 nhl_rndcolor(lua_State *L)
@@ -3604,6 +3620,7 @@ static const struct luaL_Reg nhl_functions[] = {
     { "goodbye_text", nhl_goodbye_text },
     { "bodyparts", nhl_bodyparts },
     { "hcolor", nhl_hcolor },
+    { "flash_name", nhl_flash_name },
     { "rndcolor", nhl_rndcolor },
     { "hliquid", nhl_hliquid },
     { "terrain", nhl_terrain },

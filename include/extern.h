@@ -4145,6 +4145,7 @@ extern void wish_history_add(char *);
 extern void wish_history_flush(void);
 extern void makewish(void);
 extern const char *flash_str(int, boolean) NONNULL;
+extern const char *flash_name(int) NONNULL;
 
 /* ### unixmain.c, windsys.c ### */
 

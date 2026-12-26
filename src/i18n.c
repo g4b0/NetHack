@@ -2644,6 +2644,31 @@ i18n_nounfmt(
     return i18n_render(buf, siz, s, args, nslots, metas);
 }
 
+/* such a noun with one word inside it, 'word', of the same context: "blast
+   of %s" and "bubbles".  Made for one, and remembered like any other name;
+   FALSE, with buf "", if the language does not have both */
+boolean
+i18n_nounof(
+    char *buf,
+    size_t siz,
+    const char *ctx,
+    const char *msgid,
+    const char *word)
+{
+    struct i18n_noun m;
+
+    if (siz)
+        *buf = '\0';
+    if (!i18n_known(ctx, word)
+        || i18n_nounfmt(buf, siz, ctx, msgid, 1L, &m.gender,
+                        (const struct i18n_noun *) 0,
+                        i18n_term(ctx, word, 1L)) < 0)
+        return FALSE;
+    m.number = m.artlen = m.fixed = 0;
+    i18n_note(buf, &m);
+    return TRUE;
+}
+
 /* format catalog entry ctx/msgid, a text that only a translation has (the
    English code builds the sentence another way): the msgid is a format
    with sequential conversions, the msgstr may order them as it likes

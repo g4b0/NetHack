@@ -23,7 +23,6 @@ staticfn void zhitu(int, int, const char *, coordxy, coordxy) NO_NNARGS;
 staticfn void revive_egg(struct obj *) NONNULLARG1;
 staticfn boolean zap_steed(struct obj *) NONNULLARG1;
 staticfn void skiprange(int, int *, int *) NONNULLPTRS;
-staticfn const char *flash_name(int);
 staticfn void maybe_explode_trap(struct trap *, struct obj *,
                                boolean *) NONNULLARG3;
 staticfn void zap_map(coordxy, coordxy, struct obj *) NONNULLARG3;
@@ -2290,7 +2289,8 @@ bhito(struct obj *obj, struct obj *otmp)
                            picks a form which can't leave a corpse */
                         You(
                       "aren't sure whether %s has %s or its corpse inside.",
-                            the(xname(obj)), an(rndmonnam((char *) 0)));
+                            the(xname(obj)),
+                            an(i18n_species(rndmonnam((char *) 0), FALSE)));
                     else
                         You(
                    "aren't sure whether %s has a cat or its corpse inside.",
@@ -2338,7 +2338,8 @@ bhito(struct obj *obj, struct obj *otmp)
                 if (break_statue(obj)) {
                     if (cansee(obj->ox, obj->oy)) {
                         if (Hallucination)
-                            pline_The("%s shatters.", rndmonnam(NULL));
+                            pline_The("%s shatters.",
+                                      i18n_species(rndmonnam(NULL), FALSE));
                         else
                             pline_The("statue shatters.");
                     } else
@@ -6707,10 +6708,20 @@ flash_str(
 
 /* flash_str() as a noun of the language, for the sentences that say what
    hits, misses or bounces; killers and the files keep flash_str() */
-staticfn const char *
+const char *
 flash_name(int typ)
 {
-    return i18n_term("zap", flash_str(typ, FALSE), 1L);
+    static char blast[BUFSZ];
+    static const char of[] = "blast of "; /* flash_str(), hallucinating */
+    const char *name = flash_str(typ, FALSE);
+
+    /* a real blast has an entry of its own, an invented one is made of two */
+    if (i18n_names() && !i18n_known("zap", name)
+        && !strncmp(name, of, sizeof of - 1)
+        && i18n_nounof(blast, sizeof blast, "zap", "blast of %s",
+                       name + sizeof of - 1))
+        return blast;
+    return i18n_term("zap", name, 1L);
 }
 
 /*zap.c*/

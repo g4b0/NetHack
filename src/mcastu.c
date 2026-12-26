@@ -692,8 +692,9 @@ mcast_insects(struct monst *mtmp)
 
     /* not canspotmon() which includes unseen things sensed via warning */
     seecaster = canseemon(mtmp) || tp_sensemon(mtmp) || Detect_monsters;
-    what = Hallucination ? makeplural(bogusmon(whatbuf, (char *) 0))
-                         : i18n_species(kind, TRUE);
+    if (Hallucination)
+        kind = bogusmon(whatbuf, (char *) 0);
+    what = i18n_species(kind, TRUE);
 
     if (!seecaster) {
         if (newseen <= oldseen || Unaware) {
@@ -706,8 +707,9 @@ mcast_insects(struct monst *mtmp)
 
             /* unseen caster summoned seen critter(s) */
             if (newseen == oldseen + 1)
-                arg = an(Hallucination ? makesingular(what)
-                                       : i18n_species(kind, FALSE));
+                arg = an((Hallucination && !i18n_names())
+                             ? makesingular(what)
+                             : i18n_species(kind, FALSE));
             else
                 arg = strcpy(whatbuf, what);
             /* "appears" for one critter, "appear" for several */
@@ -1022,9 +1024,7 @@ buzzmu(struct monst *mtmp, struct attack *mattk)
         nomul(0);
         if (canseemon(mtmp))
             pline_mon(mtmp, "%s zaps you with a %s!", Monnam(mtmp),
-                      i18n_term("zap",
-                                flash_str(BZ_OFS_AD(mattk->adtyp), FALSE),
-                                1L));
+                      flash_name(BZ_OFS_AD(mattk->adtyp)));
         gb.buzzer = mtmp;
         buzz(BZ_M_SPELL(BZ_OFS_AD(mattk->adtyp)), (int) mattk->damn,
              mtmp->mx, mtmp->my, sgn(gt.tbx), sgn(gt.tby));

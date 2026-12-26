@@ -800,7 +800,7 @@ lookat(coordxy x, coordxy y, char *buf, char *monbuf)
             pm = mtmp->data;
         } else if (Hallucination) {
             /* 'monster' must actually be a statue */
-            Strcpy(buf, rndmonnam((char *) 0));
+            Strcpy(buf, i18n_species(rndmonnam((char *) 0), FALSE));
         }
     } else if (glyph_is_object(glyph)) {
         look_at_object(buf, x, y, glyph); /* fill in buf[] */

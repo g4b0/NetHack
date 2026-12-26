@@ -1187,8 +1187,8 @@ breamm(struct monst *mtmp, struct attack *mattk, struct monst *mtarg)
                         pline("%s breathes acid!", Monnam(mtmp));
                         break;
                     default:
-                        pline("%s breathes %s!",
-                              Monnam(mtmp), breathwep_name(typ));
+                        pline("%s breathes %s!", Monnam(mtmp),
+                              i18n_term("zap", breathwep_name(typ), 1L));
                         break;
                     }
                 }

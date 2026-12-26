@@ -174,6 +174,10 @@ extern int i18n_xformat(char *, size_t, const char *, const char *,
    its gender; -1 (and "") if there is no such entry */
 extern int i18n_nounfmt(char *, size_t, const char *, const char *, long,
                         int *, const struct i18n_noun *, ...);
+/* the same for a word of that context inside a noun of it ("blast of %s"),
+   made and remembered like any other name; FALSE if one has no entry */
+extern boolean i18n_nounof(char *, size_t, const char *, const char *,
+                           const char *);
 /* format catalog entry ctx/msgid, a sentence only a translation has (the
    English code builds it another way); -1 (and "") if there is none */
 extern int i18n_pformat(char *, size_t, const char *, const char *, ...);
@@ -241,6 +245,7 @@ extern int i18n_pformat(char *, size_t, const char *, const char *, ...);
 #define i18n_rekind(out, siz, phrase, kind) 0
 #define i18n_term(ctx, key, n) (nhUse(ctx), nhUse(n), (key))
 #define i18n_sexterm(ctx, key, female) (nhUse(female), (key))
+#define i18n_nounof(buf, siz, ctx, msgid, word) (nhUse(buf), 0)
 #define i18n_quest(msg) ((char *) 0)
 #define i18n_qword(ctx, key, female) (nhUse(female), (const char *) 0)
 extern const char *i18n_species(const char *, boolean);

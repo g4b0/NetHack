@@ -224,6 +224,16 @@ Example:
  local names = nh.features();
 
 
+=== flash_name
+
+Returns what hits, misses or bounces when a wand (type 0 to 9), a spell (10 to 19) or a breath (20 to 29) is let loose, or a random invention when the second argument is true (the hero hallucinating for the call). In the language when it has words for it. For tests.
+
+Example:
+
+ local str = nh.flash_name(1); -- "bolt of fire"
+ local str = nh.flash_name(1, true);
+
+
 === flip_level
 
 Flip the level horizontally or vertically.

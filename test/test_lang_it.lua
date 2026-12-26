@@ -226,6 +226,18 @@ for name, line in pairs({
    said = nh.msgsince(mark);
    check("a new " .. name, said[2], line);
 end
+
+-- what a hallucinating hero sees is all in the language too: the blasts, and
+-- the gods whose priests are met
+check("a blast", nh.flash_name(1), "dardo di fuoco");
+for i = 1, 40 do
+   local blast = nh.flash_name(1, true);
+   check("hallucination, \"" .. blast .. "\"", blast:find("^blast of "), nil);
+   local priest = mon("priest", { priest = true, hallu = true }, "mon_nam");
+   check("hallucination, \"" .. priest .. "\"",
+         priest:find(" of ") or priest:find(" the "), nil);
+end
+
 nh.language("");
 check("dungeon, English", dng("The Gnomish Mines"), "The Gnomish Mines");
 check("dungeon, ^X line in English", enl(mines), mines);

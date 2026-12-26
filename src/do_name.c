@@ -735,17 +735,16 @@ namefloorobj(void)
         char tmpbuf[BUFSZ];
 
         /* straight role name */
-        unames[0] = ((Upolyd ? u.mfemale : flags.female) && gu.urole.name.f)
-                     ? gu.urole.name.f
-                     : gu.urole.name.m;
+        unames[0] = urole_shown(Upolyd ? u.mfemale : flags.female);
         /* random rank title for hero's role
 
            note: the 30 is hardcoded in xlev_to_rank, so should be
            hardcoded here too */
-        unames[1] = rank_of(rn2_on_display_rng(30) + 1,
-                            Role_switch, flags.female);
+        unames[1] = rank_shown(rank_of(rn2_on_display_rng(30) + 1,
+                                       Role_switch, flags.female),
+                               flags.female);
         /* random fake monster */
-        unames[2] = bogusmon(tmpbuf, (char *) 0);
+        unames[2] = i18n_species(bogusmon(tmpbuf, (char *) 0), FALSE);
         /* increased chance for fake monster */
         unames[3] = unames[2];
         /* traditional */
@@ -1228,8 +1227,10 @@ distant_monnam(
        its own obfuscation) */
     if (mon->data == &mons[PM_HIGH_CLERIC] && !Hallucination
         && Is_astralevel(&u.uz) && !m_next2u(mon)) {
-        Strcpy(outbuf, article == ARTICLE_THE ? "the " : "");
-        Strcat(outbuf, mon->female ? "high priestess" : "high priest");
+        const char *who = i18n_species(mon->female ? "high priestess"
+                                                   : "high priest", FALSE);
+
+        Strcpy(outbuf, (article == ARTICLE_THE) ? the(who) : who);
     } else {
         Strcpy(outbuf, x_monnam(mon, article, (char *) 0, 0, TRUE));
     }
@@ -1262,8 +1263,12 @@ mon_nam_too(struct monst *mon, struct monst *other_mon)
             Strcpy(outbuf, "themselves");
             break;
         }
-        if (i18n_names() && !Hallucination)
+        if (i18n_names()) {
+            /* a plural would need another verb */
+            if (!strcmp(outbuf, "themselves"))
+                Strcpy(outbuf, "itself");
             (void) i18n_reflexive(outbuf, BUFSZ);
+        }
     }
     return outbuf;
 }

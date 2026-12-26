@@ -2699,6 +2699,15 @@ halu_gname(aligntyp alignment)
     case 6:
     case 7:
         gnam = hallu_gods[rn2_on_display_rng(SIZE(hallu_gods))];
+        if (i18n_names()) {
+            /* "the Martians" may be a noun of the language, which puts the
+               article; Xom has no entry and stays a name */
+            const char *noun = !strncmp(gnam, "the ", 4) ? gnam + 4 : gnam,
+                       *term = i18n_term("god", noun, 1L);
+
+            if (term != noun)
+                return the(term);
+        }
         break;
     case 8:
         gnam = Moloch;

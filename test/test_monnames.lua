@@ -15,8 +15,9 @@
 -- the order of 'keys'.  Recorded on the game as it was before any
 -- language code touched x_monnam(), the same from game to game.  The hook
 -- makes every monster male unless the spec says female, Medusa too
--- ("himself").  Not covered: hallucination (the names are random), and
--- the monsters that change shape or rank at random (vampires, the aligned
+-- ("himself").  Not covered here: hallucination (the names are random, see
+-- the end of the file for what must hold for all of them), and the monsters
+-- that change shape or rank at random (vampires, the aligned
 -- cleric).  The same table must come out with no language, with a catalog
 -- with no grammar section, and, for the names that catalog does not
 -- translate, with one that has.  The priests' rows name a Valkyrie's god,
@@ -160,19 +161,38 @@ says("tame male", "kitten", { tame = true }, {
    y_monnam = "il tuo gattino", mon_nam = "il gattino" });
 says("female jackal", "jackal", { peaceful = true, female = true }, {
    mon_nam = "la sciacalla", a_monnam = "una sciacalla" });
--- a name takes no article; what is not just the name is English
+-- a name takes no article, unless there is an adjective
 says("named", "kitten", { tame = true, name = "Tom" }, {
    y_monnam = "Tom", mon_nam = "Tom", a_monnam = "Tom", Monnam = "Tom",
-   m_monnam = "Tom", l_monnam = "kitten called Tom",
-   noname_a = "un gattino" });
+   m_monnam = "Tom", l_monnam = "gattino di nome Tom",
+   distant_monnam = "il gattino di nome Tom", noname_a = "un gattino" });
 says("named, saddled", "kitten", { tame = true, name = "Tom", saddle = true },
      { mon_nam = "Tom", noname_a = "un gattino sellato",
-       Adjmonnam = "The poor Tom" });
+       Adjmonnam = "Il povero Tom" });
+says("named, invisible", "kitten",
+     { female = true, name = "Iris", invisible = true, seeinv = true }, {
+   mon_nam = "l'Iris invisibile", a_monnam = "un'Iris invisibile",
+   l_monnam = "gattina invisibile di nome Iris" });
+-- a name and a noun: a ghost and its owner, a shopkeeper that is something
+-- else or cannot be seen, another adventurer
+says("ghost", "ghost", { name = "Olga" }, {
+   mon_nam = "il fantasma di Olga", Monnam = "Il fantasma di Olga",
+   a_monnam = "il fantasma di Olga", noname_a = "un fantasma" });
 says("shopkeeper", "shopkeeper", { shk = "Izchak" }, {
    mon_nam = "Izchak", a_monnam = "Izchak", Monnam = "Izchak" });
 says("invisible shopkeeper", "shopkeeper",
      { shk = "Izchak", invisible = true, seeinv = true }, {
-   mon_nam = "Izchak the invisible shopkeeper" });
+   mon_nam = "Izchak il negoziante invisibile" });
+says("polymorphed shopkeeper", "newt", { shk = "Izchak" }, {
+   mon_nam = "Izchak il tritone" });
+says("adventurer", "valkyrie", { name = "Olga the Stripling", female = true },
+     { mon_nam = "Olga la Novellina", a_monnam = "Olga la Novellina",
+       l_monnam = "valchiria di nome Olga la Novellina",
+       distant_monnam = "la valchiria di nome Olga la Novellina" });
+says("adventurer, no such rank", "valkyrie",
+     { name = "Olga the Great", female = true }, {
+   mon_nam = "Olga the Great", a_monnam = "Olga the Great",
+   l_monnam = "valchiria di nome Olga the Great" });
 -- the names of the monsters themselves, the Wizard and the Oracle
 says("Medusa", "Medusa", nil, {
    mon_nam = "Medusa", a_monnam = "Medusa", y_monnam = "Medusa",
@@ -190,15 +210,47 @@ says("no template", "newt", { invisible = true, seeinv = true, adj = "angry" },
      { Adjmonnam = "The angry invisible newt" });
 says("priest", "priest", { priest = true }, {
    mon_nam = "the priest of Odin", a_monnam = "a priest of Odin" });
+says("ghost, no noun", "human zombie", { name = "Olga" }, {
+   mon_nam = "Olga", l_monnam = "human zombie called Olga" });
 -- a noun with a form that has no tag, or a gender nobody declared
 says("bad plural", "owlbear", nil, { mon_nam = "l'orsogufo" });
 t = nh.monnames("owlbear", { only = "m_monnam" });
 check("bad plural, English plural", nh.makeplural(t.m_monnam), "orsogufos");
 says("bad gender", "hill orc", nil, { mon_nam = "the hill orc" });
--- hallucination: random English names, never the language's
-t = nh.monnames("newt", { hallu = true });
-check("hallucination", (t.mon_nam:find("tritone", 1, true)), nil);
-check("hallucination, article", (t.mon_nam:find("^il ")), nil);
+-- hallucination: a random name each time, in the language if it has it, and
+-- always with an article of the language; a name of one's own has none
+local articles = { mon_nam = 0, a_monnam = 0 };
+for i = 1, 60 do
+   t = nh.monnames("newt", { hallu = true });
+   for k, n in pairs(articles) do
+      check("hallucination, " .. k .. " \"" .. t[k] .. "\"",
+            t[k]:find("^the ") or t[k]:find("^an? "), nil);
+      if t[k]:find(k == "mon_nam" and "^[il][la] " or "^un[oa]? ") then
+         articles[k] = n + 1;
+      end
+   end
+end
+check("hallucination, definite articles", articles.mon_nam > 0, true);
+check("hallucination, indefinite articles", articles.a_monnam > 0, true);
+-- (as in English, the title of a priest has no article when the random name
+-- that it replaces was a name of one's own)
+local function bigwig(sp, want)
+   for i = 1, 8 do
+      local nam = nh.monnames(sp, { priest = true, hallu = true }).mon_nam;
+      check("hallucination, " .. sp .. " \"" .. nam .. "\"",
+            (nam:gsub("^il ", ""):find(want)), 1);
+   end
+end
+bigwig("priest", "^pezzo grosso di .");
+-- a missing template doesn't send the name back to be made in English: a
+-- second random name would be drawn, and the game would go another way
+bigwig("high priest", "^grand pezzo grosso di .");
+for i = 1, 20 do
+   t = nh.monnames("newt", { hallu = true, adj = "angry" });
+   check("hallucination, no template \"" .. t.Adjmonnam .. "\"",
+         t.Adjmonnam:find("angry .") ~= nil and not t.Adjmonnam:find("^The "),
+         true);
+end
 
 nh.language("");
 english("no language, after");

@@ -358,6 +358,35 @@ msgstr[0] "{m}negoziante"
 msgstr[1] "{m}negozianti"
 
 msgctxt "monster"
+msgid "ghost"
+msgid_plural "ghosts"
+msgstr[0] "{m}fantasma"
+msgstr[1] "{m}fantasmi"
+
+msgctxt "monster"
+msgid "valkyrie"
+msgid_plural "valkyries"
+msgstr[0] "{f}valchiria"
+msgstr[1] "{f}valchirie"
+
+# another adventurer goes by the rank for the level, in small letters; the
+# title after a name is an entry of context "rank"
+msgctxt "monster"
+msgid "stripling"
+msgstr "{m}novellino|{f}novellina"
+
+msgctxt "rank"
+msgid "Stripling"
+msgstr "{m}Novellino|{f}Novellina"
+
+# what a priest is to a hero who hallucinates
+msgctxt "monster"
+msgid "poohbah"
+msgid_plural "poohbahs"
+msgstr[0] "{m}pezzo grosso"
+msgstr[1] "{m}pezzi grossi"
+
+msgctxt "monster"
 msgid "Medusa"
 msgstr "{f}Medusa"
 
@@ -420,3 +449,20 @@ msgstr "%s sellat%{1:o|a|i|e}"
 msgctxt "monnam"
 msgid "poor %s"
 msgstr "pover%{1:o|a|i|e} %s"
+
+# a name and a noun together, and a priest with the god
+msgctxt "monnam"
+msgid "%s called %s"
+msgstr "%1$s di nome %2$s"
+
+msgctxt "monnam"
+msgid "%s the %s"
+msgstr "%1$s %{the}2$s"
+
+msgctxt "monnam"
+msgid "%s's %s"
+msgstr "%{the}2$s di %1$s"
+
+msgctxt "monnam"
+msgid "%s of %s"
+msgstr "%1$s di %2$s"

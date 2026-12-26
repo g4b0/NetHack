@@ -44,6 +44,7 @@
 -- At the end the shipped Italian catalog names the default fruit and the
 -- artifacts.
 
+if nh.language() == nil then return; end -- built without I18N
 local orig_lang = nh.language();
 
 local function check(what, got, want)

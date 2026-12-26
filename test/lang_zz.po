@@ -21,6 +21,18 @@ msgstr "PLAIN"
 msgid "signs"
 msgstr "„A“ “B” ‹c› −— Șț"
 
+# a translation nobody has looked at: the English is used, and it is no error
+#, c-format, fuzzy
+msgid "fuzzy %s"
+msgstr "FUZZY %d"
+
+#, fuzzy
+#~ msgid "gone"
+#~ msgstr "GONE"
+
+msgid "after fuzzy"
+msgstr "AFTER FUZZY"
+
 # context: same msgid with and without it
 msgctxt "menu"
 msgid "Open"

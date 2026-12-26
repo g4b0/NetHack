@@ -5,6 +5,8 @@
 #include "hack.h"
 #include "dlb.h"
 
+#ifdef I18N
+
 /*
  * Translation catalogs.
  *
@@ -17,9 +19,11 @@
  *      msgstr "translation"            or msgstr[0] "..." msgstr[1] "..."
  * Lines starting with '#' are comments, adjacent "..." strings are
  * concatenated, and the escapes \n \t \\ \" are understood.  The entry with
- * an empty msgid is the file's header and is skipped.  Anything malformed is
- * dropped without disturbing its neighbours and counted; i18n_skipped()
- * reports the count so the caller can say so once.
+ * an empty msgid is the file's header and is skipped, and so is an entry
+ * with the flag "#, fuzzy", a translation that nobody has looked at yet.
+ * Anything malformed is dropped without disturbing its neighbours and
+ * counted; i18n_skipped() reports the count, and the msgid of the first, so
+ * the caller can say so once.
  *
  * Lookup is by the English string itself, so with no language set (the
  * default) each lookup function is a single test and returns its argument.
@@ -187,7 +191,7 @@ struct i18n_pe {
     struct i18n_sbuf ctx, id, plural, str[I18N_MAXFORMS];
     struct i18n_sbuf *cur;      /* where "..." continuation lines go */
     int nforms, seen;           /* msgstr forms read; bitmask of indexes */
-    boolean has_ctx, has_plural, bad;
+    boolean has_ctx, has_plural, bad, fuzzy;
     boolean fmt;                /* the msgstr passed i18n_fmt_ok() */
     boolean conv;               /* the msgid is a format with conversions */
     boolean quest;              /* context "quest", checked by hand */
@@ -203,6 +207,7 @@ staticfn void i18n_sb_reset(struct i18n_sbuf *);
 staticfn boolean i18n_unquote(struct i18n_sbuf *, const char *);
 staticfn const char *i18n_kw(const char *, const char *);
 staticfn void i18n_pe_reset(struct i18n_pe *);
+staticfn void i18n_drop(const char *);
 staticfn void i18n_pe_bad(struct i18n_pe *);
 staticfn void i18n_pe_text(struct i18n_pe *, const char *);
 staticfn boolean i18n_plural_ok(struct i18n_pe *);
@@ -272,6 +277,7 @@ static char i18n_want[I18N_CODELEN];    /* what the option asked for */
 static struct i18n_entry **i18n_tab;    /* hash buckets, a power of two */
 static unsigned i18n_ntab, i18n_nent;
 static int i18n_nskipped;               /* entries dropped by last load */
+static char i18n_firstbad[60];          /* start of the first one's msgid */
 static boolean i18n_hasgram;            /* catalog has a grammar section */
 static int i18n_suspended;              /* English fallback in progress */
 static struct i18n_reg {
@@ -348,6 +354,7 @@ i18n_choose_language(const char *code)
 void
 i18n_load_chosen(void)
 {
+    const char *bad;
     int nskipped;
 
     if (!*i18n_want || !strcmp(i18n_want, i18n_lang))
@@ -355,9 +362,11 @@ i18n_load_chosen(void)
     if (!i18n_set_language(i18n_want)) {
         raw_printf("Cannot load language '%s'.", i18n_want);
         wait_synch();
-    } else if ((nskipped = i18n_skipped()) > 0) {
+    } else if ((nskipped = i18n_skipped(&bad)) > 0) {
         raw_printf("Language '%s': %d bad catalog entr%s skipped.",
                    i18n_want, nskipped, (nskipped == 1) ? "y" : "ies");
+        if (*bad)
+            raw_printf("The first starts with \"%s\".", bad);
         wait_synch();
     }
 }
@@ -400,9 +409,12 @@ i18n_datafile(const char *name, char *buf, size_t siz)
     return found ? buf : name;
 }
 
+/* how many entries the last load dropped; *first is the start of the msgid
+   of the first one, "" if that has none */
 int
-i18n_skipped(void)
+i18n_skipped(const char **first)
 {
+    *first = i18n_nskipped ? i18n_firstbad : "";
     return i18n_nskipped;
 }
 
@@ -1789,7 +1801,7 @@ i18n_check_grammar(void)
                     && !i18n_hero_expand(e)) {
                     free((genericptr_t) e->str[0]);
                     e->str[0] = (char *) 0;
-                    ++i18n_nskipped;
+                    i18n_drop(e->key);
                 }
                 continue;
             }
@@ -1833,7 +1845,7 @@ i18n_check_grammar(void)
                 for (f = 0; f < I18N_MAXFORMS; ++f)
                     if (e->str[f])
                         free((genericptr_t) e->str[f]), e->str[f] = 0;
-                ++i18n_nskipped;
+                i18n_drop(e->key);
             }
         }
 }
@@ -2768,7 +2780,19 @@ i18n_pe_reset(struct i18n_pe *pe)
     pe->cur = (struct i18n_sbuf *) 0;
     pe->nforms = pe->seen = 0;
     pe->has_ctx = pe->has_plural = pe->bad = pe->fmt = pe->conv = FALSE;
-    pe->quest = FALSE;
+    pe->quest = pe->fuzzy = FALSE;
+}
+
+/* count an entry that can not be used, and remember the first; 'key' is its
+   msgid or a key of the table, context first */
+staticfn void
+i18n_drop(const char *key)
+{
+    const char *msgid = strchr(key, I18N_CTXSEP);
+
+    if (!i18n_nskipped++)
+        copynchars(i18n_firstbad, msgid ? msgid + 1 : key,
+                   (int) sizeof i18n_firstbad - 1);
 }
 
 /* the current line, or entry, is malformed */
@@ -2776,7 +2800,7 @@ staticfn void
 i18n_pe_bad(struct i18n_pe *pe)
 {
     if (pe->state == PE_NONE)
-        ++i18n_nskipped; /* stray line outside any entry: count it now */
+        i18n_drop("");   /* stray line outside any entry: count it now */
     else
         pe->bad = TRUE;  /* counted once, when the entry ends */
 }
@@ -2845,8 +2869,10 @@ i18n_pe_flush(struct i18n_pe *pe)
         if (!i18n_plural_ok(pe))
             pe->bad = TRUE;
     }
-    if (pe->bad) {
-        ++i18n_nskipped;
+    if (pe->fuzzy) {
+        ; /* no translation yet, whatever it says */
+    } else if (pe->bad) {
+        i18n_drop(pe->id.p ? pe->id.p : "");
     } else if (!pe->id.len && !pe->has_ctx) {
         ; /* the header */
     } else {
@@ -2877,6 +2903,10 @@ i18n_parse_line(struct i18n_pe *pe, char *line)
                                  * next entry's preamble */
         if (pe->state == PE_STR)
             i18n_pe_flush(pe);
+        if (p[1] == ',' && strstr(p, "fuzzy"))
+            pe->fuzzy = TRUE;   /* a flag of the entry that follows */
+        else if (p[1] == '~')
+            pe->fuzzy = FALSE;  /* which is one that is no longer used */
     } else if ((q = i18n_kw(p, "msgctxt")) != 0) {
         i18n_pe_flush(pe);
         pe->state = PE_CTX;
@@ -3271,6 +3301,115 @@ i18n_qword(const char *ctx, const char *key, boolean female)
     (void) memcpy((genericptr_t) out, (genericptr_t) s, len);
     out[len] = '\0';
     return out;
+}
+
+#else /* !I18N */
+
+/* what a build without I18N needs and is more than a macro, see i18n.h */
+
+/* a function, as with I18N, and not snprintf() itself: the callers count on
+   text that does not fit being cut off, which compilers warn about */
+int
+i18n_snprintf(char *buf, size_t siz, const char *fmt, ...)
+{
+    va_list ap;
+    int len;
+
+    va_start(ap, fmt);
+    len = vsnprintf(buf, siz, fmt, ap);
+    va_end(ap);
+    return len;
+}
+
+/* nothing is ever found */
+int
+i18n_pformat(
+    char *buf UNUSED,
+    size_t siz UNUSED,
+    const char *ctx UNUSED,
+    const char *msgid UNUSED,
+    ...)
+{
+    return -1;
+}
+
+/* format 'fmt' with 'first' for its argument number 'at' (1 for the first;
+   a '*' counts as one), which is a %s and is not in the va_list: put it
+   into the format, so that the others are in order */
+int
+i18n_vsnprintf_at(
+    char *buf,
+    size_t siz,
+    const char *fmt,
+    int at,
+    const char *first,
+    va_list ap)
+{
+    char tmp[BUFSZ * 2];
+    const char *p = fmt, *q;
+    size_t n = 0;
+    int arg = 0;
+
+    if (siz)
+        buf[0] = '\0';
+    while (*p) {
+        if (*p == '%' && p[1] != '%') {
+            /* one conversion, from its '%' to its letter */
+            for (q = p + 1; *q && !strchr("diuxXocsp", *q); ++q)
+                if (*q == '*')
+                    ++arg;
+            ++arg;
+            if (arg == at && *q == 's') {
+                for (; *first && n < sizeof tmp - 2; ++first) {
+                    if (*first == '%')
+                        tmp[n++] = '%';
+                    tmp[n++] = *first;
+                }
+                p = *q ? q + 1 : q;
+                break;
+            }
+        } else {
+            q = p + (*p == '%'); /* "%%" */
+        }
+        for (; p <= q && *p && n < sizeof tmp - 2; ++p)
+            tmp[n++] = *p;
+    }
+    Snprintf(tmp + n, sizeof tmp - n, "%s", p);
+    return vsnprintf(buf, siz, tmp, ap);
+}
+
+/* the name of a species for one or for several */
+const char *
+i18n_species(const char *english, boolean plural)
+{
+    return (plural && english && *english) ? makeplural(english) : english;
+}
+
+#endif /* I18N */
+
+/* ---- with and without I18N ---- */
+
+/* put the num phrases of part[], at most four, in one, with the commas and
+   the "and" of the language; buf must have room for the English */
+void
+i18n_list(char *buf, size_t siz, const char *const *part, int num)
+{
+    switch (num) {
+    case 4:
+        i18n_snprintf_fit(buf, siz, "%s, %s, %s, and %s",
+                          part[0], part[1], part[2], part[3]);
+        break;
+    case 3:
+        i18n_snprintf_fit(buf, siz, "%s, %s, and %s",
+                          part[0], part[1], part[2]);
+        break;
+    case 2:
+        i18n_snprintf_fit(buf, siz, "%s and %s", part[0], part[1]);
+        break;
+    default:
+        copynchars(buf, (num == 1) ? part[0] : "", (int) siz - 1);
+        break;
+    }
 }
 
 /*i18n.c*/

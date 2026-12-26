@@ -22,6 +22,7 @@
 -- translate, with one that has.  The priests' rows name a Valkyrie's god,
 -- so the test stops at once for any other role.
 
+if nh.language() == nil then return; end -- built without I18N
 if u.role ~= "Valkyrie" then
    error("test_monnames.lua: the names were recorded for a Valkyrie; this"
          .. " game has a " .. u.role, 0);

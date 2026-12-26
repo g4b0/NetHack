@@ -7,6 +7,7 @@
 -- vpline() does: strings and integers are passed as char * and int.
 -- Needs test/lang_zz.po copied into the game directory first.
 
+if nh.language() == nil then return; end -- built without I18N
 local orig_lang = nh.language();
 local orig_set = nh.i18n_charset();
 nh.i18n_charset("utf8"); -- also where the port has another set
@@ -60,11 +61,12 @@ check("bad code, too long", nh.language("abcdefghi"), "");
 check("bad code, capital first", nh.language("Zz"), "");
 
 -- load the test catalog; the second result is the number of entries
--- dropped as malformed or unusable
-local lang, nbad = nh.language("zz");
+-- dropped as malformed or unusable, the third the text of the first
+local lang, nbad, first = nh.language("zz");
 check("language(zz)", lang, "zz");
 check("language() after load", nh.language(), "zz");
 check("entries dropped at load", nbad, 25);
+check("the first of them", first, "%d gnu");
 
 -- hits and misses
 check("hit", nh.gettext("plain"), "PLAIN");
@@ -128,6 +130,8 @@ check("a dropped plural entry is not there for gettext",
 check("escapes", nh.gettext("tab\there\n"), "TAB\tTHERE\n\"q\" \\ done");
 check("multi-line", nh.gettext("multi line"), "MULTI LINE");
 check("header is not an entry", nh.gettext(""), "");
+check("fuzzy", nh.gettext("fuzzy %s"), "fuzzy %s");
+check("entry after a fuzzy one", nh.gettext("after fuzzy"), "AFTER FUZZY");
 
 -- malformed entries are skipped and do not hurt their neighbours
 check("bad escape", nh.gettext("bad escape"), "bad escape");

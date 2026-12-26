@@ -13,6 +13,7 @@
 -- nh.attr_test(), nh.poison_test() and nh.poisontell_test(), which read
 -- them back from the message history of the dump log.
 
+if nh.language() == nil then return; end -- built without I18N
 local orig_lang = nh.language();
 local orig_set = nh.i18n_charset();
 nh.i18n_charset("utf8"); -- also where the port has another set

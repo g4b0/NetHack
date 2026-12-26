@@ -7,6 +7,7 @@
 -- the names it has must come out in Italian.  The words are the
 -- translators' to change: when they do, change the two names below.
 
+if nh.language() == nil then return; end -- built without I18N
 if u.role ~= "Valkyrie" then
    error("test_lang_it.lua: the names below are a Valkyrie's; this game"
          .. " has a " .. u.role, 0);
@@ -167,6 +168,20 @@ check("wishes, three numbers",
       nh.enl_test(" You have attempted 5 wishes (2 for artifacts), 1 failed"
                   .. " wish."),
       " Hai espresso 5 desideri (2 per artefatti), 1 fallito.");
+-- a name in the line may hold digits and percent signs (a called type)
+check("^X line, any name",
+      nh.enl_test(" You are chained to 100% lead of 1998.",
+                  "100% lead of 1998", ""),
+      " Sei legata a 100% lead of 1998.");
+-- the names of types: discoveries, #name, a mimic's disguise
+for wish, name in pairs({
+   ["orcish dagger"] = "pugnale orchesco (pugnale rozzo)",
+   ["bag of tricks"] = "borsa dei trucchi (borsa)",
+   ruby = "rubino (gemma rossa)",
+   ["elven shield"] = "scudo elfico (blu e verde)" }) do
+   check("type of " .. wish,
+         obj.new(wish):namefn("obj_typename", nil, true), name);
+end
 -- the shared word "something", which the game passes as an argument, is put
 -- in the language: a hero afloat over water looks for things to pick up
 nh.parse_config("OPTIONS=number_pad:0");

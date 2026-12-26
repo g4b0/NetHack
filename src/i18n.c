@@ -3334,6 +3334,8 @@ i18n_pformat(
     return -1;
 }
 
+DISABLE_WARNING_FORMAT_NONLITERAL
+
 /* format 'fmt' with 'first' for its argument number 'at' (1 for the first;
    a '*' counts as one), which is a %s and is not in the va_list: put it
    into the format, so that the others are in order */
@@ -3382,6 +3384,8 @@ i18n_vsnprintf_at(
     Snprintf(tmp + n, sizeof tmp - n, "%s", p);
     return vsnprintf(buf, siz, tmp, ap);
 }
+
+RESTORE_WARNING_FORMAT_NONLITERAL
 
 /* the name of a species for one or for several */
 const char *

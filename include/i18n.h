@@ -66,6 +66,7 @@ extern boolean i18n_choose_language(const char *);   /* record only */
 extern void i18n_load_chosen(void);   /* read the catalog of that language */
 extern const char *i18n_chosen(void); /* "" when none */
 extern const char *i18n_language(void);    /* "" when none */
+#define i18n_active() (*i18n_language() != '\0')
 /* entries dropped by the last load, and the msgid of the first */
 extern int i18n_skipped(const char **);
 
@@ -201,13 +202,16 @@ extern void i18n_godname(const char *, boolean);
 
 /* Without I18N the calls stay where they are and cost nothing: each gives
    what it gives when no language is set.  An argument that a caller has
-   only for the call is used here, so that it is not reported as unused. */
+   only for the call is used here, so that it is not reported as unused.
+   What is never true is a plain 0 and not FALSE: clang takes it for a
+   choice of the build, and doesn't report the code behind it as dead. */
 #define i18n_init() ((void) utf8_text(ENGLISH_UTF8))
 #define i18n_free() ((void) 0)
 #define i18n_choose_language(code) (!*(code) || !strcmp(code, "en"))
 #define i18n_load_chosen() ((void) 0)
 #define i18n_chosen() ""
 #define i18n_language() ""
+#define i18n_active() 0
 #define i18n_datafile(name, buf, siz) (nhUse(buf), (name))
 #define i18n_port_charset() I18N_CHARSET
 #define i18n_set_charset(charset) nhUse(charset)
@@ -226,15 +230,15 @@ extern int i18n_vsnprintf_at(char *, size_t, const char *, int, const char *,
                              va_list);
 extern int i18n_pformat(char *, size_t, const char *, const char *, ...);
 
-#define i18n_names() FALSE
+#define i18n_names() 0
 #define i18n_names_suspend(n) ((void) 0)
-#define i18n_known(ctx, msgid) FALSE
+#define i18n_known(ctx, msgid) 0
 #define i18n_note(phrase, noun) nhUse(noun)
-#define i18n_recall(phrase, noun, len) (nhUse(noun), nhUse(len), FALSE)
-#define i18n_english(phrase, out, siz) (nhUse(out), FALSE)
-#define i18n_number(phrase, plural, out, siz) FALSE
-#define i18n_the(out, siz, phrase, definite) FALSE
-#define i18n_rekind(out, siz, phrase, kind) FALSE
+#define i18n_recall(phrase, noun, len) (nhUse(noun), nhUse(len), 0)
+#define i18n_english(phrase, out, siz) 0
+#define i18n_number(phrase, plural, out, siz) 0
+#define i18n_the(out, siz, phrase, definite) 0
+#define i18n_rekind(out, siz, phrase, kind) 0
 #define i18n_term(ctx, key, n) (nhUse(ctx), nhUse(n), (key))
 #define i18n_sexterm(ctx, key, female) (nhUse(female), (key))
 #define i18n_quest(msg) ((char *) 0)
@@ -242,17 +246,17 @@ extern int i18n_pformat(char *, size_t, const char *, const char *, ...);
 extern const char *i18n_species(const char *, boolean);
 
 #define i18n_artiname(artinum) artiname(artinum)
-#define i18n_xname(obj, cxn_flags, out, siz) FALSE
-#define i18n_doname(obj, with_price, vague, cgender, out, siz) FALSE
-#define i18n_typename(otyp, name, out, siz) FALSE
-#define i18n_corpse_xname(obj, adjective, cxn_flags, out, siz) FALSE
-#define i18n_template(msgid, name, out, siz) FALSE
-#define i18n_count(name, quan, out, siz) FALSE
+#define i18n_xname(obj, cxn_flags, out, siz) 0
+#define i18n_doname(obj, with_price, vague, cgender, out, siz) 0
+#define i18n_typename(otyp, name, out, siz) 0
+#define i18n_corpse_xname(obj, adjective, cxn_flags, out, siz) 0
+#define i18n_template(msgid, name, out, siz) 0
+#define i18n_count(name, quan, out, siz) 0
 #define i18n_owned(pre, proper, name, out, siz) 0
 #define i18n_possessive(obj, name, out, siz) 0
 #define i18n_monnam(mtmp, article, adjective, called, flags, out, siz) \
-    (nhUse(flags), FALSE)
-#define i18n_reflexive(out, siz) FALSE
+    (nhUse(flags), 0)
+#define i18n_reflexive(out, siz) 0
 #define i18n_shkname(shkp, name) ((void) 0)
 #define i18n_godname(name, the) ((void) 0)
 

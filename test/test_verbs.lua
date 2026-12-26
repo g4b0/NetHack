@@ -13,7 +13,6 @@
 -- nh.attr_test(), nh.poison_test() and nh.poisontell_test(), which read
 -- them back from the message history of the dump log.
 
-if nh.language() == nil then return; end -- built without I18N
 local orig_lang = nh.language();
 local orig_set = nh.i18n_charset();
 nh.i18n_charset("utf8"); -- also where the port has another set
@@ -657,6 +656,7 @@ for i, l in ipairs(lines) do
    check("case " .. i, l, want[i]);
 end
 
+if nh.language() == nil then return; end -- built without I18N
 -- with a language: test/lang_zv.po, a frozen copy of the Italian batch,
 -- gives each sentence in its own words and agreement.  The expected text
 -- is a female hero's: the test makes the hero female and puts it back.

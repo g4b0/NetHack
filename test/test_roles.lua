@@ -18,7 +18,6 @@
 -- human 0, elf 1, dwarf 2, gnome 3, orc 4; genders male 0, female 1;
 -- aligns lawful 0, neutral 1, chaotic 2.
 
-if nh.language() == nil then return; end -- built without I18N
 local orig_lang = nh.language();
 local DIED, ASCENDED = 0, 15;
 
@@ -91,6 +90,7 @@ if nh.welcome_text(true) ~= HERO then
 end
 english("no language");
 
+if nh.language() == nil then return; end -- built without I18N
 local lang, nbad = nh.language("zr");
 check("language", lang, "zr");
 -- every BAD entry is a valid catalog entry that the game refuses when used

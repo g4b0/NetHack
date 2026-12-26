@@ -11,7 +11,6 @@
 -- level 1, with no hilite_status rules of the player's own for hunger,
 -- alignment or the dungeon level; the test adds three and leaves them.
 
-if nh.language() == nil then return; end -- built without I18N
 local orig_lang = nh.language();
 local fields = { "title", "strength", "dexterity", "constitution",
   "intelligence", "wisdom", "charisma", "alignment", "score",
@@ -46,6 +45,7 @@ check("English condition 0", nh.status_cond("Blind", 0), "Blind");
 check("English condition 1", nh.status_cond("Blind", 1), "Blnd");
 check("English condition 2", nh.status_cond("Blind", 2), "Bl");
 
+if nh.language() == nil then return; end -- built without I18N
 local lang, nbad = nh.language("zs");
 check("language", lang, "zs");
 -- BAD entries (a conversion in a label, a long word) are valid catalog

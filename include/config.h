@@ -666,7 +666,8 @@ typedef unsigned char uchar;
 
 #ifndef NO_I18N
 /* I18N - translations of the text of the game, one of which the player can
-   choose with the 'language' option.  The catalogs are dat/lang_*.po. */
+   choose with the 'language' option.  The catalogs are dat/lang_*.po;
+   doc/i18n.txt describes them, and what a port has to do. */
 #define I18N
 #endif /* NO_I18N */
 

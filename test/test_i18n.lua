@@ -65,7 +65,7 @@ check("bad code, capital first", nh.language("Zz"), "");
 local lang, nbad, first = nh.language("zz");
 check("language(zz)", lang, "zz");
 check("language() after load", nh.language(), "zz");
-check("entries dropped at load", nbad, 25);
+check("entries dropped at load", nbad, 26);
 check("the first of them", first, "%d gnu");
 
 -- hits and misses
@@ -142,6 +142,8 @@ check("entry right after a bad one", nh.gettext("directly after"), "DIRECT");
 check("overlong line", nh.gettext("toolong"), "toolong");
 check("entry after the overlong one", nh.gettext("after bad"), "AFTER");
 check("dangling msgid", nh.gettext("dangling"), "dangling");
+check("a flag after an entry without msgstr",
+      nh.gettext("after unfinished"), "after unfinished");
 
 -- formatter: no translation for the format means plain vsnprintf
 check("format miss", nh.i18n_format("unknown %s %d", "x", 7), "unknown x 7");
@@ -404,7 +406,7 @@ for i, want in ipairs({ "caff\xe8", "caff\x8a", "caff\x8a",
                         "caff\x8f" }) do
    nh.i18n_charset(sets[i]);
    local _, bad = nh.language("zz");
-   check("entries dropped, " .. sets[i], bad, 25);
+   check("entries dropped, " .. sets[i], bad, 26);
    check("catalog in " .. sets[i], nh.gettext("coffee"), want);
    -- and from then on a byte is a letter
    check("utf8_text in " .. sets[i], nh.utf8_text(false), false);

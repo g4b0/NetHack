@@ -15,7 +15,6 @@
 -- test/lang_zk.po has the Italian words and sentences (see
 -- test/README.md).
 
-if nh.language() == nil then return; end -- built without I18N
 local orig_lang = nh.language();
 local orig_set = nh.i18n_charset();
 nh.i18n_charset("utf8"); -- also where the port has another set
@@ -58,6 +57,10 @@ end
 
 nh.language("");
 english_types("no language");
+if nh.language() == nil then -- built without I18N
+   nh.debug_flags({ prevent_pline = false });
+   return;
+end
 check("language(zz)", nh.language("zz"), "zz");
 english_types("zz");
 

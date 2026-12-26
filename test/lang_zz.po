@@ -320,6 +320,12 @@ msgstr "PC3 %s"
 msgid "pc4 %s"
 msgstr "PC4 %s!"
 
+# BAD: a msgid with no msgstr; the flag right after it is the next entry's
+msgid "unfinished"
+#, fuzzy
+msgid "after unfinished"
+msgstr "AFTER UNFINISHED"
+
 # BAD: a format with a conversion and an incompatible msgstr is dropped,
 # gettext included, whatever the msgstr looks like
 msgid "pc5 %d"

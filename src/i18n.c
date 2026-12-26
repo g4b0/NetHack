@@ -296,15 +296,6 @@ staticfn boolean i18n_put_article(char *, size_t, const char *,
                                   const struct i18n_noun *, const char *,
                                   boolean);
 
-/* Without a catalog text is taken for UTF-8, but not where the port has
-   another character set, nor on Windows: there it is in the code page of
-   the console, one byte for a letter. */
-#if defined(WIN32) || I18N_CHARSET != I18N_UTF8
-#define ENGLISH_UTF8 FALSE
-#else
-#define ENGLISH_UTF8 TRUE
-#endif
-
 void
 i18n_init(void)
 {
@@ -410,11 +401,11 @@ i18n_datafile(const char *name, char *buf, size_t siz)
 }
 
 /* how many entries the last load dropped; *first is the start of the msgid
-   of the first one, "" if that has none */
+   of the first one that has a msgid, "" if none has */
 int
 i18n_skipped(const char **first)
 {
-    *first = i18n_nskipped ? i18n_firstbad : "";
+    *first = i18n_firstbad;
     return i18n_nskipped;
 }
 
@@ -604,6 +595,7 @@ i18n_unload(void)
     i18n_tab = (struct i18n_entry **) 0;
     i18n_ntab = i18n_nent = 0;
     i18n_nskipped = 0;
+    i18n_firstbad[0] = '\0';
     i18n_lang[0] = '\0';
     (void) utf8_text(ENGLISH_UTF8);
     i18n_hasgram = FALSE;
@@ -2789,14 +2781,15 @@ i18n_pe_reset(struct i18n_pe *pe)
     pe->quest = pe->fuzzy = FALSE;
 }
 
-/* count an entry that can not be used, and remember the first; 'key' is its
-   msgid or a key of the table, context first */
+/* count an entry that can not be used, and remember the first that has a
+   msgid; 'key' is that, or a key of the table, context first */
 staticfn void
 i18n_drop(const char *key)
 {
     const char *msgid = strchr(key, I18N_CTXSEP);
 
-    if (!i18n_nskipped++)
+    ++i18n_nskipped;
+    if (!i18n_firstbad[0])
         copynchars(i18n_firstbad, msgid ? msgid + 1 : key,
                    (int) sizeof i18n_firstbad - 1);
 }
@@ -2906,8 +2899,9 @@ i18n_parse_line(struct i18n_pe *pe, char *line)
     if (!*p) {                  /* blank line ends an entry */
         i18n_pe_flush(pe);
     } else if (*p == '#') {     /* comment; after a msgstr it starts the
-                                 * next entry's preamble */
-        if (pe->state == PE_STR)
+                                 * next entry's preamble, as a flag does
+                                 * also when there was no msgstr */
+        if (pe->state == PE_STR || (p[1] == ',' && pe->state != PE_NONE))
             i18n_pe_flush(pe);
         if (p[1] == ',' && strstr(p, "fuzzy"))
             pe->fuzzy = TRUE;   /* a flag of the entry that follows */
@@ -3358,7 +3352,11 @@ i18n_vsnprintf_at(
 
     if (siz)
         buf[0] = '\0';
+    if (!first)
+        first = "(null)";
     while (*p) {
+        if (n >= sizeof tmp - 2)
+            return 0; /* no format is that long */
         if (*p == '%' && p[1] != '%') {
             /* one conversion, from its '%' to its letter */
             for (q = p + 1; *q && !strchr("diuxXocsp", *q); ++q)

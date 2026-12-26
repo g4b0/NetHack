@@ -11,7 +11,6 @@
 -- was (golden, recorded on the game before any language code touched
 -- farlook).  test/lang_zf.po has the Italian rules and words.
 
-if nh.language() == nil then return; end -- built without I18N
 local orig_lang = nh.language();
 
 local function check(what, got, want)
@@ -68,6 +67,7 @@ local function farlook(what)
    end
 end
 farlook("no language");
+if nh.language() == nil then return; end -- built without I18N
 check("language(zz)", nh.language("zz"), "zz");
 farlook("zz");
 

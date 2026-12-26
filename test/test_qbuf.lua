@@ -25,7 +25,6 @@
 -- history the game keeps for the dump log (DUMPLOG, or CRASHREPORT).
 -- Without either it stops at once and says why.
 
-if nh.language() == nil then return; end -- built without I18N
 local orig_lang = nh.language();
 local orig_set = nh.i18n_charset();
 nh.i18n_charset("utf8"); -- also where the port has another set
@@ -682,6 +681,11 @@ for ni, name in ipairs(names) do
 end
 check("a shortened name came up", seen_short, true);
 check("a last resort came up", seen_last, true);
+
+if nh.language() == nil then -- built without I18N
+   restore_options();
+   return;
+end
 
 -- the same questions in a language: whole formats let it put the name
 -- anywhere, agree with it, and fit it in what is left (test/lang_zq.po is

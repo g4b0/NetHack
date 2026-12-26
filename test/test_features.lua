@@ -13,7 +13,6 @@
 -- features.  test/lang_zf.po has the Italian rules and words (see
 -- test/README.md).
 
-if nh.language() == nil then return; end -- built without I18N
 local orig_lang = nh.language();
 local orig_set = nh.i18n_charset();
 nh.i18n_charset("utf8"); -- also where the port has another set
@@ -88,6 +87,7 @@ end
 
 nh.language("");
 english("no language");
+if nh.language() == nil then return; end -- built without I18N
 check("language(zz)", nh.language("zz"), "zz");
 english("zz");
 

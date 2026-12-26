@@ -41,6 +41,16 @@ struct i18n_noun {
 #define I18N_CHARSET I18N_UTF8
 #endif
 
+/* Without a catalog text is taken for UTF-8, but not where the port has
+   another character set, nor on Windows: there it is in the code page of
+   the console, one byte for a letter.  i18n_init() tells utf8_text() so,
+   with I18N and without. */
+#if defined(WIN32) || I18N_CHARSET != I18N_UTF8
+#define ENGLISH_UTF8 FALSE
+#else
+#define ENGLISH_UTF8 TRUE
+#endif
+
 /* up to four phrases in one: "A", "A and B", "A, B, and C"... */
 extern void i18n_list(char *, size_t, const char *const *, int);
 
@@ -192,7 +202,7 @@ extern void i18n_godname(const char *, boolean);
 /* Without I18N the calls stay where they are and cost nothing: each gives
    what it gives when no language is set.  An argument that a caller has
    only for the call is used here, so that it is not reported as unused. */
-#define i18n_init() ((void) 0)
+#define i18n_init() ((void) utf8_text(ENGLISH_UTF8))
 #define i18n_free() ((void) 0)
 #define i18n_choose_language(code) (!*(code) || !strcmp(code, "en"))
 #define i18n_load_chosen() ((void) 0)

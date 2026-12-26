@@ -11,7 +11,6 @@
 -- The English rows are a Valkyrie's (a Priest would see the B/U/C that
 -- paydoname() shows), so the test stops at once for any other role.
 
-if nh.language() == nil then return; end -- built without I18N
 if u.role ~= "Valkyrie" then
    error("test_articles.lua: the names below are a Valkyrie's; this game"
          .. " has a " .. u.role, 0);
@@ -45,6 +44,7 @@ check("English volley, an()", nh.an(second), "the 2nd dagger");
 check("English makeplural", nh.makeplural("dagger"), "daggers");
 check("English makesingular", nh.makesingular("daggers"), "dagger");
 
+if nh.language() == nil then return; end -- built without I18N
 local lang, nbad = nh.language("zi");
 check("language(zi)", lang, "zi");
 

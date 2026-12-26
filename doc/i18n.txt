@@ -172,8 +172,10 @@ Some nouns have two msgids, and a msgstr for each number:
 
 Form 0 is used for one and form 1 for any other number.  Languages with more
 forms can write them, but the game does not choose among them yet.  A
-sentence has one form only: where the number matters the game has two
-sentences, with "%d turn" and with "%d turns".
+sentence has one form only: where the number matters the game mostly has two
+sentences, "Eliminated %d monster." and "Eliminated %d monsters."  A few
+have the English ending as an argument, "%d gear%s", and need a translation
+that suits any number.
 
 
 V.  Grammar
@@ -194,11 +196,6 @@ English in it.  One that has neither genders nor articles needs a single
 entry: it declares one gender, "n" for "genders", and starts each noun with
 {n}.
 
-A word that is one thing in the game but a plural in the language, or a
-plural in English too ("leather gloves", "The Dungeons of Doom"), has a plus
-in its tag: "{m+}guanti di cuoio".  Without it the word gets the articles and
-endings of the singular.
-
     genders           the tags of the nouns:  m f
     agreement         the order of the forms in a selector: gender and number,
                       s or p:  ms fs mp fp
@@ -212,6 +209,12 @@ endings of the singular.
     contractions      preposition and article in one word:  di+il=del ...
 
 A blank in an article is written '_':  ms=il_tuo.
+
+A word that is one thing for the game but a plural in the language, or in
+English too ("gloves" in context "garment", "The Dungeons of Doom"), has a
+plus in its tag, "{m+}guanti".  Without it the word gets the articles and
+endings of the singular.  The nouns of "object", "monster", "role", "race"
+and "rank" cannot have one: their number is the one that the game has.
 
 With them a translation can use, besides %s and %2$s,
 
@@ -232,8 +235,9 @@ With them a translation can use, besides %s and %2$s,
                       adjective), in the form that agrees with argument 1;
                       %{=u}2$s with the hero, %{=fs}2$s in the class named
 
-Each of them leaves out what English has joined to the name, the verb of
-"Your daggers glow" or the 's of "Izchak's"; a plain %1$s shows it.
+Where one of these shows a name it leaves out what English has joined to it,
+the verb of "Your daggers glow" or the 's of "Izchak's"; a plain %1$s keeps
+that.
 
     msgid "%s opens %s."
     msgstr "%{^}1$s apre %{the}2$s."
@@ -289,9 +293,12 @@ larger ones:
     rolefmt                 sentences that name the hero's race and role
     quest, questword        the messages of dat/quest.lua, and the words that
                             stand for their %-codes.  These are no printf
-                            formats: they use the codes of the pager, and
-                            %{u:o|a} for the hero's sex, %{d:lo|la} for the
-                            god's; no line can be over 160 bytes
+                            formats: they use the codes of the pager, without
+                            the letters that English puts after them for an
+                            article, a pronoun, a plural or 's (%Ra, %nh,
+                            %gp, %ns), and %{u:o|a} for the hero's sex,
+                            %{d:lo|la} for the god's; no line can be over 160
+                            bytes
 
 The names of objects and monsters are put together by src/i18n_obj.c and
 src/i18n_mon.c from these.  If a part of a name has no translation the whole
